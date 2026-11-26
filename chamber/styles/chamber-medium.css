@@ -1,0 +1,5 @@
+@media (min-width: 641px) and (max-width: 1024px){
+    .discover{
+        grid-template-columns: 1fr;
+    }
+}

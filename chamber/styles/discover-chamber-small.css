@@ -1,0 +1,14 @@
+@media (min-width:320px) and (max-width: 640px){
+    .discover{
+        grid-template-columns: 1fr;
+    }
+    #interesting{
+    grid-template-areas: 
+    "name"
+    "image"
+    "description"
+    "address"
+    "button";
+    gap: .3rem;
+    }
+}

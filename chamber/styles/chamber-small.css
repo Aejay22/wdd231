@@ -1,5 +1,5 @@
 
-@media screen and (max-width: 624px) {
+@media (min-width: 312px) and (max-width: 640px) {
 
     .light-dark {
         margin-right: 1rem;
@@ -141,5 +141,17 @@
         to {
             transform: translateX(0);
         }
+    }
+    .discover{
+        grid-template-columns: 1fr;
+    }
+    #interesting{
+    grid-template-areas: 
+    "name"
+    "image"
+    "description"
+    "address"
+    "button";
+    gap: .3rem;
     }
 }

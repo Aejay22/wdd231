@@ -421,3 +421,60 @@ dialog::backdrop {
     margin: 0;
     grid-column: 1/3;
 }
+.discover{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: .7rem;
+    width: 92%;
+}
+.discover h1{
+    grid-column: 1/-1;
+    text-align: center;
+
+}
+#interesting{
+    display: grid;
+    grid-template-areas: 
+    "image name"
+    "image description"
+    "image address"
+    "button button";
+    gap: .3rem;
+    border: 1px solid rgba(0, 0, 0, 1);
+    padding: .4rem;  
+    background-color: rgb(171, 188, 171);
+    
+}
+
+.image-interesting{
+    grid-area: image;
+    margin: 0 auto;
+    box-shadow: 0 5px 6px rgba(0, 0, 0, 0.5);
+}
+
+.address{
+    grid-area: address;
+}
+
+.button-interesting{
+    grid-area: button;
+    padding: 1rem;
+    display: inline;
+    justify-self: start;
+    margin: 0 auto;
+    width: 60%;
+    background-color: rgba(156, 219, 156, 1);
+    border: 1px solid rgba(0, 0, 0, 0.5);
+    margin-top: .4rem;
+
+}
+.button-interesting:hover{
+    background-color: rgba(223, 193, 155, 1);
+}
+.name{
+    grid-area: name;
+    margin: 0 auto;
+}
+.description{
+    grid-area: description;
+}
