@@ -451,6 +451,9 @@ dialog::backdrop {
     margin: 0 auto;
     box-shadow: 0 5px 6px rgba(0, 0, 0, 0.5);
 }
+.image-interesting:hover{
+    box-shadow: 0 20px  50px rgba(0, 0, 0, .6);
+}
 
 .address{
     grid-area: address;
@@ -477,4 +480,8 @@ dialog::backdrop {
 }
 .description{
     grid-area: description;
+}
+#visit-message{
+    grid-column: 1/-1;
+    text-align: center;
 }
