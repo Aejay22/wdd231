@@ -43,7 +43,7 @@ const visitMessage = document.querySelector("#visit-message");
 const today = Date.now();
 const lastVisit = JSON.parse(localStorage.getItem("lastVisit"));
 if (lastVisit == null){
-    visitMessage.textContent = "Welcome! Lett us know if you have any questions.";
+    visitMessage.textContent = "Welcome! Let us know if you have any questions.";
 }
 else{
     let difference = Math.floor((today-lastVisit)/(1000*60*60*24));
