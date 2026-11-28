@@ -25,6 +25,7 @@ places.forEach(place=>{
     let image = document.createElement("img");
     image.src = place.photoUrl;
     image.alt = place.name;
+    image.loading = "lazy"
     figure.classList.add("image-interesting");
     figure.appendChild(image)
 
