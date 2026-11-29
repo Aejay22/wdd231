@@ -134,14 +134,7 @@
         background-color: rgba(216, 231, 244, 1);
     }
 
-    @keyframes fromRight {
-        from {
-            transform: translateX(300px);
-        }
-        to {
-            transform: translateX(0);
-        }
-    }
+
     .discover{
         grid-template-columns: 1fr;
     }
