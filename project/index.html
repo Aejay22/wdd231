@@ -11,22 +11,41 @@
     <meta property="og:image" content="">
     <meta property="og:url" content="https://aejay.github.io/wdd231/project/index.html">
     <link rel="icon" href="./images/techub-gear.ico">
+    <link rel="stylesheet" href="./styles/project.css">
+    <link rel="stylesheet" href="./styles/project-mobile.css">
+    <script src="./scripts/header-footer.js" defer></script>
 </head>
 <body>
     <header>
         <nav>
-            <a href="./index.html"></a>
-            <a href="">Computer System</a>
-            <a href="">Build a PC</a>
-            <a href="">Hardware Tips</a>
-            <a href="">About</a>
+            <a href="./index.html" class="index" aria-current="page"><img class="logo" src="./images/techub-gear.png" alt="gear in a box"> <p class="name">TecHub</p></a>
+            <a href="#" class="hamburger-menu"></a>
+            <div class="menu">
+                <a href="./system.html">Computer System</a>
+                <a href="">Build a PC</a>
+                <a href="">Hardware Tips</a>
+                <a href="">About</a>
+            </div>
         </nav>
     </header>
     <main>
-
+        <section class="hero">
+            <picture>
+                <source media="(max-width: 600px)" srcset="./images/herosecond-computer.png">
+                <img class="hero-img" src="./images/hero-computer.png" alt="computer on a desk">
+            </picture>
+            <h1>Learn computers, Understand hardware. Build with confidence</h1>
+        </section>
+        <section class="anchors">
+            <a href="#"><figure><img src="./images/computer-system.svg" alt="computer"><figcaption>Computer System</figcaption></figure></a>
+            <a href="#"><figure><img src="./images/build-a-pc.svg" alt="spanners"><figcaption>Build a PC</figcaption></figure></a>
+            <a href="#"><figure><img src="./images/hardware-basics.svg" alt="a chip"><figcaption>Hardware Basics</figcaption></figure></a>
+            <a href="#"><figure><img src="./images/hardware-tips.svg" alt="a nut"><figcaption>Hardware Tips</figcaption></figure></a>
+            <a href="#"><figure><img src="./images/about.svg" alt="circle with punctuation mark in the middle"><figcaption>About/Contact</figcaption></figure></a>
+        </section>
     </main>
     <footer>
-
+        <p>&copy; <span class="currYear"></span> TecHub. All rights reserved. Joshua Uyinosagbon Anthony</p>
     </footer>
 </body>
 </html>

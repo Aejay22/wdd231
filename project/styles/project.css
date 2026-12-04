@@ -1,0 +1,88 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+main{
+    background-color: rgb(36, 50, 46);
+    padding: 1rem 0 1rem; 
+}
+.logo{
+    width: 50px;
+    height: auto;
+}
+body{
+    background-color: white;
+}
+header, footer{
+    text-align: center;
+    background-color: rgb(245, 215, 23);
+    padding: .5rem;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+nav a{
+    text-decoration: none;
+    color: royalblue;
+    padding: .5rem;
+}
+a[aria-current="page"]{
+    color: black;
+    background-color: rgb(237, 237, 84);
+    border-bottom: 3px solid green;
+}
+.menu{
+    flex: 1 1 auto;
+    display: flex;
+    justify-content: space-around;
+}
+.menu a{
+    padding: .5rem;
+}
+.index{
+    text-align: center;
+    display: flex;
+    align-items: center;
+}
+.name{
+    color: rgb(76, 37, 133);
+    font-size: 2rem;
+}
+.anchors{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem;
+}
+.anchors a{
+    height: 100%;
+    align-self: center;
+    text-align: center;
+    background-color: rgb(33, 125, 74);
+    text-decoration: none;
+    padding: 1rem;
+    color: antiquewhite;
+}
+.anchors img{
+    width: 50px;
+}
+.hero-img{
+    width: 100%;
+    filter: brightness(90%);
+}
+.hero{
+    position: relative;
+}
+.hero h1{
+    position: absolute;
+    top: 30%;
+    left: 10%;
+    color: rgb(2, 46, 19);
+    z-index: 10;
+    filter: brightness(100);
+}
+.hamburger-menu{
+    font-size: 3rem;
+}

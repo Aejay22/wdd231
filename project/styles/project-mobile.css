@@ -1,0 +1,44 @@
+@media (max-width: 640px){
+    nav{
+        position: relative;
+        display: block;
+    }
+    .index{
+        width: fit-content;
+    }
+    .menu{
+        display: none;
+    }
+    .hamburger-menu{
+        position: absolute;
+        top: 0px;
+        right: 2%;
+    }
+    .hamburger-menu::before{
+        content: "☰";
+    }
+    .hamburger-menu.show::before{
+        content: "✕";
+    }
+    .menu.show{
+        background-color: rgb(59, 41, 6);
+        display: block;
+    }
+    .menu.show a{
+        border: 1px black solid;
+        color: white;
+        display: block;
+    } 
+    .anchors{
+        grid-template-columns: 1fr;
+    }
+    .hero h1{
+        position:static;
+        border: 1px solid rgb(87, 85, 85);
+    }
+    .menu.show a[aria-current="page"]{
+        color: black;
+        background-color: rgb(237, 237, 84);
+        border-bottom: 3px solid green;
+    }
+}

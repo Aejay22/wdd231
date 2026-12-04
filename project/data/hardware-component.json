@@ -1,0 +1,366 @@
+
+{
+  "hardwareCategories": [
+    {
+      "id": "input",
+      "name": "Input Devices",
+      "subtitle": "How computers receive information",
+      "description": "Input devices are physical hardware components that allow users to communicate with computers by entering data and instructions. They convert information from the user or surrounding environment into signals that a computer can process.",
+      "importance": [
+        "They allow users to communicate with computers.",
+        "They make data entry possible.",
+        "They enable computers to receive information from the environment."
+      ],
+      "components": [
+        {
+          "id": "keyboard",
+          "name": "Keyboard",
+          "overview": "A keyboard is an input device consisting of buttons called keys. It allows users to enter letters, numbers, symbols and commands into a computer.",
+          "howItWorks": "When a key is pressed, the keyboard detects the action and sends a corresponding signal to the computer. The operating system interprets the signal and determines the appropriate action.",
+          "functions": [
+            "Entering text and numbers.",
+            "Executing keyboard shortcuts.",
+            "Controlling certain computer operations."
+          ],
+          "types": [
+            {
+              "name": "Mechanical Keyboard",
+              "description": "Uses individual mechanical switches beneath its keys. Each key has its own switching mechanism."
+            },
+            {
+              "name": "Membrane Keyboard",
+              "description": "Uses layers of flexible material and electrical contacts to register key presses."
+            },
+            {
+              "name": "Wireless Keyboard",
+              "description": "Connects to a computer without a physical cable, commonly through Bluetooth or a wireless receiver."
+            }
+          ],
+          "advantages": [
+            "Fast text entry.",
+            "Useful for programming and document creation.",
+            "Supports keyboard shortcuts."
+          ],
+          "limitations": [
+            "Requires physical interaction.",
+            "Typing can be difficult for inexperienced users."
+          ],
+          "applications": [
+            "Writing documents.",
+            "Programming.",
+            "Searching the internet.",
+            "Entering data into spreadsheets."
+          ],
+          "examples": [
+            "Logitech K120",
+            "Mechanical Gaming Keyboard"
+          ],
+          "image": "images/hardware/keyboard.jpg"
+        },
+        {
+          "id": "mouse",
+          "name": "Mouse",
+          "overview": "A mouse is a pointing input device used to control the movement of a pointer on a computer screen. It allows users to select, open, move and interact with objects displayed on the screen.",
+          "howItWorks": "A mouse detects movement across a surface using an optical or laser sensor. It communicates the movement and button actions to the computer, which translates them into pointer movement and commands.",
+          "functions": [
+            "Moving the pointer.",
+            "Selecting objects.",
+            "Opening files and applications.",
+            "Dragging and dropping items."
+          ],
+          "types": [
+            {
+              "name": "Mechanical Mouse",
+              "description": "Uses a rolling ball to detect movement."
+            },
+            {
+              "name": "Optical Mouse",
+              "description": "Uses light and an image sensor to detect movement."
+            },
+            {
+              "name": "Wireless Mouse",
+              "description": "Communicates with a computer wirelessly."
+            }
+          ],
+          "advantages": [
+            "Makes graphical interfaces easier to navigate.",
+            "Allows accurate selection of objects.",
+            "Easy to learn and operate."
+          ],
+          "limitations": [
+            "Requires a suitable surface.",
+            "Can be inconvenient for users with limited hand mobility."
+          ],
+          "applications": [
+            "Graphic design.",
+            "Gaming.",
+            "File management.",
+            "General computer navigation."
+          ],
+          "examples": [
+            "Optical USB Mouse",
+            "Bluetooth Mouse"
+          ],
+          "image": "images/hardware/mouse.jpg"
+        }
+      ]
+    },
+    {
+      "id": "processing",
+      "name": "Processing Devices",
+      "subtitle": "How computers work with information",
+      "description": "Processing devices are hardware components responsible for interpreting instructions, performing calculations and transforming input data into useful information.",
+      "importance": [
+        "They execute computer instructions.",
+        "They perform mathematical and logical operations.",
+        "They coordinate different computing tasks."
+      ],
+      "components": [
+        {
+          "id": "cpu",
+          "name": "Central Processing Unit (CPU)",
+          "overview": "The CPU is the primary general-purpose processor of a computer. It executes program instructions and coordinates many of the computer's operations.",
+          "howItWorks": "The CPU repeatedly fetches instructions from memory, decodes them to determine what they require, and executes the necessary operations. This is commonly called the fetch-decode-execute cycle.",
+          "functions": [
+            "Executing program instructions.",
+            "Performing arithmetic operations.",
+            "Performing logical comparisons.",
+            "Coordinating system operations."
+          ],
+          "types": [
+            {
+              "name": "Single-Core Processor",
+              "description": "Contains one processing core."
+            },
+            {
+              "name": "Multi-Core Processor",
+              "description": "Contains two or more processing cores capable of handling multiple tasks."
+            }
+          ],
+          "advantages": [
+            "Handles general computing operations.",
+            "Supports multitasking.",
+            "Executes complex instructions."
+          ],
+          "limitations": [
+            "Generates heat during operation.",
+            "Performance depends on several factors, not just clock speed.",
+            "Requires adequate cooling."
+          ],
+          "applications": [
+            "Running operating systems.",
+            "Executing software.",
+            "Processing calculations.",
+            "Managing computer operations."
+          ],
+          "examples": [
+            "Intel Core i5",
+            "Intel Core i7",
+            "AMD Ryzen 5"
+          ],
+          "image": "images/hardware/cpu.jpg"
+        },
+        {
+          "id": "gpu",
+          "name": "Graphics Processing Unit (GPU)",
+          "overview": "A GPU is a specialized processor designed to perform graphics operations and large numbers of similar calculations efficiently.",
+          "howItWorks": "A GPU uses many processing units to handle numerous operations in parallel. This makes it particularly useful for graphics rendering and other highly parallel workloads.",
+          "functions": [
+            "Rendering images and animations.",
+            "Processing video graphics.",
+            "Accelerating certain scientific calculations.",
+            "Supporting graphics-intensive applications."
+          ],
+          "types": [
+            {
+              "name": "Integrated GPU",
+              "description": "Built into the CPU or another processor package and generally shares system memory."
+            },
+            {
+              "name": "Dedicated GPU",
+              "description": "A separate graphics processor with its own dedicated video memory."
+            }
+          ],
+          "advantages": [
+            "Accelerates graphics rendering.",
+            "Supports demanding visual applications.",
+            "Can accelerate parallel computing tasks."
+          ],
+          "limitations": [
+            "Dedicated GPUs can consume considerable power.",
+            "High-performance models can be expensive.",
+            "Can generate substantial heat."
+          ],
+          "applications": [
+            "Gaming.",
+            "Video editing.",
+            "3D modelling.",
+            "Scientific computing."
+          ],
+          "examples": [
+            "NVIDIA GeForce RTX",
+            "AMD Radeon RX",
+            "Intel Arc"
+          ],
+          "image": "images/hardware/gpu.jpg"
+        }
+      ]
+    },
+    {
+      "id": "output",
+      "name": "Output Devices",
+      "subtitle": "How computers communicate results",
+      "description": "Output devices are hardware components that present processed information to users in a form they can understand, such as text, images, sound or printed documents.",
+      "importance": [
+        "They make processed information accessible to users.",
+        "They present the results of computer operations.",
+        "They support communication between computers and people."
+      ],
+      "components": [
+        {
+          "id": "monitor",
+          "name": "Monitor",
+          "overview": "A monitor is an output device that displays information visually. It presents text, pictures, videos and graphical interfaces.",
+          "howItWorks": "The computer sends visual information to the monitor through a display connection. The monitor converts that information into images using its display technology.",
+          "functions": [
+            "Displaying text and graphics.",
+            "Showing videos and animations.",
+            "Providing a visual interface."
+          ],
+          "types": [
+            {
+              "name": "LCD Monitor",
+              "description": "Uses liquid crystals and a backlight to produce images."
+            },
+            {
+              "name": "LED Monitor",
+              "description": "Uses an LED backlight, typically with an LCD panel."
+            },
+            {
+              "name": "OLED Monitor",
+              "description": "Uses self-emitting pixels to produce images."
+            }
+          ],
+          "advantages": [
+            "Provides immediate visual feedback.",
+            "Supports different resolutions.",
+            "Makes graphical computing possible."
+          ],
+          "limitations": [
+            "Requires electrical power.",
+            "Takes up physical space.",
+            "Extended use may contribute to eye discomfort."
+          ],
+          "applications": [
+            "Office work.",
+            "Gaming.",
+            "Video editing.",
+            "Education."
+          ],
+          "examples": [
+            "Dell LCD Monitor",
+            "Samsung OLED Monitor"
+          ],
+          "image": "images/hardware/monitor.jpg"
+        }
+      ]
+    },
+    {
+      "id": "storage",
+      "name": "Storage Devices",
+      "subtitle": "How computers keep information",
+      "description": "Storage devices are hardware components used to save digital information, including documents, applications, operating systems and multimedia files. Some provide temporary storage while others retain information even when power is switched off.",
+      "importance": [
+        "They preserve user files and documents.",
+        "They store operating systems and applications.",
+        "They allow information to be retrieved and reused.",
+        "They support data transfer and backup."
+      ],
+      "components": [
+        {
+          "id": "hdd",
+          "name": "Hard Disk Drive (HDD)",
+          "overview": "An HDD is a non-volatile storage device that stores digital information magnetically on rotating disks called platters.",
+          "howItWorks": "The platters rotate while a read/write head accesses data stored on their magnetic surfaces.",
+          "functions": [
+            "Storing files and documents.",
+            "Holding operating systems.",
+            "Storing applications and multimedia."
+          ],
+          "types": [
+            {
+              "name": "Internal HDD",
+              "description": "Installed inside a computer and connected to its storage interface."
+            },
+            {
+              "name": "External HDD",
+              "description": "A portable storage drive commonly connected through USB."
+            }
+          ],
+          "advantages": [
+            "Offers relatively large storage capacities.",
+            "Generally costs less per gigabyte than SSD storage.",
+            "Suitable for storing large collections of files."
+          ],
+          "limitations": [
+            "Contains moving mechanical parts.",
+            "Usually slower than SSDs.",
+            "Can be damaged by physical shock."
+          ],
+          "applications": [
+            "File storage.",
+            "Computer backups.",
+            "Media libraries.",
+            "Archiving."
+          ],
+          "examples": [
+            "Seagate Barracuda",
+            "Western Digital Blue"
+          ],
+          "image": "images/hardware/hdd.jpg"
+        },
+        {
+          "id": "ssd",
+          "name": "Solid State Drive (SSD)",
+          "overview": "An SSD is a non-volatile storage device that uses flash memory to store digital information. Unlike an HDD, it has no moving mechanical parts.",
+          "howItWorks": "An SSD stores data in electronic memory cells and uses a controller to manage reading, writing and organizing information.",
+          "functions": [
+            "Storing operating systems.",
+            "Keeping applications and files.",
+            "Providing fast access to stored information."
+          ],
+          "types": [
+            {
+              "name": "SATA SSD",
+              "description": "Uses the SATA interface and is commonly available in a 2.5-inch form factor."
+            },
+            {
+              "name": "NVMe SSD",
+              "description": "Uses the NVMe protocol, commonly over a PCIe connection, to provide high-speed storage."
+            }
+          ],
+          "advantages": [
+            "Fast data access.",
+            "No moving mechanical parts.",
+            "Generally more resistant to physical shock than HDDs."
+          ],
+          "limitations": [
+            "Usually costs more per gigabyte than HDDs.",
+            "Flash memory has finite write endurance."
+          ],
+          "applications": [
+            "Operating system installation.",
+            "Gaming.",
+            "Video editing.",
+            "Everyday file storage."
+          ],
+          "examples": [
+            "Samsung 990 PRO",
+            "Crucial MX500"
+          ],
+          "image": "images/hardware/ssd.jpg"
+        }
+      ]
+    }
+  ]
+}

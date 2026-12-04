@@ -1,0 +1,426 @@
+
+{
+  "softwareCategories": [
+    {
+      "id": "system-software",
+      "name": "System Software",
+      "subtitle": "The software that runs the computer",
+      "description": "System software is a collection of programs designed to manage computer hardware, control system operations and provide an environment in which application software can run. It acts as an intermediary between the computer hardware and the user or application programs.",
+      "importance": [
+        "Manages computer hardware and resources.",
+        "Provides an environment for running applications.",
+        "Controls essential computer operations.",
+        "Allows users to interact with computer systems."
+      ],
+      "components": [
+        {
+          "id": "operating-systems",
+          "name": "Operating Systems",
+          "overview": "An operating system (OS) is the main system software that manages computer hardware and software resources. It provides an interface through which users and applications interact with the computer.",
+          "howItWorks": "The operating system manages the processor, memory, storage and connected devices. It also schedules programs, manages files and provides services that applications use.",
+          "functions": [
+            "Managing memory and processor resources.",
+            "Controlling input and output devices.",
+            "Managing files and folders.",
+            "Providing a user interface.",
+            "Running and managing applications.",
+            "Managing system security and user accounts."
+          ],
+          "types": [
+            {
+              "name": "Desktop Operating Systems",
+              "description": "Designed for personal computers and workstations.",
+              "examples": ["Windows", "macOS", "Linux"]
+            },
+            {
+              "name": "Mobile Operating Systems",
+              "description": "Designed for smartphones and tablets.",
+              "examples": ["Android", "iOS"]
+            },
+            {
+              "name": "Server Operating Systems",
+              "description": "Designed to manage network services and provide resources to other computers.",
+              "examples": ["Windows Server", "Ubuntu Server"]
+            }
+          ],
+          "examples": ["Microsoft Windows 11", "Ubuntu Linux", "macOS"],
+          "applications": [
+            "Personal computing.",
+            "Business operations.",
+            "Mobile communication.",
+            "Server management."
+          ],
+          "image": "images/software/operating-system.jpg"
+        },
+        {
+          "id": "device-drivers",
+          "name": "Device Drivers",
+          "overview": "Device drivers are specialized programs that allow an operating system to communicate with and control hardware devices.",
+          "howItWorks": "A driver translates operating-system requests into instructions that a particular hardware device can understand. It also communicates device information back to the operating system.",
+          "functions": [
+            "Enabling communication between hardware and software.",
+            "Controlling connected devices.",
+            "Allowing operating systems to recognize hardware.",
+            "Supporting proper device operation."
+          ],
+          "types": [
+            {
+              "name": "Graphics Drivers",
+              "description": "Allow the operating system and applications to communicate with graphics hardware."
+            },
+            {
+              "name": "Audio Drivers",
+              "description": "Enable communication with sound devices."
+            },
+            {
+              "name": "Printer Drivers",
+              "description": "Allow computers to communicate with printers."
+            },
+            {
+              "name": "Network Drivers",
+              "description": "Enable communication with network adapters."
+            }
+          ],
+          "examples": [
+            "NVIDIA Graphics Driver",
+            "Realtek Audio Driver",
+            "HP Printer Driver"
+          ],
+          "applications": [
+            "Installing printers.",
+            "Using graphics cards.",
+            "Connecting to networks.",
+            "Operating audio devices."
+          ],
+          "image": "images/software/device-drivers.jpg"
+        },
+        {
+          "id": "firmware",
+          "name": "Firmware",
+          "overview": "Firmware is software stored in a hardware device that provides low-level instructions for controlling its operations.",
+          "howItWorks": "Firmware is stored in non-volatile memory within a device. It runs when the device starts and provides instructions that help the hardware initialize and operate.",
+          "functions": [
+            "Initializing hardware.",
+            "Controlling basic device operations.",
+            "Providing low-level hardware instructions.",
+            "Supporting system startup."
+          ],
+          "types": [
+            {
+              "name": "BIOS",
+              "description": "Traditional firmware used to initialize computer hardware and begin the boot process."
+            },
+            {
+              "name": "UEFI",
+              "description": "A modern firmware interface used to initialize hardware and start the operating system."
+            }
+          ],
+          "examples": [
+            "Motherboard UEFI Firmware",
+            "Router Firmware",
+            "SSD Firmware"
+          ],
+          "applications": [
+            "Computer startup.",
+            "Router operation.",
+            "Embedded devices.",
+            "Hardware management."
+          ],
+          "image": "images/software/firmware.jpg"
+        }
+      ]
+    },
+    {
+      "id": "application-software",
+      "name": "Application Software",
+      "subtitle": "Software that helps users get things done",
+      "description": "Application software consists of programs designed to help users perform specific tasks. These tasks may include writing documents, browsing the internet, communicating, editing media and managing information.",
+      "importance": [
+        "Helps users accomplish specific tasks.",
+        "Improves productivity.",
+        "Supports communication and collaboration.",
+        "Provides tools for education, entertainment and business."
+      ],
+      "components": [
+        {
+          "id": "word-processors",
+          "name": "Word Processing Software",
+          "overview": "Word processing software allows users to create, edit, format, save and print text-based documents.",
+          "howItWorks": "It provides editing and formatting tools that allow users to manipulate text and other document elements before saving or printing their work.",
+          "functions": [
+            "Creating documents.",
+            "Editing and formatting text.",
+            "Checking spelling and grammar.",
+            "Inserting tables and images.",
+            "Printing documents."
+          ],
+          "types": [
+            {
+              "name": "Desktop Word Processors",
+              "description": "Installed on a computer and used locally.",
+              "examples": ["Microsoft Word", "LibreOffice Writer"]
+            },
+            {
+              "name": "Online Word Processors",
+              "description": "Accessed through a web browser.",
+              "examples": ["Google Docs", "Microsoft Word Online"]
+            }
+          ],
+          "examples": [
+            "Microsoft Word",
+            "Google Docs",
+            "LibreOffice Writer"
+          ],
+          "applications": [
+            "Writing letters.",
+            "Preparing reports.",
+            "Creating school assignments.",
+            "Preparing business documents."
+          ],
+          "image": "images/software/word-processing.jpg"
+        },
+        {
+          "id": "spreadsheets",
+          "name": "Spreadsheet Software",
+          "overview": "Spreadsheet software allows users to organize, calculate, analyze and present information in rows and columns.",
+          "howItWorks": "Information is entered into cells arranged in rows and columns. Formulas and functions can be used to perform calculations and analyze data.",
+          "functions": [
+            "Performing calculations.",
+            "Organizing data.",
+            "Creating charts and graphs.",
+            "Analyzing numerical information.",
+            "Preparing budgets."
+          ],
+          "examples": [
+            "Microsoft Excel",
+            "Google Sheets",
+            "LibreOffice Calc"
+          ],
+          "applications": [
+            "Accounting.",
+            "Budget preparation.",
+            "Student result management.",
+            "Business data analysis."
+          ],
+          "image": "images/software/spreadsheets.jpg"
+        },
+        {
+          "id": "web-browsers",
+          "name": "Web Browsers",
+          "overview": "A web browser is an application that allows users to access and interact with websites and other resources on the World Wide Web.",
+          "howItWorks": "The browser sends requests to web servers, receives website resources and processes them to display web pages.",
+          "functions": [
+            "Accessing websites.",
+            "Displaying web pages.",
+            "Downloading files.",
+            "Managing bookmarks and browsing history.",
+            "Supporting web applications."
+          ],
+          "examples": [
+            "Google Chrome",
+            "Mozilla Firefox",
+            "Microsoft Edge",
+            "Safari"
+          ],
+          "applications": [
+            "Online research.",
+            "Online learning.",
+            "Web communication.",
+            "Accessing web applications."
+          ],
+          "image": "images/software/web-browser.jpg"
+        },
+        {
+          "id": "multimedia-software",
+          "name": "Multimedia Software",
+          "overview": "Multimedia software allows users to create, edit, play and manage audio, video, images and animations.",
+          "howItWorks": "It processes different media formats and provides tools for editing, combining, rendering or playing multimedia content.",
+          "functions": [
+            "Editing photographs.",
+            "Creating videos.",
+            "Playing audio and video.",
+            "Creating animations."
+          ],
+          "examples": [
+            "Adobe Photoshop",
+            "DaVinci Resolve",
+            "VLC Media Player",
+            "Audacity"
+          ],
+          "applications": [
+            "Photography.",
+            "Video production.",
+            "Music production.",
+            "Digital content creation."
+          ],
+          "image": "images/software/multimedia.jpg"
+        }
+      ]
+    },
+    {
+      "id": "programming-software",
+      "name": "Programming Software",
+      "subtitle": "The tools used to create software",
+      "description": "Programming software consists of tools that developers use to write, translate, test, debug and maintain computer programs.",
+      "importance": [
+        "Makes software development possible.",
+        "Helps programmers detect and correct errors.",
+        "Converts source code into executable instructions where necessary.",
+        "Supports the development of websites, applications and operating systems."
+      ],
+      "components": [
+        {
+          "id": "code-editors",
+          "name": "Code Editors",
+          "overview": "Code editors are applications designed to help programmers write and edit source code.",
+          "howItWorks": "They provide features such as syntax highlighting, code completion and file management to make writing and organizing code easier.",
+          "functions": [
+            "Writing source code.",
+            "Highlighting programming syntax.",
+            "Providing code suggestions.",
+            "Managing project files."
+          ],
+          "examples": [
+            "Visual Studio Code",
+            "Sublime Text",
+            "Notepad++"
+          ],
+          "applications": [
+            "Web development.",
+            "Software development.",
+            "Script writing."
+          ],
+          "image": "images/software/code-editor.jpg"
+        },
+        {
+          "id": "compilers",
+          "name": "Compilers",
+          "overview": "A compiler is a programming tool that translates source code into another form, often machine code or an intermediate representation.",
+          "howItWorks": "A compiler analyzes source code, checks for errors and translates it into a target representation that can be executed or processed further.",
+          "functions": [
+            "Translating source code.",
+            "Detecting certain programming errors.",
+            "Optimizing generated code."
+          ],
+          "examples": [
+            "GCC",
+            "Clang",
+            "Microsoft C# Compiler"
+          ],
+          "applications": [
+            "Building applications.",
+            "Developing operating systems.",
+            "Creating desktop software."
+          ],
+          "image": "images/software/compiler.jpg"
+        },
+        {
+          "id": "debuggers",
+          "name": "Debugging Tools",
+          "overview": "Debuggers are tools that help programmers identify, investigate and correct errors in software.",
+          "howItWorks": "A debugger allows a developer to pause program execution, inspect variables, examine program states and step through instructions.",
+          "functions": [
+            "Finding programming errors.",
+            "Inspecting variables.",
+            "Following program execution.",
+            "Investigating unexpected behavior."
+          ],
+          "examples": [
+            "Visual Studio Debugger",
+            "GDB",
+            "Chrome DevTools"
+          ],
+          "applications": [
+            "Software testing.",
+            "Web development.",
+            "Application maintenance."
+          ],
+          "image": "images/software/debugger.jpg"
+        }
+      ]
+    },
+    {
+      "id": "utility-software",
+      "name": "Utility Software",
+      "subtitle": "Keeping computers secure and efficient",
+      "description": "Utility software consists of programs designed to maintain, protect, manage and improve the performance and reliability of computer systems.",
+      "importance": [
+        "Helps protect computers from security threats.",
+        "Supports system maintenance.",
+        "Helps manage storage and files.",
+        "Assists with data backup and recovery."
+      ],
+      "components": [
+        {
+          "id": "antivirus",
+          "name": "Antivirus Software",
+          "overview": "Antivirus software is a security utility designed to detect, block and remove malicious software.",
+          "howItWorks": "It examines files, programs and system activity for known or suspicious threats using detection techniques such as signatures and behavioral analysis.",
+          "functions": [
+            "Detecting malware.",
+            "Blocking malicious files.",
+            "Scanning computer systems.",
+            "Quarantining suspicious files."
+          ],
+          "examples": [
+            "Microsoft Defender",
+            "Bitdefender",
+            "ESET NOD32"
+          ],
+          "applications": [
+            "Personal computer protection.",
+            "Business system security.",
+            "Malware prevention."
+          ],
+          "image": "images/software/antivirus.jpg"
+        },
+        {
+          "id": "backup-software",
+          "name": "Backup Software",
+          "overview": "Backup software creates copies of important data so that information can be restored if the original files are lost, damaged or deleted.",
+          "howItWorks": "It copies selected files or system data to another storage location according to user-selected settings or a schedule.",
+          "functions": [
+            "Creating data backups.",
+            "Scheduling automatic backups.",
+            "Restoring lost files.",
+            "Protecting important information."
+          ],
+          "examples": [
+            "Windows Backup",
+            "Acronis Cyber Protect",
+            "Veeam"
+          ],
+          "applications": [
+            "Personal data protection.",
+            "Business data recovery.",
+            "System restoration."
+          ],
+          "image": "images/software/backup.jpg"
+        },
+        {
+          "id": "file-compression",
+          "name": "File Compression Software",
+          "overview": "File compression software reduces the amount of space required to store files or combines multiple files into a single archive.",
+          "howItWorks": "It uses compression algorithms to represent data more efficiently. Some formats allow files to be compressed without losing information.",
+          "functions": [
+            "Reducing file sizes.",
+            "Combining files into archives.",
+            "Extracting compressed files.",
+            "Making file transfer more convenient."
+          ],
+          "examples": [
+            "7-Zip",
+            "WinRAR",
+            "WinZip"
+          ],
+          "applications": [
+            "File sharing.",
+            "Data archiving.",
+            "Storage management."
+          ],
+          "image": "images/software/compression.jpg"
+        }
+      ]
+    }
+  ]
+}
