@@ -1,6 +1,6 @@
 
 {
-  "Categories": [
+  "hardwareCategories": [
     {
       "id": "input",
       "name": "Input Devices",

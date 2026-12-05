@@ -1,7 +1,7 @@
 
 export function GetHardwareString(data) {
     console.log(data);
-    data.Categories.forEach(item => {
+    data.hardwareCategories.forEach(item => {
         let article = document.createElement("article");
         article.id = item.id
 
