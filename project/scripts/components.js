@@ -1,5 +1,6 @@
 import {GetComponentCategory} from "./fetchData.mjs";
-import {GetComponentString} from "./component.mjs";
+import {GetHardwareString} from "./hardware.mjs";
+import { GetSoftwareString } from "./software.mjs";
 
 
 
@@ -8,5 +9,6 @@ const hardwareUrl = "https://aejay22.github.io/wdd231/project/data/hardware-comp
 const softwareUrl = "https://aejay22.github.io/wdd231/project/data/software-component.json";
 
 
-GetComponentCategory(hardwareUrl, GetComponentString);
-GetComponentCategory(softwareUrl, GetComponentString);
+GetComponentCategory(hardwareUrl, GetHardwareString);
+GetComponentCategory(softwareUrl, GetSoftwareString);
+

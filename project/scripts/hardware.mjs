@@ -1,5 +1,5 @@
 
-export function GetComponentString(data) {
+export function GetHardwareString(data) {
     console.log(data);
     data.Categories.forEach(item => {
         let article = document.createElement("article");
