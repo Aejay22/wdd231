@@ -1,0 +1,378 @@
+{
+  "peoplewareCategories": [
+    {
+      "id": "computer-users",
+      "name": "Computer Users",
+      "subtitle": "People who use computer systems to perform tasks",
+      "description": "Computer users are people who interact with computer systems and applications to complete personal, educational, or professional activities.",
+      "importance": [
+        "Use computer systems to complete everyday tasks.",
+        "Provide the purpose for which computer systems are designed.",
+        "Create, process, store, and share information.",
+        "Help organizations carry out their activities."
+      ],
+      "components": [
+        {
+          "id": "end-users",
+          "name": "End Users",
+          "overview": "End users are people who use a computer system or application to carry out tasks without necessarily understanding how the system was developed or how it works internally.",
+          "responsibilities": [
+            "Use applications to complete assigned tasks.",
+            "Enter, process, and retrieve information.",
+            "Follow appropriate computer-use and security practices.",
+            "Report problems they cannot resolve."
+          ],
+          "skills": [
+            "Basic computer operation.",
+            "Using relevant software applications.",
+            "Managing files and folders.",
+            "Recognizing common security risks."
+          ],
+          "tools": [
+            "Desktop computers and laptops.",
+            "Word processors and spreadsheets.",
+            "Web browsers.",
+            "Email and communication applications."
+          ],
+          "importance": "End users make practical use of computer systems and help organizations achieve their goals.",
+          "applications": [
+            "Preparing documents.",
+            "Learning and research.",
+            "Communication.",
+            "Business and office tasks."
+          ],
+          "image": "images/peopleware/end-users.jpg"
+        },
+        {
+          "id": "power-users",
+          "name": "Power Users",
+          "overview": "Power users are experienced computer users who make use of advanced features and tools to perform complex tasks more efficiently.",
+          "responsibilities": [
+            "Use advanced application features.",
+            "Customize tools and workflows.",
+            "Analyze information using specialized software.",
+            "Help other users with advanced tasks when appropriate."
+          ],
+          "skills": [
+            "Advanced knowledge of relevant applications.",
+            "Problem-solving.",
+            "Data analysis.",
+            "Efficient file and workflow management."
+          ],
+          "tools": [
+            "Advanced spreadsheet applications.",
+            "Database applications.",
+            "Graphic design software.",
+            "Specialized productivity tools."
+          ],
+          "importance": "Power users can complete specialized tasks and make effective use of advanced computer capabilities.",
+          "applications": [
+            "Data analysis.",
+            "Graphic design.",
+            "Technical and scientific work.",
+            "Advanced office productivity."
+          ],
+          "image": "images/peopleware/power-users.jpg"
+        }
+      ]
+    },
+    {
+      "id": "it-professionals",
+      "name": "IT Professionals",
+      "subtitle": "People who manage and maintain computer infrastructure",
+      "description": "IT professionals plan, configure, maintain, and protect the technology systems that individuals and organizations depend on.",
+      "importance": [
+        "Keep computer systems and networks operating.",
+        "Protect information and technology resources.",
+        "Maintain reliable access to digital services.",
+        "Help organizations choose and manage technology."
+      ],
+      "components": [
+        {
+          "id": "system-administrators",
+          "name": "System Administrators",
+          "overview": "System administrators manage computer systems and servers to ensure that they operate reliably, securely, and efficiently.",
+          "responsibilities": [
+            "Install and configure operating systems.",
+            "Manage user accounts and permissions.",
+            "Monitor system performance.",
+            "Apply updates and maintain system security.",
+            "Troubleshoot system problems."
+          ],
+          "skills": [
+            "Operating-system administration.",
+            "Basic networking.",
+            "Scripting and automation.",
+            "Troubleshooting and security awareness."
+          ],
+          "tools": [
+            "Windows Server tools.",
+            "Linux command-line tools.",
+            "Monitoring utilities.",
+            "Backup and administration software."
+          ],
+          "importance": "System administrators help keep servers and computer systems available, secure, and properly maintained.",
+          "applications": [
+            "Managing organizational servers.",
+            "Maintaining computer accounts.",
+            "Supporting business systems.",
+            "Monitoring system health."
+          ],
+          "image": "images/peopleware/system-administrator.jpg"
+        },
+        {
+          "id": "network-administrators",
+          "name": "Network Administrators",
+          "overview": "Network administrators manage and maintain computer networks so that devices and users can communicate and share resources.",
+          "responsibilities": [
+            "Configure and maintain network equipment.",
+            "Monitor network performance.",
+            "Manage network access.",
+            "Troubleshoot connection problems.",
+            "Help protect networks from unauthorized access."
+          ],
+          "skills": [
+            "Networking fundamentals.",
+            "IP addressing and network configuration.",
+            "Network troubleshooting.",
+            "Network security awareness."
+          ],
+          "tools": [
+            "Routers and switches.",
+            "Network monitoring software.",
+            "Diagnostic command-line tools.",
+            "Network configuration utilities."
+          ],
+          "importance": "Network administrators help provide reliable and secure communication between computers and other connected devices.",
+          "applications": [
+            "Office and school networks.",
+            "Internet connectivity.",
+            "Shared printers and files.",
+            "Organizational communication systems."
+          ],
+          "image": "images/peopleware/network-administrator.jpg"
+        },
+        {
+          "id": "database-administrators",
+          "name": "Database Administrators",
+          "overview": "Database administrators manage databases to help ensure that information is organized, available, protected, and recoverable.",
+          "responsibilities": [
+            "Install and configure database systems.",
+            "Manage database access and permissions.",
+            "Monitor database performance.",
+            "Back up and restore data.",
+            "Maintain database reliability and security."
+          ],
+          "skills": [
+            "Database concepts.",
+            "SQL.",
+            "Data backup and recovery.",
+            "Database security and performance monitoring."
+          ],
+          "tools": [
+            "MySQL.",
+            "PostgreSQL.",
+            "Microsoft SQL Server tools.",
+            "Database monitoring and backup utilities."
+          ],
+          "importance": "Database administrators help organizations store, protect, organize, and retrieve important information.",
+          "applications": [
+            "Banking systems.",
+            "School information systems.",
+            "Business record management.",
+            "Web application databases."
+          ],
+          "image": "images/peopleware/database-administrator.jpg"
+        }
+      ]
+    },
+    {
+      "id": "software-development-team",
+      "name": "Software Development Team",
+      "subtitle": "People who plan, create, test, and improve software",
+      "description": "A software development team consists of people with different skills who work together to design, build, test, release, and maintain software products.",
+      "importance": [
+        "Turn user needs into working software.",
+        "Build and improve digital products.",
+        "Find and correct software defects.",
+        "Maintain software as requirements change."
+      ],
+      "components": [
+        {
+          "id": "software-developers",
+          "name": "Software Developers",
+          "overview": "Software developers create and maintain computer programs and applications using programming languages, development tools, and established software practices.",
+          "responsibilities": [
+            "Write and maintain source code.",
+            "Design software features.",
+            "Fix programming errors.",
+            "Review and improve code.",
+            "Work with other team members to build applications."
+          ],
+          "skills": [
+            "Programming and logical thinking.",
+            "Problem-solving.",
+            "Understanding data structures and algorithms.",
+            "Testing and debugging."
+          ],
+          "tools": [
+            "Visual Studio Code.",
+            "Programming languages such as JavaScript, Python, and C#.",
+            "Git and GitHub.",
+            "Development and testing tools."
+          ],
+          "importance": "Software developers turn ideas and requirements into applications that people and organizations can use.",
+          "applications": [
+            "Web application development.",
+            "Mobile application development.",
+            "Desktop software development.",
+            "Business software development."
+          ],
+          "image": "images/peopleware/software-developer.jpg"
+        },
+        {
+          "id": "web-developers",
+          "name": "Web Developers",
+          "overview": "Web developers build and maintain websites and web applications that people access through web browsers.",
+          "responsibilities": [
+            "Create website structure and layouts.",
+            "Develop interactive website features.",
+            "Connect websites to servers and databases when required.",
+            "Test websites across devices and browsers.",
+            "Maintain and improve website performance."
+          ],
+          "skills": [
+            "HTML and CSS.",
+            "JavaScript.",
+            "Responsive web design.",
+            "Problem-solving and debugging."
+          ],
+          "tools": [
+            "Visual Studio Code.",
+            "Web browsers and developer tools.",
+            "Git and GitHub.",
+            "Web frameworks and libraries."
+          ],
+          "importance": "Web developers make websites and browser-based applications available to users.",
+          "applications": [
+            "Business websites.",
+            "Online stores.",
+            "Educational websites.",
+            "Web-based management systems."
+          ],
+          "image": "images/peopleware/web-developer.jpg"
+        },
+        {
+          "id": "software-testers",
+          "name": "Software Testers",
+          "overview": "Software testers examine applications to identify defects and check whether the software behaves as expected.",
+          "responsibilities": [
+            "Check software features against requirements.",
+            "Identify and document defects.",
+            "Repeat tests after corrections are made.",
+            "Check usability and compatibility.",
+            "Communicate test findings to developers."
+          ],
+          "skills": [
+            "Attention to detail.",
+            "Logical and analytical thinking.",
+            "Writing clear bug reports.",
+            "Understanding software testing methods."
+          ],
+          "tools": [
+            "Browser developer tools.",
+            "Manual testing checklists.",
+            "Automated testing tools.",
+            "Issue-tracking software."
+          ],
+          "importance": "Software testers help improve software quality, reliability, and usability before and after release.",
+          "applications": [
+            "Website testing.",
+            "Mobile application testing.",
+            "Desktop application testing.",
+            "Software quality assurance."
+          ],
+          "image": "images/peopleware/software-tester.jpg"
+        }
+      ]
+    },
+    {
+      "id": "it-support-personnel",
+      "name": "IT Support Personnel",
+      "subtitle": "People who help users solve technology problems",
+      "description": "IT support personnel assist people and organizations with computer hardware, software, network, and other technology-related problems.",
+      "importance": [
+        "Help users resolve technical difficulties.",
+        "Reduce interruptions to work and learning.",
+        "Assist with setting up and maintaining devices.",
+        "Help users understand how to use technology."
+      ],
+      "components": [
+        {
+          "id": "help-desk-technicians",
+          "name": "Help Desk Technicians",
+          "overview": "Help desk technicians provide first-line assistance to users who experience computer, software, account, or connectivity problems.",
+          "responsibilities": [
+            "Receive and record support requests.",
+            "Guide users through basic troubleshooting.",
+            "Resolve common software and access problems.",
+            "Escalate complex issues to specialist teams.",
+            "Keep users informed about support requests."
+          ],
+          "skills": [
+            "Communication and customer service.",
+            "Basic computer troubleshooting.",
+            "Problem-solving.",
+            "Clear record keeping."
+          ],
+          "tools": [
+            "Help desk ticketing systems.",
+            "Remote support applications.",
+            "Knowledge bases.",
+            "Basic diagnostic utilities."
+          ],
+          "importance": "Help desk technicians provide users with a clear way to report problems and receive technical assistance.",
+          "applications": [
+            "School computer support.",
+            "Office IT support.",
+            "Account and software assistance.",
+            "Basic network troubleshooting."
+          ],
+          "image": "images/peopleware/help-desk-technician.jpg"
+        },
+        {
+          "id": "computer-technicians",
+          "name": "Computer Technicians",
+          "overview": "Computer technicians install, inspect, maintain, and repair computer hardware and help resolve related software and device problems.",
+          "responsibilities": [
+            "Set up computers and peripheral devices.",
+            "Inspect and diagnose computer problems.",
+            "Replace or install compatible components.",
+            "Perform routine maintenance.",
+            "Test computers after servicing."
+          ],
+          "skills": [
+            "Knowledge of computer components.",
+            "Hardware troubleshooting.",
+            "Safe equipment handling.",
+            "Basic operating-system installation and configuration."
+          ],
+          "tools": [
+            "Computer repair toolkits.",
+            "Diagnostic software.",
+            "Multimeters.",
+            "Operating-system installation media."
+          ],
+          "importance": "Computer technicians help keep computer equipment functional and extend its useful service life.",
+          "applications": [
+            "Computer repair shops.",
+            "School computer laboratories.",
+            "Office equipment maintenance.",
+            "Computer installation and setup."
+          ],
+          "image": "images/peopleware/computer-technician.jpg"
+        }
+      ]
+    }
+  ]
+}
