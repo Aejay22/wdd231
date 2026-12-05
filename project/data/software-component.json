@@ -1,6 +1,6 @@
 
 {
-  "softwareCategories": [
+  "Categories": [
     {
       "id": "system-software",
       "name": "System Software",
