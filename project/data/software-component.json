@@ -43,7 +43,18 @@
               "examples": ["Windows Server", "Ubuntu Server"]
             }
           ],
-          "examples": ["Microsoft Windows 11", "Ubuntu Linux", "macOS"],
+          "examples": [
+            "Microsoft Windows 11",
+            "Ubuntu Linux",
+            "macOS"
+          ],
+          "advantages": [
+            "Provides an organized interface for users.",
+            "Manages computer resources efficiently.",
+            "Allows multiple applications to run.",
+            "Supports file and device management.",
+            "Provides security features."
+          ],
           "applications": [
             "Personal computing.",
             "Business operations.",
@@ -86,6 +97,12 @@
             "Realtek Audio Driver",
             "HP Printer Driver"
           ],
+          "advantages": [
+            "Allow the operating system to communicate with hardware.",
+            "Help hardware devices function correctly.",
+            "Improve device compatibility.",
+            "Enable access to advanced hardware features."
+          ],
           "applications": [
             "Installing printers.",
             "Using graphics cards.",
@@ -119,6 +136,12 @@
             "Motherboard UEFI Firmware",
             "Router Firmware",
             "SSD Firmware"
+          ],
+          "advantages": [
+            "Provides essential instructions for hardware operation.",
+            "Allows devices to start and initialize properly.",
+            "Can operate independently of the main operating system.",
+            "Is stored in non-volatile memory."
           ],
           "applications": [
             "Computer startup.",
@@ -171,6 +194,13 @@
             "Google Docs",
             "LibreOffice Writer"
           ],
+          "advantages": [
+            "Makes document creation easier.",
+            "Allows quick editing and formatting.",
+            "Provides spelling and grammar tools.",
+            "Supports images, tables and other document elements.",
+            "Makes document storage and sharing convenient."
+          ],
           "applications": [
             "Writing letters.",
             "Preparing reports.",
@@ -195,6 +225,13 @@
             "Microsoft Excel",
             "Google Sheets",
             "LibreOffice Calc"
+          ],
+          "advantages": [
+            "Performs calculations quickly.",
+            "Organizes large amounts of data.",
+            "Makes data analysis easier.",
+            "Creates charts and graphs.",
+            "Allows calculations to be updated automatically."
           ],
           "applications": [
             "Accounting.",
@@ -222,6 +259,13 @@
             "Microsoft Edge",
             "Safari"
           ],
+          "advantages": [
+            "Provide access to information on the internet.",
+            "Support online communication and learning.",
+            "Allow users to access web applications.",
+            "Support downloading and uploading files.",
+            "Provide tools such as bookmarks and browsing history."
+          ],
           "applications": [
             "Online research.",
             "Online learning.",
@@ -246,6 +290,13 @@
             "DaVinci Resolve",
             "VLC Media Player",
             "Audacity"
+          ],
+          "advantages": [
+            "Makes audio and video editing possible.",
+            "Supports creative content production.",
+            "Allows users to combine different media formats.",
+            "Improves multimedia presentations.",
+            "Supports digital entertainment and communication."
           ],
           "applications": [
             "Photography.",
@@ -285,6 +336,13 @@
             "Sublime Text",
             "Notepad++"
           ],
+          "advantages": [
+            "Make writing and editing code easier.",
+            "Provide syntax highlighting.",
+            "Offer code completion and suggestions.",
+            "Help organize programming projects.",
+            "Support multiple programming languages."
+          ],
           "applications": [
             "Web development.",
             "Software development.",
@@ -306,6 +364,13 @@
             "GCC",
             "Clang",
             "Microsoft C# Compiler"
+          ],
+          "advantages": [
+            "Translate source code into a target representation.",
+            "Help detect programming errors.",
+            "Can optimize generated code.",
+            "Allow programs to be prepared for execution.",
+            "Support the development of different types of software."
           ],
           "applications": [
             "Building applications.",
@@ -329,6 +394,13 @@
             "Visual Studio Debugger",
             "GDB",
             "Chrome DevTools"
+          ],
+          "advantages": [
+            "Help identify programming errors.",
+            "Allow developers to inspect variables.",
+            "Make it easier to understand program execution.",
+            "Help locate the causes of unexpected behaviour.",
+            "Improve software reliability."
           ],
           "applications": [
             "Software testing.",
@@ -367,6 +439,13 @@
             "Bitdefender",
             "ESET NOD32"
           ],
+          "advantages": [
+            "Helps detect malicious software.",
+            "Provides protection against security threats.",
+            "Can quarantine suspicious files.",
+            "Supports regular system scanning.",
+            "Helps protect personal information."
+          ],
           "applications": [
             "Personal computer protection.",
             "Business system security.",
@@ -390,6 +469,13 @@
             "Acronis Cyber Protect",
             "Veeam"
           ],
+          "advantages": [
+            "Protects important files against data loss.",
+            "Allows automatic backup scheduling.",
+            "Makes data recovery easier.",
+            "Supports the protection of business information.",
+            "Provides additional copies of important data."
+          ],
           "applications": [
             "Personal data protection.",
             "Business data recovery.",
@@ -412,6 +498,13 @@
             "7-Zip",
             "WinRAR",
             "WinZip"
+          ],
+          "advantages": [
+            "Reduces the storage space required by files.",
+            "Makes file sharing more convenient.",
+            "Combines multiple files into archives.",
+            "Makes file organization easier.",
+            "Can reduce the time required to transfer files."
           ],
           "applications": [
             "File sharing.",
