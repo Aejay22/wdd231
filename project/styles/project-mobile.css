@@ -41,4 +41,8 @@
         background-color: rgb(237, 237, 84);
         border-bottom: 3px solid green;
     }
+    nav a:hover, .menu.show a[aria-current="page"]:hover{
+    background-color: rgb(178, 91, 91);
+    color: black;
+    }
 }

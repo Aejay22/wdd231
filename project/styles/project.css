@@ -96,3 +96,35 @@ h5{
 ul, ol{
     margin-left: 2rem;
 }
+nav a:hover, nav a[aria-current="page"]:hover{
+    background-color: rgb(178, 91, 91);
+    color: black;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+th, td{
+    padding: .5rem;
+    text-align: left;
+    border: 1px solid #b7b3b3;
+}
+thead{
+    background-color: royalblue;
+    color: white;
+}
+tbody tr:nth-child(odd){
+    background-color: #f2f2f2;
+}
+tbody tr:nth-child(even){
+    background-color: rgb(206, 195, 221);
+}
+#computer-tips{
+    border: 1px solid black;
+    margin-top: 1rem;
+    background-color: #b7b3b3;
+}
+#computer-tips table{
+    width: 99%;
+    margin: 0 auto;
+}
