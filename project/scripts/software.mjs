@@ -32,7 +32,7 @@ export const GetSoftwareString = (data)=>{
 
         item.components.forEach(component=>{
             let componentDiv = document.createElement("div");
-            let componentName = document.createElement("h5");
+            let componentName = document.createElement("h4");
             componentName.textContent = component.name;
             componentDiv.id = component.id;
 

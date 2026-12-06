@@ -1,0 +1,459 @@
+{
+  "hardwareTips": [
+    {
+      "id": "hardware-maintenance",
+      "name": "Hardware Maintenance",
+      "description": "Learn how to keep computer hardware clean and in good working condition.",
+      "tips": [
+        {
+          "id": "clean-your-computer",
+          "title": "Clean Your Computer Regularly",
+          "description": "Remove dust and dirt from your computer, keyboard, monitor and other peripherals using suitable cleaning materials.",
+          "importance": "Regular cleaning helps prevent dust buildup and overheating."
+        },
+        {
+          "id": "ensure-ventilation",
+          "title": "Ensure Proper Ventilation",
+          "description": "Keep air vents unobstructed and avoid placing your computer in enclosed spaces.",
+          "importance": "Proper airflow helps prevent excessive heat."
+        },
+        {
+          "id": "protect-from-liquid",
+          "title": "Keep Liquids Away",
+          "description": "Keep drinks and other liquids away from computers and electronic devices.",
+          "importance": "This reduces the risk of liquid damage."
+        },
+        {
+          "id": "check-cables",
+          "title": "Inspect Your Cables",
+          "description": "Check power and connection cables for visible damage and ensure they are properly connected.",
+          "importance": "Good cable condition helps maintain reliable connections."
+        }
+      ]
+    },
+    {
+      "id": "hardware-handling",
+      "name": "Hardware Handling",
+      "description": "Understand how to handle and protect computer components.",
+      "tips": [
+        {
+          "id": "handle-components-carefully",
+          "title": "Handle Components Carefully",
+          "description": "Hold computer components by their edges and avoid touching exposed electrical contacts.",
+          "importance": "Careful handling reduces the risk of physical damage."
+        },
+        {
+          "id": "prevent-static-electricity",
+          "title": "Protect Components from Static Electricity",
+          "description": "Use appropriate anti-static precautions when handling internal computer components.",
+          "importance": "Static electricity can damage sensitive electronic components."
+        },
+        {
+          "id": "use-compatible-components",
+          "title": "Choose Compatible Components",
+          "description": "Check motherboard compatibility, supported memory, storage interfaces and power requirements before purchasing components.",
+          "importance": "Compatible components help ensure proper operation."
+        }
+      ]
+    },
+    {
+      "id": "hardware-troubleshooting",
+      "name": "Basic Hardware Troubleshooting",
+      "description": "Learn how to recognize and investigate common computer hardware problems.",
+      "tips": [
+        {
+          "id": "computer-wont-start",
+          "title": "Computer Will Not Start",
+          "description": "Check the power connection, power outlet and external power switch. Seek technical assistance if the problem continues.",
+          "importance": "Basic checks can help identify simple power-related problems."
+        },
+        {
+          "id": "monitor-no-signal",
+          "title": "Monitor Shows No Signal",
+          "description": "Check whether the monitor is powered on and whether its display cable is properly connected.",
+          "importance": "A loose connection can prevent the monitor from receiving a display signal."
+        },
+        {
+          "id": "overheating",
+          "title": "Computer Overheating",
+          "description": "Check that ventilation openings are clear and that the computer has enough space for airflow.",
+          "importance": "Excessive heat can affect computer performance and component reliability."
+        },
+        {
+          "id": "keyboard-not-working",
+          "title": "Keyboard Is Not Responding",
+          "description": "Check the keyboard connection, try another USB port if applicable, and restart the computer if necessary.",
+          "importance": "These checks can help identify connection-related problems."
+        }
+      ]
+    },
+    {
+      "id": "hardware-usage",
+      "name": "Hardware Usage Tips",
+      "description": "Discover ways to use computer hardware effectively and responsibly.",
+      "tips": [
+        {
+          "id": "choose-right-storage",
+          "title": "Choose the Right Storage Device",
+          "description": "Understand the differences between HDDs and SSDs when selecting storage for your computer.",
+          "importance": "The right storage device can improve loading speeds and storage capacity."
+        },
+        {
+          "id": "use-surge-protection",
+          "title": "Use Power Protection",
+          "description": "Consider using a suitable surge protector or UPS to protect equipment from power disturbances.",
+          "importance": "Power protection can reduce the risk of electrical damage and unexpected shutdowns."
+        },
+        {
+          "id": "upgrade-when-needed",
+          "title": "Upgrade When Necessary",
+          "description": "Consider upgrading compatible components such as RAM or storage when your computer needs better performance.",
+          "importance": "Appropriate upgrades can extend the useful life of a computer."
+        }
+      ]
+    },
+    {
+      "id": "computer-tips-shortcuts",
+      "name": "Computer Tips & Shortcuts",
+      "description": "Learn useful Windows keyboard shortcuts for editing text, managing files, controlling windows, browsing the web and accessing system features.",
+      "tips": [
+        {
+          "id": "copy",
+          "group": "Text Editing Shortcuts",
+          "title": "Copy",
+          "shortcut": "Ctrl + C",
+          "description": "Copies selected text or items.",
+          "importance": "Copy helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "paste",
+          "group": "Text Editing Shortcuts",
+          "title": "Paste",
+          "shortcut": "Ctrl + V",
+          "description": "Inserts copied or cut content.",
+          "importance": "Paste helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "cut",
+          "group": "Text Editing Shortcuts",
+          "title": "Cut",
+          "shortcut": "Ctrl + X",
+          "description": "Removes selected content and places it on the clipboard.",
+          "importance": "Cut helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "undo",
+          "group": "Text Editing Shortcuts",
+          "title": "Undo",
+          "shortcut": "Ctrl + Z",
+          "description": "Reverses the last action.",
+          "importance": "Undo helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "redo",
+          "group": "Text Editing Shortcuts",
+          "title": "Redo",
+          "shortcut": "Ctrl + Y",
+          "description": "Restores an action that was undone.",
+          "importance": "Redo helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "select-all",
+          "group": "Text Editing Shortcuts",
+          "title": "Select All",
+          "shortcut": "Ctrl + A",
+          "description": "Selects all content in the active area.",
+          "importance": "Select All helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "find",
+          "group": "Text Editing Shortcuts",
+          "title": "Find",
+          "shortcut": "Ctrl + F",
+          "description": "Searches for a word or phrase.",
+          "importance": "Find helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "replace",
+          "group": "Text Editing Shortcuts",
+          "title": "Replace",
+          "shortcut": "Ctrl + H",
+          "description": "Finds and replaces text in supported applications.",
+          "importance": "Replace helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "save",
+          "group": "Text Editing Shortcuts",
+          "title": "Save",
+          "shortcut": "Ctrl + S",
+          "description": "Saves the current document or project.",
+          "importance": "Save helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "bold",
+          "group": "Text Editing Shortcuts",
+          "title": "Bold",
+          "shortcut": "Ctrl + B",
+          "description": "Makes selected text bold in supported applications.",
+          "importance": "Bold helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "new-folder",
+          "group": "File Management Shortcuts",
+          "title": "New Folder",
+          "shortcut": "Ctrl + Shift + N",
+          "description": "Creates a new folder in File Explorer.",
+          "importance": "New Folder helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "rename",
+          "group": "File Management Shortcuts",
+          "title": "Rename",
+          "shortcut": "F2",
+          "description": "Renames the selected file or folder.",
+          "importance": "Rename helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "delete",
+          "group": "File Management Shortcuts",
+          "title": "Delete",
+          "shortcut": "Delete",
+          "description": "Moves selected items to the Recycle Bin.",
+          "importance": "Delete helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "permanent-delete",
+          "group": "File Management Shortcuts",
+          "title": "Permanent Delete",
+          "shortcut": "Shift + Delete",
+          "description": "Deletes selected items without sending them to the Recycle Bin.",
+          "importance": "Permanent Delete helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "open-file-explorer",
+          "group": "File Management Shortcuts",
+          "title": "Open File Explorer",
+          "shortcut": "Win + E",
+          "description": "Opens File Explorer.",
+          "importance": "Open File Explorer helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "file-properties",
+          "group": "File Management Shortcuts",
+          "title": "File Properties",
+          "shortcut": "Alt + Enter",
+          "description": "Displays properties of the selected file or folder.",
+          "importance": "File Properties helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "refresh",
+          "group": "File Management Shortcuts",
+          "title": "Refresh",
+          "shortcut": "F5",
+          "description": "Refreshes the active window.",
+          "importance": "Refresh helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "open",
+          "group": "File Management Shortcuts",
+          "title": "Open",
+          "shortcut": "Enter",
+          "description": "Opens the selected file, folder or item.",
+          "importance": "Open helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "switch-applications",
+          "group": "Window Management Shortcuts",
+          "title": "Switch Applications",
+          "shortcut": "Alt + Tab",
+          "description": "Switches between open applications.",
+          "importance": "Switch Applications helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "close-window",
+          "group": "Window Management Shortcuts",
+          "title": "Close Window",
+          "shortcut": "Alt + F4",
+          "description": "Closes the active application window.",
+          "importance": "Close Window helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "show-desktop",
+          "group": "Window Management Shortcuts",
+          "title": "Show Desktop",
+          "shortcut": "Win + D",
+          "description": "Shows the desktop or restores open windows.",
+          "importance": "Show Desktop helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "lock-computer",
+          "group": "Window Management Shortcuts",
+          "title": "Lock Computer",
+          "shortcut": "Win + L",
+          "description": "Locks the computer.",
+          "importance": "Lock Computer helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "maximize-window",
+          "group": "Window Management Shortcuts",
+          "title": "Maximize Window",
+          "shortcut": "Win + Up Arrow",
+          "description": "Maximizes the active window.",
+          "importance": "Maximize Window helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "minimize-window",
+          "group": "Window Management Shortcuts",
+          "title": "Minimize Window",
+          "shortcut": "Win + Down Arrow",
+          "description": "Minimizes the active window when supported.",
+          "importance": "Minimize Window helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "snap-left",
+          "group": "Window Management Shortcuts",
+          "title": "Snap Window Left",
+          "shortcut": "Win + Left Arrow",
+          "description": "Snaps the active window to the left side of the screen.",
+          "importance": "Snap Window Left helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "snap-right",
+          "group": "Window Management Shortcuts",
+          "title": "Snap Window Right",
+          "shortcut": "Win + Right Arrow",
+          "description": "Snaps the active window to the right side of the screen.",
+          "importance": "Snap Window Right helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "new-tab",
+          "group": "Web Browser Shortcuts",
+          "title": "New Tab",
+          "shortcut": "Ctrl + T",
+          "description": "Opens a new browser tab.",
+          "importance": "New Tab helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "close-tab",
+          "group": "Web Browser Shortcuts",
+          "title": "Close Tab",
+          "shortcut": "Ctrl + W",
+          "description": "Closes the current tab.",
+          "importance": "Close Tab helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "reopen-closed-tab",
+          "group": "Web Browser Shortcuts",
+          "title": "Reopen Closed Tab",
+          "shortcut": "Ctrl + Shift + T",
+          "description": "Reopens the most recently closed tab.",
+          "importance": "Reopen Closed Tab helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "new-browser-window",
+          "group": "Web Browser Shortcuts",
+          "title": "New Browser Window",
+          "shortcut": "Ctrl + N",
+          "description": "Opens a new browser window.",
+          "importance": "New Browser Window helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "refresh-page",
+          "group": "Web Browser Shortcuts",
+          "title": "Refresh Page",
+          "shortcut": "Ctrl + R",
+          "description": "Reloads the current webpage.",
+          "importance": "Refresh Page helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "address-bar",
+          "group": "Web Browser Shortcuts",
+          "title": "Address Bar",
+          "shortcut": "Ctrl + L",
+          "description": "Selects the browser address bar.",
+          "importance": "Address Bar helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "bookmark-page",
+          "group": "Web Browser Shortcuts",
+          "title": "Bookmark Page",
+          "shortcut": "Ctrl + D",
+          "description": "Bookmarks the current webpage.",
+          "importance": "Bookmark Page helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "downloads",
+          "group": "Web Browser Shortcuts",
+          "title": "Downloads",
+          "shortcut": "Ctrl + J",
+          "description": "Opens the browser downloads page.",
+          "importance": "Downloads helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "open-settings",
+          "group": "Windows System Shortcuts",
+          "title": "Open Settings",
+          "shortcut": "Win + I",
+          "description": "Opens Windows Settings.",
+          "importance": "Open Settings helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "quick-link-menu",
+          "group": "Windows System Shortcuts",
+          "title": "Quick Link Menu",
+          "shortcut": "Win + X",
+          "description": "Opens the Windows Quick Link menu.",
+          "importance": "Quick Link Menu helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "search",
+          "group": "Windows System Shortcuts",
+          "title": "Search",
+          "shortcut": "Win + S",
+          "description": "Opens Windows Search.",
+          "importance": "Search helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "clipboard-history",
+          "group": "Windows System Shortcuts",
+          "title": "Clipboard History",
+          "shortcut": "Win + V",
+          "description": "Opens clipboard history when the feature is enabled.",
+          "importance": "Clipboard History helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "screenshot",
+          "group": "Windows System Shortcuts",
+          "title": "Screenshot",
+          "shortcut": "Win + Shift + S",
+          "description": "Opens the screen snipping interface.",
+          "importance": "Screenshot helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "task-manager",
+          "group": "Windows System Shortcuts",
+          "title": "Task Manager",
+          "shortcut": "Ctrl + Shift + Esc",
+          "description": "Opens Task Manager.",
+          "importance": "Task Manager helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "emoji-panel",
+          "group": "Windows System Shortcuts",
+          "title": "Emoji Panel",
+          "shortcut": "Win + .",
+          "description": "Opens the emoji and symbols panel.",
+          "importance": "Emoji Panel helps users work more efficiently using the keyboard."
+        },
+        {
+          "id": "quick-settings",
+          "group": "Windows System Shortcuts",
+          "title": "Quick Settings",
+          "shortcut": "Win + A",
+          "description": "Opens Quick Settings in Windows 11.",
+          "importance": "Quick Settings helps users work more efficiently using the keyboard."
+        }
+      ]
+    }
+  ]
+}
