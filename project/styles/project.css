@@ -128,3 +128,19 @@ tbody tr:nth-child(even){
     width: 99%;
     margin: 0 auto;
 }
+.make{
+    display: flex;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    gap: 20px;
+    background-color: rgb(161, 217, 168);
+    padding: 1rem;
+}
+.make article{
+    border: 1px0 solid black;
+    flex: 0 0 250px;
+}
+.make img{
+    width: auto;
+    height: 400px;
+}

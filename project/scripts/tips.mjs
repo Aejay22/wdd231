@@ -60,6 +60,7 @@ export async function GetTipsString(data){
                 thead.innerHTML = `
                 <tr>
                     <th>Shortcut</th>
+                    <th>Title</th>
                     <th>Description</th>
                 </tr>
                 `;
@@ -70,6 +71,7 @@ export async function GetTipsString(data){
 
                     row.innerHTML = `
                         <td>${item.shortcut}</td>
+                        <td>${item.title}</td>
                         <td>${item.description}</td>
                     `;
                     tbody.appendChild(row);

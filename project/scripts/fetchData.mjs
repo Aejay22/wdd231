@@ -1,4 +1,4 @@
-export async function GetComponentCategory(url, getHardwareString, url2 = "", url3="") {
+export async function GetComponentCategory(url, getHardwareString, url2 = "", url3="", url4="") {
     try {
         const response = await fetch(url);
 
@@ -25,8 +25,17 @@ export async function GetComponentCategory(url, getHardwareString, url2 = "", ur
             }
             data3= await response3.json();
         }
+        let data4 = "";
 
-        return getHardwareString(data, data2, data3);
+        if(url4){
+            const response4 = await fetch(url4);
+            if(!response4.ok){
+                throw new Error(`Response failed with status ${response4.status}`);
+            }
+            data4= await response4.json();
+        }
+
+        return getHardwareString(data, data2, data3, data4);
     } catch (error) {
         console.error(error);
     }
