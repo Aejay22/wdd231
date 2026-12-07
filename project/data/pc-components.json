@@ -1014,7 +1014,7 @@
         "typicalLengthMM": 310
       }
     ],
-    "storage": [
+    "storages": [
       {
         "id": "st001",
         "name": "Kingston NV2 500GB",
@@ -1203,7 +1203,7 @@
         "currency": "NGN"
       }
     ],
-    "powerSupplies": [
+    "psus": [
       {
         "id": "psu001",
         "name": "Corsair CV550",
@@ -1511,7 +1511,7 @@
         "currency": "NGN"
       }
     ],
-    "cpuCoolers": [
+    "coolers": [
       {
         "id": "cool001",
         "name": "DeepCool AK400",
