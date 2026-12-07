@@ -129,18 +129,28 @@ tbody tr:nth-child(even){
     margin: 0 auto;
 }
 .make{
+    margin: 0 auto;
     display: flex;
     overflow-x: auto;
     scroll-behavior: smooth;
     gap: 20px;
     background-color: rgb(161, 217, 168);
-    padding: 1rem;
 }
 .make article{
-    border: 1px0 solid black;
+    border: 1px solid black;
     flex: 0 0 250px;
 }
+.make figure{
+    height: 100%;
+}
 .make img{
-    width: auto;
-    height: 400px;
+    width: 200px;
+    height: auto;
+}
+figcaption{
+    height: 100%;
+    padding: 1rem;
+}
+figure{
+    background-color: blanchedalmond;
 }
