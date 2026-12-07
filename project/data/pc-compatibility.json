@@ -1,0 +1,179 @@
+{
+  "compatibilityRules": [
+    {
+      "id": "comp001",
+      "name": "CPU and motherboard socket",
+      "componentA": "cpus",
+      "componentB": "motherboards",
+      "propertyA": "socket",
+      "propertyB": "socket",
+      "rule": "mustMatch",
+      "message": "The processor socket does not match the motherboard socket.",
+      "severity": "error",
+      "howToFix": "Pick a motherboard with the same socket as the CPU (AM4, AM5 or LGA1700)."
+    },
+    {
+      "id": "comp002",
+      "name": "RAM and motherboard generation",
+      "componentA": "rams",
+      "componentB": "motherboards",
+      "propertyA": "ramType",
+      "propertyB": "ramType",
+      "rule": "mustMatch",
+      "message": "The RAM generation is not supported by this motherboard.",
+      "severity": "error",
+      "howToFix": "Pick RAM with the same type (DDR4 or DDR5) as the motherboard."
+    },
+    {
+      "id": "comp003",
+      "name": "Motherboard and case form factor",
+      "componentA": "motherboards",
+      "componentB": "cases",
+      "propertyA": "formFactor",
+      "propertyB": "formFactors",
+      "rule": "mustBeIncluded",
+      "message": "The motherboard may not fit inside this case.",
+      "severity": "error",
+      "howToFix": "Pick a bigger case or a smaller motherboard."
+    },
+    {
+      "id": "comp004",
+      "name": "GPU and power supply",
+      "componentA": "gpus",
+      "componentB": "powerSupplies",
+      "propertyA": "recommendedPsuWatts",
+      "propertyB": "wattage",
+      "rule": "minimumValue",
+      "message": "The power supply may not provide sufficient recommended wattage.",
+      "severity": "warning",
+      "howToFix": "Pick a power supply with at least the recommended wattage of the graphics card."
+    },
+    {
+      "id": "comp005",
+      "name": "CPU and cooler socket",
+      "componentA": "cpus",
+      "componentB": "cpuCoolers",
+      "propertyA": "socket",
+      "propertyB": "supportedSockets",
+      "rule": "mustBeIncluded",
+      "message": "The CPU cooler does not support this processor socket.",
+      "severity": "error",
+      "howToFix": "Pick a cooler that lists the CPU's socket in supportedSockets."
+    },
+    {
+      "id": "comp006",
+      "name": "CPU and RAM type",
+      "componentA": "cpus",
+      "componentB": "rams",
+      "propertyA": "memoryType",
+      "propertyB": "ramType",
+      "rule": "mustBeIncluded",
+      "severity": "error",
+      "message": "This processor does not support this type of RAM.",
+      "howToFix": "Choose RAM type that appears in the CPU's memoryType list."
+    },
+    {
+      "id": "comp007",
+      "name": "Processor needs a graphics source",
+      "componentA": "cpus",
+      "componentB": "gpus",
+      "propertyA": "integratedGraphics",
+      "propertyB": null,
+      "rule": "requiresGpuIfFalse",
+      "severity": "error",
+      "message": "This processor has no built-in graphics, so the PC will have no display without a graphics card.",
+      "howToFix": "Add a graphics card, or choose a CPU with integratedGraphics = true."
+    },
+    {
+      "id": "comp008",
+      "name": "RAM sticks and motherboard slots",
+      "componentA": "rams",
+      "componentB": "motherboards",
+      "propertyA": "modules",
+      "propertyB": "memorySlots",
+      "rule": "lessOrEqual",
+      "severity": "error",
+      "message": "This RAM kit has more sticks than the motherboard has slots.",
+      "howToFix": "Choose a kit with fewer sticks or a board with more slots."
+    },
+    {
+      "id": "comp009",
+      "name": "RAM size and motherboard maximum",
+      "componentA": "rams",
+      "componentB": "motherboards",
+      "propertyA": "capacityGB",
+      "propertyB": "maxMemoryGB",
+      "rule": "lessOrEqual",
+      "severity": "error",
+      "message": "The motherboard cannot support this much RAM.",
+      "howToFix": "Choose a smaller RAM kit or a board with a higher maxMemoryGB."
+    },
+    {
+      "id": "comp010",
+      "name": "CPU cooler height and case",
+      "componentA": "cpuCoolers",
+      "componentB": "cases",
+      "propertyA": "heightMM",
+      "propertyB": "maxCoolerHeightMM",
+      "rule": "lessOrEqual",
+      "severity": "error",
+      "message": "The CPU cooler is too tall for this case.",
+      "howToFix": "Choose a shorter cooler or a case with a higher maxCoolerHeightMM."
+    },
+    {
+      "id": "comp011",
+      "name": "Graphics card length and case",
+      "componentA": "gpus",
+      "componentB": "cases",
+      "propertyA": "typicalLengthMM",
+      "propertyB": "maxGpuLengthMM",
+      "rule": "lessOrEqual",
+      "severity": "warning",
+      "message": "The graphics card may be too long for this case.",
+      "howToFix": "Check the exact length of the card model, or choose a bigger case."
+    },
+    {
+      "id": "comp012",
+      "name": "Liquid cooler radiator and case",
+      "componentA": "cpuCoolers",
+      "componentB": "cases",
+      "propertyA": "radiatorSizeMM",
+      "propertyB": "maxRadiatorMM",
+      "rule": "lessOrEqual",
+      "severity": "error",
+      "message": "The radiator is too big for this case.",
+      "howToFix": "Choose a smaller radiator or a case that supports it."
+    },
+    {
+      "id": "comp013",
+      "name": "Number of storage drives and M.2 slots",
+      "componentA": "storage",
+      "componentB": "motherboards",
+      "propertyA": "formFactor",
+      "propertyB": "m2Slots",
+      "rule": "countM2AtMostSlots",
+      "severity": "error",
+      "message": "You chose more M.2 drives than the motherboard has M.2 slots.",
+      "howToFix": "Use fewer M.2 drives or a SATA drive instead."
+    },
+    {
+      "id": "comp014",
+      "name": "CPU needs a cooler",
+      "componentA": "cpus",
+      "componentB": "cpuCoolers",
+      "propertyA": "includedCooler",
+      "propertyB": null,
+      "rule": "requiresCoolerIfFalse",
+      "severity": "error",
+      "message": "This processor does not come with a cooler, so you must buy one.",
+      "howToFix": "Add a CPU cooler from the cooler list."
+    }
+  ],
+  "powerRule": {
+    "id": "power001",
+    "name": "Total power estimate",
+    "formula": "cpu.tdpWatts + gpu.powerWatts + 100 (for board, RAM, drives, fans)",
+    "psuMustBeAtLeast": "estimate x 1.5 (safe headroom)",
+    "message": "The power supply is too small for the total power this PC needs."
+  }
+}

@@ -1,0 +1,447 @@
+{
+  "recommendations": [
+    {
+      "id": "rec001",
+      "purpose": "gaming",
+      "priority": [
+        "gpu",
+        "cpu",
+        "ram",
+        "storage"
+      ],
+      "minimum": {
+        "cpuCores": 6,
+        "ramGB": 16,
+        "gpuVramGB": 8,
+        "storageGB": 500
+      },
+      "preferred": {
+        "cpuCores": 8,
+        "ramGB": 32,
+        "gpuVramGB": 12,
+        "storageGB": 1000
+      },
+      "tip": "The graphics card matters most. Spend most of your money on it."
+    },
+    {
+      "id": "rec002",
+      "purpose": "programming",
+      "priority": [
+        "cpu",
+        "ram",
+        "storage"
+      ],
+      "minimum": {
+        "cpuCores": 4,
+        "ramGB": 16,
+        "storageGB": 512
+      },
+      "preferred": {
+        "cpuCores": 8,
+        "ramGB": 32,
+        "storageGB": 1000
+      },
+      "tip": "More RAM and a fast SSD make compiling and running tools smooth."
+    },
+    {
+      "id": "rec003",
+      "purpose": "video-editing",
+      "priority": [
+        "cpu",
+        "ram",
+        "gpu",
+        "storage"
+      ],
+      "minimum": {
+        "cpuCores": 6,
+        "ramGB": 16,
+        "gpuVramGB": 8,
+        "storageGB": 512
+      },
+      "preferred": {
+        "cpuCores": 8,
+        "ramGB": 32,
+        "gpuVramGB": 12,
+        "storageGB": 2000
+      },
+      "tip": "Video editing loves CPU cores and RAM. Use an NVMe drive for projects."
+    },
+    {
+      "id": "rec004",
+      "purpose": "3d-modelling",
+      "priority": [
+        "gpu",
+        "ram",
+        "cpu",
+        "storage"
+      ],
+      "minimum": {
+        "cpuCores": 8,
+        "ramGB": 32,
+        "gpuVramGB": 8,
+        "storageGB": 1000
+      },
+      "preferred": {
+        "cpuCores": 12,
+        "ramGB": 64,
+        "gpuVramGB": 16,
+        "storageGB": 2000
+      },
+      "tip": "Get a strong GPU with lots of VRAM for rendering."
+    },
+    {
+      "id": "rec005",
+      "purpose": "office",
+      "priority": [
+        "cpu",
+        "ram",
+        "storage"
+      ],
+      "minimum": {
+        "cpuCores": 4,
+        "ramGB": 8,
+        "storageGB": 256
+      },
+      "preferred": {
+        "cpuCores": 6,
+        "ramGB": 16,
+        "storageGB": 512
+      },
+      "tip": "Any modern 4-6 core CPU and an SSD is enough. A graphics card is not needed."
+    },
+    {
+      "id": "rec006",
+      "purpose": "machine-learning",
+      "priority": [
+        "gpu",
+        "ram",
+        "cpu",
+        "storage"
+      ],
+      "minimum": {
+        "cpuCores": 8,
+        "ramGB": 32,
+        "gpuVramGB": 8,
+        "storageGB": 1000
+      },
+      "preferred": {
+        "cpuCores": 12,
+        "ramGB": 64,
+        "gpuVramGB": 16,
+        "storageGB": 2000
+      },
+      "tip": "VRAM is the key. More VRAM lets you train bigger models."
+    },
+    {
+      "id": "rec007",
+      "purpose": "web-development",
+      "priority": [
+        "cpu",
+        "ram",
+        "storage"
+      ],
+      "minimum": {
+        "cpuCores": 4,
+        "ramGB": 16,
+        "storageGB": 512
+      },
+      "preferred": {
+        "cpuCores": 6,
+        "ramGB": 32,
+        "storageGB": 1000
+      },
+      "tip": "No graphics card needed. Choose a CPU with built-in graphics to save money."
+    },
+    {
+      "id": "rec008",
+      "purpose": "graphic-design",
+      "priority": [
+        "ram",
+        "cpu",
+        "storage"
+      ],
+      "minimum": {
+        "cpuCores": 6,
+        "ramGB": 16,
+        "storageGB": 512
+      },
+      "preferred": {
+        "cpuCores": 8,
+        "ramGB": 32,
+        "storageGB": 1000
+      },
+      "tip": "RAM matters for big image files. A graphics card helps but is optional."
+    },
+    {
+      "id": "rec009",
+      "purpose": "data-science",
+      "priority": [
+        "ram",
+        "cpu",
+        "storage"
+      ],
+      "minimum": {
+        "cpuCores": 6,
+        "ramGB": 32,
+        "storageGB": 1000
+      },
+      "preferred": {
+        "cpuCores": 8,
+        "ramGB": 64,
+        "storageGB": 2000
+      },
+      "tip": "Large datasets need lots of RAM."
+    },
+    {
+      "id": "rec010",
+      "purpose": "education",
+      "priority": [
+        "storage",
+        "ram",
+        "cpu"
+      ],
+      "minimum": {
+        "cpuCores": 4,
+        "ramGB": 8,
+        "storageGB": 256
+      },
+      "preferred": {
+        "cpuCores": 6,
+        "ramGB": 16,
+        "storageGB": 512
+      },
+      "tip": "A cheap PC with built-in graphics and an SSD is enough."
+    },
+    {
+      "id": "rec011",
+      "purpose": "streaming",
+      "priority": [
+        "cpu",
+        "gpu",
+        "ram",
+        "storage"
+      ],
+      "minimum": {
+        "cpuCores": 8,
+        "ramGB": 16,
+        "gpuVramGB": 8,
+        "storageGB": 1000
+      },
+      "preferred": {
+        "cpuCores": 12,
+        "ramGB": 32,
+        "gpuVramGB": 12,
+        "storageGB": 2000
+      },
+      "tip": "Streaming and gaming together needs a strong CPU and GPU."
+    },
+    {
+      "id": "rec012",
+      "purpose": "virtualization",
+      "priority": [
+        "ram",
+        "cpu",
+        "storage"
+      ],
+      "minimum": {
+        "cpuCores": 8,
+        "ramGB": 32,
+        "storageGB": 1000
+      },
+      "preferred": {
+        "cpuCores": 12,
+        "ramGB": 64,
+        "storageGB": 2000
+      },
+      "tip": "Each virtual machine uses its own RAM and cores."
+    },
+    {
+      "id": "rec013",
+      "purpose": "everyday",
+      "priority": [
+        "storage",
+        "ram",
+        "cpu"
+      ],
+      "minimum": {
+        "cpuCores": 4,
+        "ramGB": 8,
+        "storageGB": 256
+      },
+      "preferred": {
+        "cpuCores": 6,
+        "ramGB": 16,
+        "storageGB": 512
+      },
+      "tip": "Choose a CPU with built-in graphics and an SSD."
+    }
+  ],
+  "suggestedBuilds": [
+    {
+      "id": "build001",
+      "name": "Study & Office PC",
+      "budgetId": "budget001",
+      "purposes": [
+        "education",
+        "office",
+        "everyday",
+        "web-development"
+      ],
+      "parts": {
+        "cpu": "cpu002",
+        "motherboard": "mb001",
+        "ram": "ram001",
+        "gpu": null,
+        "storage": [
+          "st001"
+        ],
+        "psu": "psu001",
+        "case": "case003",
+        "cooler": null
+      },
+      "image": {
+        "file": "images/builds/build001.webp",
+        "searchName": "Study & Office PC PC",
+        "altText": "Study & Office PC",
+        "status": "needed"
+      }
+    },
+    {
+      "id": "build002",
+      "name": "Entry Gaming PC",
+      "budgetId": "budget002",
+      "purposes": [
+        "gaming"
+      ],
+      "parts": {
+        "cpu": "cpu001",
+        "motherboard": "mb001",
+        "ram": "ram001",
+        "gpu": "gpu001",
+        "storage": [
+          "st006"
+        ],
+        "psu": "psu001",
+        "case": "case004",
+        "cooler": null
+      },
+      "image": {
+        "file": "images/builds/build002.webp",
+        "searchName": "Entry Gaming PC PC",
+        "altText": "Entry Gaming PC",
+        "status": "needed"
+      }
+    },
+    {
+      "id": "build003",
+      "name": "Programmer PC",
+      "budgetId": "budget003",
+      "purposes": [
+        "programming",
+        "web-development",
+        "data-science"
+      ],
+      "parts": {
+        "cpu": "cpu008",
+        "motherboard": "mb002",
+        "ram": "ram002",
+        "gpu": null,
+        "storage": [
+          "st002"
+        ],
+        "psu": "psu001",
+        "case": "case001",
+        "cooler": null
+      },
+      "image": {
+        "file": "images/builds/build003.webp",
+        "searchName": "Programmer PC PC",
+        "altText": "Programmer PC",
+        "status": "needed"
+      }
+    },
+    {
+      "id": "build004",
+      "name": "Mid-Range Gaming PC",
+      "budgetId": "budget003",
+      "purposes": [
+        "gaming",
+        "streaming"
+      ],
+      "parts": {
+        "cpu": "cpu004",
+        "motherboard": "mb004",
+        "ram": "ram007",
+        "gpu": "gpu003",
+        "storage": [
+          "st002"
+        ],
+        "psu": "psu002",
+        "case": "case002",
+        "cooler": null
+      },
+      "image": {
+        "file": "images/builds/build004.webp",
+        "searchName": "Mid-Range Gaming PC PC",
+        "altText": "Mid-Range Gaming PC",
+        "status": "needed"
+      }
+    },
+    {
+      "id": "build005",
+      "name": "Creator PC",
+      "budgetId": "budget004",
+      "purposes": [
+        "video-editing",
+        "streaming",
+        "graphic-design"
+      ],
+      "parts": {
+        "cpu": "cpu011",
+        "motherboard": "mb004",
+        "ram": "ram004",
+        "gpu": "gpu005",
+        "storage": [
+          "st005"
+        ],
+        "psu": "psu003",
+        "case": "case002",
+        "cooler": null
+      },
+      "image": {
+        "file": "images/builds/build005.webp",
+        "searchName": "Creator PC PC",
+        "altText": "Creator PC",
+        "status": "needed"
+      }
+    },
+    {
+      "id": "build006",
+      "name": "AI & 3D Workstation",
+      "budgetId": "budget005",
+      "purposes": [
+        "machine-learning",
+        "3d-modelling",
+        "virtualization"
+      ],
+      "parts": {
+        "cpu": "cpu011",
+        "motherboard": "mb004",
+        "ram": "ram009",
+        "gpu": "gpu013",
+        "storage": [
+          "st009"
+        ],
+        "psu": "psu005",
+        "case": "case004",
+        "cooler": "cool006"
+      },
+      "image": {
+        "file": "images/builds/build006.webp",
+        "searchName": "AI & 3D Workstation PC",
+        "altText": "AI & 3D Workstation",
+        "status": "needed"
+      }
+    }
+  ]
+}

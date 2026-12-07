@@ -1,0 +1,94 @@
+{
+  "budgets": [
+    {
+      "id": "budget001",
+      "name": "Entry Level",
+      "minAmount": 200000,
+      "maxAmount": 400000,
+      "currency": "NGN",
+      "description": "A basic PC for school, browsing and office work. Usually no graphics card.",
+      "bestFor": "Office, education, everyday computing",
+      "image": {
+        "file": "images/budgets/budget001.webp",
+        "searchName": "Entry Level PC build",
+        "altText": "Entry Level",
+        "status": "needed"
+      }
+    },
+    {
+      "id": "budget002",
+      "name": "Budget Build",
+      "minAmount": 400000,
+      "maxAmount": 600000,
+      "currency": "NGN",
+      "description": "A solid PC with a small graphics card for 1080p gaming or light creative work.",
+      "bestFor": "Entry gaming, web development, graphic design",
+      "image": {
+        "file": "images/budgets/budget002.webp",
+        "searchName": "Budget Build PC build",
+        "altText": "Budget Build",
+        "status": "needed"
+      }
+    },
+    {
+      "id": "budget003",
+      "name": "Mid-Range Build",
+      "minAmount": 600000,
+      "maxAmount": 1000000,
+      "currency": "NGN",
+      "description": "A strong all-rounder: good for gaming, programming and multitasking.",
+      "bestFor": "Gaming, programming, web development, data science",
+      "image": {
+        "file": "images/budgets/budget003.webp",
+        "searchName": "Mid-Range Build PC build",
+        "altText": "Mid-Range Build",
+        "status": "needed"
+      }
+    },
+    {
+      "id": "budget004",
+      "name": "Upper Mid-Range Build",
+      "minAmount": 1000000,
+      "maxAmount": 1800000,
+      "currency": "NGN",
+      "description": "Fast PC with a powerful graphics card and plenty of RAM.",
+      "bestFor": "Video editing, streaming, serious gaming",
+      "image": {
+        "file": "images/budgets/budget004.webp",
+        "searchName": "Upper Mid-Range Build PC build",
+        "altText": "Upper Mid-Range Build",
+        "status": "needed"
+      }
+    },
+    {
+      "id": "budget005",
+      "name": "High-End Build",
+      "minAmount": 1800000,
+      "maxAmount": 3000000,
+      "currency": "NGN",
+      "description": "Top performance for demanding work.",
+      "bestFor": "3D modelling, machine learning, virtualization",
+      "image": {
+        "file": "images/budgets/budget005.webp",
+        "searchName": "High-End Build PC build",
+        "altText": "High-End Build",
+        "status": "needed"
+      }
+    },
+    {
+      "id": "budget006",
+      "name": "Enthusiast Build",
+      "minAmount": 3000000,
+      "maxAmount": null,
+      "currency": "NGN",
+      "description": "No limit. Best parts for professional or extreme use.",
+      "bestFor": "Workstations, 4K gaming, heavy AI work",
+      "image": {
+        "file": "images/budgets/budget006.webp",
+        "searchName": "Enthusiast Build PC build",
+        "altText": "Enthusiast Build",
+        "status": "needed"
+      }
+    }
+  ]
+}

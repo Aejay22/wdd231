@@ -1,0 +1,1693 @@
+{
+  "meta": {
+    "currency": "NGN",
+    "placeholderImage": "images/placeholder.webp",
+    "howToAddImages": "1) Copy the searchName of a part. 2) Paste it in Google Images. 3) Save the picture in the folder shown in 'file' using EXACTLY that file name. 4) Change 'status' from 'needed' to 'added'.",
+    "dataNote": "Specs are typical values. Prices are null: fill them in with current Nigerian prices. GPU typicalLengthMM changes by brand model, so check the exact card."
+  },
+  "components": {
+    "cpus": [
+      {
+        "id": "cpu001",
+        "name": "Ryzen 5 5600",
+        "brand": "AMD",
+        "socket": "AM4",
+        "cores": 6,
+        "threads": 12,
+        "baseClockGHz": 3.5,
+        "boostClockGHz": 4.4,
+        "integratedGraphics": false,
+        "tdpWatts": 65,
+        "memoryType": [
+          "DDR4"
+        ],
+        "includedCooler": true,
+        "price": null,
+        "image": {
+          "file": "images/cpus/cpu001-ryzen-5-5600.webp",
+          "searchName": "AMD Ryzen 5 5600 processor",
+          "altText": "AMD Ryzen 5 5600 processor",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "graphicsName": null
+      },
+      {
+        "id": "cpu002",
+        "name": "Ryzen 5 5600G",
+        "brand": "AMD",
+        "socket": "AM4",
+        "cores": 6,
+        "threads": 12,
+        "baseClockGHz": 3.9,
+        "boostClockGHz": 4.4,
+        "integratedGraphics": true,
+        "graphicsName": "Radeon Vega 7",
+        "tdpWatts": 65,
+        "memoryType": [
+          "DDR4"
+        ],
+        "includedCooler": true,
+        "price": null,
+        "image": {
+          "file": "images/cpus/cpu002-ryzen-5-5600g.webp",
+          "searchName": "AMD Ryzen 5 5600G processor",
+          "altText": "AMD Ryzen 5 5600G processor",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "cpu003",
+        "name": "Ryzen 7 5700X",
+        "brand": "AMD",
+        "socket": "AM4",
+        "cores": 8,
+        "threads": 16,
+        "baseClockGHz": 3.4,
+        "boostClockGHz": 4.6,
+        "integratedGraphics": false,
+        "tdpWatts": 65,
+        "memoryType": [
+          "DDR4"
+        ],
+        "includedCooler": false,
+        "price": null,
+        "image": {
+          "file": "images/cpus/cpu003-ryzen-7-5700x.webp",
+          "searchName": "AMD Ryzen 7 5700X processor",
+          "altText": "AMD Ryzen 7 5700X processor",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "graphicsName": null
+      },
+      {
+        "id": "cpu004",
+        "name": "Ryzen 5 7600",
+        "brand": "AMD",
+        "socket": "AM5",
+        "cores": 6,
+        "threads": 12,
+        "baseClockGHz": 3.8,
+        "boostClockGHz": 5.1,
+        "integratedGraphics": true,
+        "graphicsName": "Basic Radeon Graphics",
+        "tdpWatts": 65,
+        "memoryType": [
+          "DDR5"
+        ],
+        "includedCooler": true,
+        "price": null,
+        "image": {
+          "file": "images/cpus/cpu004-ryzen-5-7600.webp",
+          "searchName": "AMD Ryzen 5 7600 processor",
+          "altText": "AMD Ryzen 5 7600 processor",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "cpu005",
+        "name": "Core i5-12400F",
+        "brand": "Intel",
+        "socket": "LGA1700",
+        "cores": 6,
+        "threads": 12,
+        "baseClockGHz": 2.5,
+        "boostClockGHz": 4.4,
+        "integratedGraphics": false,
+        "tdpWatts": 65,
+        "memoryType": [
+          "DDR4",
+          "DDR5"
+        ],
+        "includedCooler": true,
+        "price": null,
+        "image": {
+          "file": "images/cpus/cpu005-core-i5-12400f.webp",
+          "searchName": "Intel Core i5-12400F processor",
+          "altText": "Intel Core i5-12400F processor",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "graphicsName": null
+      },
+      {
+        "id": "cpu006",
+        "name": "Core i5-12400",
+        "brand": "Intel",
+        "socket": "LGA1700",
+        "cores": 6,
+        "threads": 12,
+        "baseClockGHz": 2.5,
+        "boostClockGHz": 4.4,
+        "integratedGraphics": true,
+        "graphicsName": "Intel UHD Graphics 730",
+        "tdpWatts": 65,
+        "memoryType": [
+          "DDR4",
+          "DDR5"
+        ],
+        "includedCooler": true,
+        "price": null,
+        "image": {
+          "file": "images/cpus/cpu006-core-i5-12400.webp",
+          "searchName": "Intel Core i5-12400 processor",
+          "altText": "Intel Core i5-12400 processor",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "cpu007",
+        "name": "Ryzen 5 5500",
+        "brand": "AMD",
+        "socket": "AM4",
+        "cores": 6,
+        "threads": 12,
+        "baseClockGHz": 3.6,
+        "boostClockGHz": 4.2,
+        "integratedGraphics": false,
+        "tdpWatts": 65,
+        "memoryType": [
+          "DDR4"
+        ],
+        "includedCooler": true,
+        "price": null,
+        "image": {
+          "file": "images/cpus/cpu007-ryzen-5-5500.webp",
+          "searchName": "AMD Ryzen 5 5500 processor",
+          "altText": "AMD Ryzen 5 5500 processor",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "graphicsName": null
+      },
+      {
+        "id": "cpu008",
+        "name": "Ryzen 7 5700G",
+        "brand": "AMD",
+        "socket": "AM4",
+        "cores": 8,
+        "threads": 16,
+        "baseClockGHz": 3.8,
+        "boostClockGHz": 4.6,
+        "integratedGraphics": true,
+        "graphicsName": "Radeon Vega 8",
+        "tdpWatts": 65,
+        "memoryType": [
+          "DDR4"
+        ],
+        "includedCooler": true,
+        "price": null,
+        "image": {
+          "file": "images/cpus/cpu008-ryzen-7-5700g.webp",
+          "searchName": "AMD Ryzen 7 5700G processor",
+          "altText": "AMD Ryzen 7 5700G processor",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "cpu009",
+        "name": "Ryzen 9 5900X",
+        "brand": "AMD",
+        "socket": "AM4",
+        "cores": 12,
+        "threads": 24,
+        "baseClockGHz": 3.7,
+        "boostClockGHz": 4.8,
+        "integratedGraphics": false,
+        "tdpWatts": 105,
+        "memoryType": [
+          "DDR4"
+        ],
+        "includedCooler": false,
+        "price": null,
+        "image": {
+          "file": "images/cpus/cpu009-ryzen-9-5900x.webp",
+          "searchName": "AMD Ryzen 9 5900X processor",
+          "altText": "AMD Ryzen 9 5900X processor",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "graphicsName": null
+      },
+      {
+        "id": "cpu010",
+        "name": "Ryzen 5 7500F",
+        "brand": "AMD",
+        "socket": "AM5",
+        "cores": 6,
+        "threads": 12,
+        "baseClockGHz": 3.7,
+        "boostClockGHz": 5.0,
+        "integratedGraphics": false,
+        "tdpWatts": 65,
+        "memoryType": [
+          "DDR5"
+        ],
+        "includedCooler": true,
+        "price": null,
+        "image": {
+          "file": "images/cpus/cpu010-ryzen-5-7500f.webp",
+          "searchName": "AMD Ryzen 5 7500F processor",
+          "altText": "AMD Ryzen 5 7500F processor",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "graphicsName": null
+      },
+      {
+        "id": "cpu011",
+        "name": "Ryzen 7 7700",
+        "brand": "AMD",
+        "socket": "AM5",
+        "cores": 8,
+        "threads": 16,
+        "baseClockGHz": 3.8,
+        "boostClockGHz": 5.3,
+        "integratedGraphics": true,
+        "graphicsName": "Basic Radeon Graphics",
+        "tdpWatts": 65,
+        "memoryType": [
+          "DDR5"
+        ],
+        "includedCooler": true,
+        "price": null,
+        "image": {
+          "file": "images/cpus/cpu011-ryzen-7-7700.webp",
+          "searchName": "AMD Ryzen 7 7700 processor",
+          "altText": "AMD Ryzen 7 7700 processor",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "cpu012",
+        "name": "Core i3-12100F",
+        "brand": "Intel",
+        "socket": "LGA1700",
+        "cores": 4,
+        "threads": 8,
+        "baseClockGHz": 3.3,
+        "boostClockGHz": 4.3,
+        "integratedGraphics": false,
+        "tdpWatts": 58,
+        "memoryType": [
+          "DDR4",
+          "DDR5"
+        ],
+        "includedCooler": true,
+        "price": null,
+        "image": {
+          "file": "images/cpus/cpu012-core-i3-12100f.webp",
+          "searchName": "Intel Core i3-12100F processor",
+          "altText": "Intel Core i3-12100F processor",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "graphicsName": null
+      },
+      {
+        "id": "cpu013",
+        "name": "Core i5-13400F",
+        "brand": "Intel",
+        "socket": "LGA1700",
+        "cores": 10,
+        "threads": 16,
+        "baseClockGHz": 2.5,
+        "boostClockGHz": 4.6,
+        "integratedGraphics": false,
+        "tdpWatts": 65,
+        "memoryType": [
+          "DDR4",
+          "DDR5"
+        ],
+        "includedCooler": true,
+        "price": null,
+        "image": {
+          "file": "images/cpus/cpu013-core-i5-13400f.webp",
+          "searchName": "Intel Core i5-13400F processor",
+          "altText": "Intel Core i5-13400F processor",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "graphicsName": null
+      },
+      {
+        "id": "cpu014",
+        "name": "Core i7-12700F",
+        "brand": "Intel",
+        "socket": "LGA1700",
+        "cores": 12,
+        "threads": 20,
+        "baseClockGHz": 2.1,
+        "boostClockGHz": 4.9,
+        "integratedGraphics": false,
+        "tdpWatts": 65,
+        "memoryType": [
+          "DDR4",
+          "DDR5"
+        ],
+        "includedCooler": true,
+        "price": null,
+        "image": {
+          "file": "images/cpus/cpu014-core-i7-12700f.webp",
+          "searchName": "Intel Core i7-12700F processor",
+          "altText": "Intel Core i7-12700F processor",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "graphicsName": null
+      }
+    ],
+    "motherboards": [
+      {
+        "id": "mb001",
+        "name": "Gigabyte B550M DS3H",
+        "brand": "Gigabyte",
+        "socket": "AM4",
+        "chipset": "B550",
+        "ramType": "DDR4",
+        "memorySlots": 4,
+        "maxMemoryGB": 128,
+        "formFactor": "Micro-ATX",
+        "m2Slots": 2,
+        "price": null,
+        "image": {
+          "file": "images/motherboards/mb001-gigabyte-b550m-ds3h.webp",
+          "searchName": "Gigabyte B550M DS3H motherboard",
+          "altText": "Gigabyte B550M DS3H motherboard",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "wifi": false
+      },
+      {
+        "id": "mb002",
+        "name": "MSI B550M PRO-VDH WIFI",
+        "brand": "MSI",
+        "socket": "AM4",
+        "chipset": "B550",
+        "ramType": "DDR4",
+        "memorySlots": 4,
+        "maxMemoryGB": 128,
+        "formFactor": "Micro-ATX",
+        "m2Slots": 2,
+        "wifi": true,
+        "price": null,
+        "image": {
+          "file": "images/motherboards/mb002-msi-b550m-pro-vdh-wifi.webp",
+          "searchName": "MSI B550M PRO-VDH WIFI motherboard",
+          "altText": "MSI B550M PRO-VDH WIFI motherboard",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "mb003",
+        "name": "Gigabyte A620M S2H",
+        "brand": "Gigabyte",
+        "socket": "AM5",
+        "chipset": "A620",
+        "ramType": "DDR5",
+        "memorySlots": 2,
+        "maxMemoryGB": 96,
+        "formFactor": "Micro-ATX",
+        "m2Slots": 1,
+        "price": null,
+        "image": {
+          "file": "images/motherboards/mb003-gigabyte-a620m-s2h.webp",
+          "searchName": "Gigabyte A620M S2H motherboard",
+          "altText": "Gigabyte A620M S2H motherboard",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "wifi": false
+      },
+      {
+        "id": "mb004",
+        "name": "Gigabyte B650M DS3H",
+        "brand": "Gigabyte",
+        "socket": "AM5",
+        "chipset": "B650",
+        "ramType": "DDR5",
+        "memorySlots": 4,
+        "maxMemoryGB": 256,
+        "formFactor": "Micro-ATX",
+        "m2Slots": 2,
+        "price": null,
+        "image": {
+          "file": "images/motherboards/mb004-gigabyte-b650m-ds3h.webp",
+          "searchName": "Gigabyte B650M DS3H motherboard",
+          "altText": "Gigabyte B650M DS3H motherboard",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "wifi": false
+      },
+      {
+        "id": "mb005",
+        "name": "MSI PRO B760M-P DDR4",
+        "brand": "MSI",
+        "socket": "LGA1700",
+        "chipset": "B760",
+        "ramType": "DDR4",
+        "memorySlots": 4,
+        "maxMemoryGB": 128,
+        "formFactor": "Micro-ATX",
+        "m2Slots": 2,
+        "price": null,
+        "image": {
+          "file": "images/motherboards/mb005-msi-pro-b760m-p-ddr4.webp",
+          "searchName": "MSI PRO B760M-P DDR4 motherboard",
+          "altText": "MSI PRO B760M-P DDR4 motherboard",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "wifi": false
+      },
+      {
+        "id": "mb006",
+        "name": "Gigabyte H610M H DDR4",
+        "brand": "Gigabyte",
+        "socket": "LGA1700",
+        "chipset": "H610",
+        "ramType": "DDR4",
+        "memorySlots": 2,
+        "maxMemoryGB": 64,
+        "formFactor": "Micro-ATX",
+        "m2Slots": 1,
+        "price": null,
+        "image": {
+          "file": "images/motherboards/mb006-gigabyte-h610m-h-ddr4.webp",
+          "searchName": "Gigabyte H610M H DDR4 motherboard",
+          "altText": "Gigabyte H610M H DDR4 motherboard",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "wifi": false
+      },
+      {
+        "id": "mb007",
+        "name": "ASUS PRIME A520M-K",
+        "brand": "ASUS",
+        "socket": "AM4",
+        "chipset": "A520",
+        "ramType": "DDR4",
+        "memorySlots": 2,
+        "maxMemoryGB": 64,
+        "formFactor": "Micro-ATX",
+        "m2Slots": 1,
+        "price": null,
+        "image": {
+          "file": "images/motherboards/mb007-asus-prime-a520m-k.webp",
+          "searchName": "ASUS PRIME A520M-K motherboard",
+          "altText": "ASUS PRIME A520M-K motherboard",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "wifi": false
+      },
+      {
+        "id": "mb008",
+        "name": "MSI MAG B550 TOMAHAWK",
+        "brand": "MSI",
+        "socket": "AM4",
+        "chipset": "B550",
+        "ramType": "DDR4",
+        "memorySlots": 4,
+        "maxMemoryGB": 128,
+        "formFactor": "ATX",
+        "m2Slots": 2,
+        "price": null,
+        "image": {
+          "file": "images/motherboards/mb008-msi-mag-b550-tomahawk.webp",
+          "searchName": "MSI MAG B550 TOMAHAWK motherboard",
+          "altText": "MSI MAG B550 TOMAHAWK motherboard",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "wifi": false
+      },
+      {
+        "id": "mb009",
+        "name": "MSI PRO B650M-P",
+        "brand": "MSI",
+        "socket": "AM5",
+        "chipset": "B650",
+        "ramType": "DDR5",
+        "memorySlots": 4,
+        "maxMemoryGB": 192,
+        "formFactor": "Micro-ATX",
+        "m2Slots": 2,
+        "price": null,
+        "image": {
+          "file": "images/motherboards/mb009-msi-pro-b650m-p.webp",
+          "searchName": "MSI PRO B650M-P motherboard",
+          "altText": "MSI PRO B650M-P motherboard",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "wifi": false
+      },
+      {
+        "id": "mb010",
+        "name": "Gigabyte B760M DS3H DDR4",
+        "brand": "Gigabyte",
+        "socket": "LGA1700",
+        "chipset": "B760",
+        "ramType": "DDR4",
+        "memorySlots": 4,
+        "maxMemoryGB": 128,
+        "formFactor": "Micro-ATX",
+        "m2Slots": 2,
+        "price": null,
+        "image": {
+          "file": "images/motherboards/mb010-gigabyte-b760m-ds3h-ddr4.webp",
+          "searchName": "Gigabyte B760M DS3H DDR4 motherboard",
+          "altText": "Gigabyte B760M DS3H DDR4 motherboard",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "wifi": false
+      },
+      {
+        "id": "mb011",
+        "name": "MSI MAG B760 TOMAHAWK WIFI DDR4",
+        "brand": "MSI",
+        "socket": "LGA1700",
+        "chipset": "B760",
+        "ramType": "DDR4",
+        "memorySlots": 4,
+        "maxMemoryGB": 128,
+        "formFactor": "ATX",
+        "m2Slots": 3,
+        "wifi": true,
+        "price": null,
+        "image": {
+          "file": "images/motherboards/mb011-msi-mag-b760-tomahawk-wifi-ddr4.webp",
+          "searchName": "MSI MAG B760 TOMAHAWK WIFI DDR4 motherboard",
+          "altText": "MSI MAG B760 TOMAHAWK WIFI DDR4 motherboard",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      }
+    ],
+    "rams": [
+      {
+        "id": "ram001",
+        "name": "Kingston Fury Beast 16GB DDR4",
+        "brand": "Kingston",
+        "capacityGB": 16,
+        "modules": 2,
+        "moduleCapacityGB": 8,
+        "ramType": "DDR4",
+        "speedMHz": 3200,
+        "price": null,
+        "image": {
+          "file": "images/rams/ram001-kingston-fury-beast-16gb-ddr4.webp",
+          "searchName": "Kingston Fury Beast 16GB DDR4 RAM memory kit",
+          "altText": "Kingston Fury Beast 16GB DDR4 RAM memory kit",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "ram002",
+        "name": "Corsair Vengeance LPX 32GB DDR4",
+        "brand": "Corsair",
+        "capacityGB": 32,
+        "modules": 2,
+        "moduleCapacityGB": 16,
+        "ramType": "DDR4",
+        "speedMHz": 3200,
+        "price": null,
+        "image": {
+          "file": "images/rams/ram002-corsair-vengeance-lpx-32gb-ddr4.webp",
+          "searchName": "Corsair Vengeance LPX 32GB DDR4 RAM memory kit",
+          "altText": "Corsair Vengeance LPX 32GB DDR4 RAM memory kit",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "ram003",
+        "name": "Kingston Fury Beast 16GB DDR5",
+        "brand": "Kingston",
+        "capacityGB": 16,
+        "modules": 2,
+        "moduleCapacityGB": 8,
+        "ramType": "DDR5",
+        "speedMHz": 5200,
+        "price": null,
+        "image": {
+          "file": "images/rams/ram003-kingston-fury-beast-16gb-ddr5.webp",
+          "searchName": "Kingston Fury Beast 16GB DDR5 RAM memory kit",
+          "altText": "Kingston Fury Beast 16GB DDR5 RAM memory kit",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "ram004",
+        "name": "Corsair Vengeance 32GB DDR5",
+        "brand": "Corsair",
+        "capacityGB": 32,
+        "modules": 2,
+        "moduleCapacityGB": 16,
+        "ramType": "DDR5",
+        "speedMHz": 5600,
+        "price": null,
+        "image": {
+          "file": "images/rams/ram004-corsair-vengeance-32gb-ddr5.webp",
+          "searchName": "Corsair Vengeance 32GB DDR5 RAM memory kit",
+          "altText": "Corsair Vengeance 32GB DDR5 RAM memory kit",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "ram005",
+        "name": "Kingston Fury Beast 8GB DDR4",
+        "brand": "Kingston",
+        "capacityGB": 8,
+        "modules": 1,
+        "moduleCapacityGB": 8,
+        "ramType": "DDR4",
+        "speedMHz": 3200,
+        "price": null,
+        "image": {
+          "file": "images/rams/ram005-kingston-fury-beast-8gb-ddr4.webp",
+          "searchName": "Kingston Fury Beast 8GB DDR4 RAM memory kit",
+          "altText": "Kingston Fury Beast 8GB DDR4 RAM memory kit",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "ram006",
+        "name": "Corsair Vengeance LPX 64GB DDR4",
+        "brand": "Corsair",
+        "capacityGB": 64,
+        "modules": 2,
+        "moduleCapacityGB": 32,
+        "ramType": "DDR4",
+        "speedMHz": 3200,
+        "price": null,
+        "image": {
+          "file": "images/rams/ram006-corsair-vengeance-lpx-64gb-ddr4.webp",
+          "searchName": "Corsair Vengeance LPX 64GB DDR4 RAM memory kit",
+          "altText": "Corsair Vengeance LPX 64GB DDR4 RAM memory kit",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "ram007",
+        "name": "Corsair Vengeance 16GB DDR5",
+        "brand": "Corsair",
+        "capacityGB": 16,
+        "modules": 2,
+        "moduleCapacityGB": 8,
+        "ramType": "DDR5",
+        "speedMHz": 6000,
+        "price": null,
+        "image": {
+          "file": "images/rams/ram007-corsair-vengeance-16gb-ddr5.webp",
+          "searchName": "Corsair Vengeance 16GB DDR5 RAM memory kit",
+          "altText": "Corsair Vengeance 16GB DDR5 RAM memory kit",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "ram008",
+        "name": "Kingston Fury Beast 32GB DDR5",
+        "brand": "Kingston",
+        "capacityGB": 32,
+        "modules": 2,
+        "moduleCapacityGB": 16,
+        "ramType": "DDR5",
+        "speedMHz": 5600,
+        "price": null,
+        "image": {
+          "file": "images/rams/ram008-kingston-fury-beast-32gb-ddr5.webp",
+          "searchName": "Kingston Fury Beast 32GB DDR5 RAM memory kit",
+          "altText": "Kingston Fury Beast 32GB DDR5 RAM memory kit",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "ram009",
+        "name": "Corsair Vengeance 64GB DDR5",
+        "brand": "Corsair",
+        "capacityGB": 64,
+        "modules": 2,
+        "moduleCapacityGB": 32,
+        "ramType": "DDR5",
+        "speedMHz": 5600,
+        "price": null,
+        "image": {
+          "file": "images/rams/ram009-corsair-vengeance-64gb-ddr5.webp",
+          "searchName": "Corsair Vengeance 64GB DDR5 RAM memory kit",
+          "altText": "Corsair Vengeance 64GB DDR5 RAM memory kit",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      }
+    ],
+    "gpus": [
+      {
+        "id": "gpu001",
+        "name": "Radeon RX 6600",
+        "brand": "AMD",
+        "vramGB": 8,
+        "memoryType": "GDDR6",
+        "powerWatts": 132,
+        "recommendedPsuWatts": 450,
+        "price": null,
+        "image": {
+          "file": "images/gpus/gpu001-radeon-rx-6600.webp",
+          "searchName": "AMD Radeon RX 6600 graphics card",
+          "altText": "AMD Radeon RX 6600 graphics card",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "typicalLengthMM": 240
+      },
+      {
+        "id": "gpu002",
+        "name": "GeForce RTX 3060",
+        "brand": "NVIDIA",
+        "vramGB": 12,
+        "memoryType": "GDDR6",
+        "powerWatts": 170,
+        "recommendedPsuWatts": 550,
+        "price": null,
+        "image": {
+          "file": "images/gpus/gpu002-geforce-rtx-3060.webp",
+          "searchName": "NVIDIA GeForce RTX 3060 graphics card",
+          "altText": "NVIDIA GeForce RTX 3060 graphics card",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "typicalLengthMM": 242
+      },
+      {
+        "id": "gpu003",
+        "name": "GeForce RTX 4060",
+        "brand": "NVIDIA",
+        "vramGB": 8,
+        "memoryType": "GDDR6",
+        "powerWatts": 115,
+        "recommendedPsuWatts": 550,
+        "price": null,
+        "image": {
+          "file": "images/gpus/gpu003-geforce-rtx-4060.webp",
+          "searchName": "NVIDIA GeForce RTX 4060 graphics card",
+          "altText": "NVIDIA GeForce RTX 4060 graphics card",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "typicalLengthMM": 240
+      },
+      {
+        "id": "gpu004",
+        "name": "Radeon RX 7600",
+        "brand": "AMD",
+        "vramGB": 8,
+        "memoryType": "GDDR6",
+        "powerWatts": 165,
+        "recommendedPsuWatts": 550,
+        "price": null,
+        "image": {
+          "file": "images/gpus/gpu004-radeon-rx-7600.webp",
+          "searchName": "AMD Radeon RX 7600 graphics card",
+          "altText": "AMD Radeon RX 7600 graphics card",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "typicalLengthMM": 240
+      },
+      {
+        "id": "gpu005",
+        "name": "GeForce RTX 4070 SUPER",
+        "brand": "NVIDIA",
+        "vramGB": 12,
+        "memoryType": "GDDR6X",
+        "powerWatts": 220,
+        "recommendedPsuWatts": 650,
+        "price": null,
+        "image": {
+          "file": "images/gpus/gpu005-geforce-rtx-4070-super.webp",
+          "searchName": "NVIDIA GeForce RTX 4070 SUPER graphics card",
+          "altText": "NVIDIA GeForce RTX 4070 SUPER graphics card",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "typicalLengthMM": 245
+      },
+      {
+        "id": "gpu006",
+        "name": "Arc A750",
+        "brand": "Intel",
+        "vramGB": 8,
+        "memoryType": "GDDR6",
+        "powerWatts": 225,
+        "recommendedPsuWatts": 600,
+        "price": null,
+        "image": {
+          "file": "images/gpus/gpu006-arc-a750.webp",
+          "searchName": "Intel Arc A750 graphics card",
+          "altText": "Intel Arc A750 graphics card",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "typicalLengthMM": 270
+      },
+      {
+        "id": "gpu007",
+        "name": "Radeon RX 6650 XT",
+        "brand": "AMD",
+        "vramGB": 8,
+        "memoryType": "GDDR6",
+        "powerWatts": 180,
+        "recommendedPsuWatts": 500,
+        "price": null,
+        "image": {
+          "file": "images/gpus/gpu007-radeon-rx-6650-xt.webp",
+          "searchName": "AMD Radeon RX 6650 XT graphics card",
+          "altText": "AMD Radeon RX 6650 XT graphics card",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "typicalLengthMM": 245
+      },
+      {
+        "id": "gpu008",
+        "name": "GeForce RTX 3050 8GB",
+        "brand": "NVIDIA",
+        "vramGB": 8,
+        "memoryType": "GDDR6",
+        "powerWatts": 130,
+        "recommendedPsuWatts": 550,
+        "price": null,
+        "image": {
+          "file": "images/gpus/gpu008-geforce-rtx-3050-8gb.webp",
+          "searchName": "NVIDIA GeForce RTX 3050 8GB graphics card",
+          "altText": "NVIDIA GeForce RTX 3050 8GB graphics card",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "typicalLengthMM": 230
+      },
+      {
+        "id": "gpu009",
+        "name": "GeForce RTX 4060 Ti",
+        "brand": "NVIDIA",
+        "vramGB": 8,
+        "memoryType": "GDDR6",
+        "powerWatts": 160,
+        "recommendedPsuWatts": 550,
+        "price": null,
+        "image": {
+          "file": "images/gpus/gpu009-geforce-rtx-4060-ti.webp",
+          "searchName": "NVIDIA GeForce RTX 4060 Ti graphics card",
+          "altText": "NVIDIA GeForce RTX 4060 Ti graphics card",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "typicalLengthMM": 250
+      },
+      {
+        "id": "gpu010",
+        "name": "Radeon RX 7700 XT",
+        "brand": "AMD",
+        "vramGB": 12,
+        "memoryType": "GDDR6",
+        "powerWatts": 245,
+        "recommendedPsuWatts": 700,
+        "price": null,
+        "image": {
+          "file": "images/gpus/gpu010-radeon-rx-7700-xt.webp",
+          "searchName": "AMD Radeon RX 7700 XT graphics card",
+          "altText": "AMD Radeon RX 7700 XT graphics card",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "typicalLengthMM": 280
+      },
+      {
+        "id": "gpu011",
+        "name": "Radeon RX 7800 XT",
+        "brand": "AMD",
+        "vramGB": 16,
+        "memoryType": "GDDR6",
+        "powerWatts": 263,
+        "recommendedPsuWatts": 700,
+        "price": null,
+        "image": {
+          "file": "images/gpus/gpu011-radeon-rx-7800-xt.webp",
+          "searchName": "AMD Radeon RX 7800 XT graphics card",
+          "altText": "AMD Radeon RX 7800 XT graphics card",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "typicalLengthMM": 300
+      },
+      {
+        "id": "gpu012",
+        "name": "GeForce RTX 4070",
+        "brand": "NVIDIA",
+        "vramGB": 12,
+        "memoryType": "GDDR6X",
+        "powerWatts": 200,
+        "recommendedPsuWatts": 650,
+        "price": null,
+        "image": {
+          "file": "images/gpus/gpu012-geforce-rtx-4070.webp",
+          "searchName": "NVIDIA GeForce RTX 4070 graphics card",
+          "altText": "NVIDIA GeForce RTX 4070 graphics card",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "typicalLengthMM": 245
+      },
+      {
+        "id": "gpu013",
+        "name": "GeForce RTX 4070 Ti SUPER",
+        "brand": "NVIDIA",
+        "vramGB": 16,
+        "memoryType": "GDDR6X",
+        "powerWatts": 285,
+        "recommendedPsuWatts": 700,
+        "price": null,
+        "image": {
+          "file": "images/gpus/gpu013-geforce-rtx-4070-ti-super.webp",
+          "searchName": "NVIDIA GeForce RTX 4070 Ti SUPER graphics card",
+          "altText": "NVIDIA GeForce RTX 4070 Ti SUPER graphics card",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "typicalLengthMM": 300
+      },
+      {
+        "id": "gpu014",
+        "name": "GeForce RTX 4080 SUPER",
+        "brand": "NVIDIA",
+        "vramGB": 16,
+        "memoryType": "GDDR6X",
+        "powerWatts": 320,
+        "recommendedPsuWatts": 750,
+        "price": null,
+        "image": {
+          "file": "images/gpus/gpu014-geforce-rtx-4080-super.webp",
+          "searchName": "NVIDIA GeForce RTX 4080 SUPER graphics card",
+          "altText": "NVIDIA GeForce RTX 4080 SUPER graphics card",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "typicalLengthMM": 310
+      }
+    ],
+    "storage": [
+      {
+        "id": "st001",
+        "name": "Kingston NV2 500GB",
+        "brand": "Kingston",
+        "capacityGB": 500,
+        "type": "NVMe",
+        "interface": "PCIe 4.0 x4",
+        "formFactor": "M.2 2280",
+        "price": null,
+        "image": {
+          "file": "images/storage/st001-kingston-nv2-500gb.webp",
+          "searchName": "Kingston NV2 500GB NVMe SSD",
+          "altText": "Kingston NV2 500GB NVMe SSD",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "st002",
+        "name": "Samsung 990 EVO 1TB",
+        "brand": "Samsung",
+        "capacityGB": 1000,
+        "type": "NVMe",
+        "interface": "PCIe 4.0 x4",
+        "formFactor": "M.2 2280",
+        "price": null,
+        "image": {
+          "file": "images/storage/st002-samsung-990-evo-1tb.webp",
+          "searchName": "Samsung 990 EVO 1TB NVMe SSD",
+          "altText": "Samsung 990 EVO 1TB NVMe SSD",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "st003",
+        "name": "Crucial MX500 1TB",
+        "brand": "Crucial",
+        "capacityGB": 1000,
+        "type": "SATA SSD",
+        "interface": "SATA III",
+        "formFactor": "2.5 inch",
+        "price": null,
+        "image": {
+          "file": "images/storage/st003-crucial-mx500-1tb.webp",
+          "searchName": "Crucial MX500 1TB SATA SSD",
+          "altText": "Crucial MX500 1TB SATA SSD",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "st004",
+        "name": "Seagate Barracuda 2TB",
+        "brand": "Seagate",
+        "capacityGB": 2000,
+        "type": "HDD",
+        "interface": "SATA III",
+        "formFactor": "3.5 inch",
+        "price": null,
+        "image": {
+          "file": "images/storage/st004-seagate-barracuda-2tb.webp",
+          "searchName": "Seagate Barracuda 2TB hard drive",
+          "altText": "Seagate Barracuda 2TB hard drive",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "st005",
+        "name": "WD Black SN770 2TB",
+        "brand": "Western Digital",
+        "capacityGB": 2000,
+        "type": "NVMe",
+        "interface": "PCIe 4.0 x4",
+        "formFactor": "M.2 2280",
+        "price": null,
+        "image": {
+          "file": "images/storage/st005-wd-black-sn770-2tb.webp",
+          "searchName": "Western Digital WD Black SN770 2TB NVMe SSD",
+          "altText": "Western Digital WD Black SN770 2TB NVMe SSD",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "st006",
+        "name": "Kingston NV2 1TB",
+        "brand": "Kingston",
+        "capacityGB": 1000,
+        "type": "NVMe",
+        "interface": "PCIe 4.0 x4",
+        "formFactor": "M.2 2280",
+        "price": null,
+        "image": {
+          "file": "images/storage/st006-kingston-nv2-1tb.webp",
+          "searchName": "Kingston NV2 1TB NVMe SSD",
+          "altText": "Kingston NV2 1TB NVMe SSD",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "st007",
+        "name": "WD Blue SN580 1TB",
+        "brand": "Western Digital",
+        "capacityGB": 1000,
+        "type": "NVMe",
+        "interface": "PCIe 4.0 x4",
+        "formFactor": "M.2 2280",
+        "price": null,
+        "image": {
+          "file": "images/storage/st007-wd-blue-sn580-1tb.webp",
+          "searchName": "Western Digital WD Blue SN580 1TB NVMe SSD",
+          "altText": "Western Digital WD Blue SN580 1TB NVMe SSD",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "st008",
+        "name": "Crucial P3 Plus 2TB",
+        "brand": "Crucial",
+        "capacityGB": 2000,
+        "type": "NVMe",
+        "interface": "PCIe 4.0 x4",
+        "formFactor": "M.2 2280",
+        "price": null,
+        "image": {
+          "file": "images/storage/st008-crucial-p3-plus-2tb.webp",
+          "searchName": "Crucial P3 Plus 2TB NVMe SSD",
+          "altText": "Crucial P3 Plus 2TB NVMe SSD",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "st009",
+        "name": "Samsung 990 PRO 2TB",
+        "brand": "Samsung",
+        "capacityGB": 2000,
+        "type": "NVMe",
+        "interface": "PCIe 4.0 x4",
+        "formFactor": "M.2 2280",
+        "price": null,
+        "image": {
+          "file": "images/storage/st009-samsung-990-pro-2tb.webp",
+          "searchName": "Samsung 990 PRO 2TB NVMe SSD",
+          "altText": "Samsung 990 PRO 2TB NVMe SSD",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "st010",
+        "name": "Kingston A400 480GB",
+        "brand": "Kingston",
+        "capacityGB": 480,
+        "type": "SATA SSD",
+        "interface": "SATA III",
+        "formFactor": "2.5 inch",
+        "price": null,
+        "image": {
+          "file": "images/storage/st010-kingston-a400-480gb.webp",
+          "searchName": "Kingston A400 480GB SATA SSD",
+          "altText": "Kingston A400 480GB SATA SSD",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "st011",
+        "name": "Seagate Barracuda 4TB",
+        "brand": "Seagate",
+        "capacityGB": 4000,
+        "type": "HDD",
+        "interface": "SATA III",
+        "formFactor": "3.5 inch",
+        "price": null,
+        "image": {
+          "file": "images/storage/st011-seagate-barracuda-4tb.webp",
+          "searchName": "Seagate Barracuda 4TB hard drive",
+          "altText": "Seagate Barracuda 4TB hard drive",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      }
+    ],
+    "powerSupplies": [
+      {
+        "id": "psu001",
+        "name": "Corsair CV550",
+        "brand": "Corsair",
+        "wattage": 550,
+        "efficiencyRating": "80+ Bronze",
+        "modular": false,
+        "price": null,
+        "image": {
+          "file": "images/powerSupplies/psu001-corsair-cv550.webp",
+          "searchName": "Corsair CV550 power supply unit",
+          "altText": "Corsair CV550 power supply unit",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "psu002",
+        "name": "Corsair CX650",
+        "brand": "Corsair",
+        "wattage": 650,
+        "efficiencyRating": "80+ Bronze",
+        "modular": false,
+        "price": null,
+        "image": {
+          "file": "images/powerSupplies/psu002-corsair-cx650.webp",
+          "searchName": "Corsair CX650 power supply unit",
+          "altText": "Corsair CX650 power supply unit",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "psu003",
+        "name": "Corsair RM750e",
+        "brand": "Corsair",
+        "wattage": 750,
+        "efficiencyRating": "80+ Gold",
+        "modular": true,
+        "price": null,
+        "image": {
+          "file": "images/powerSupplies/psu003-corsair-rm750e.webp",
+          "searchName": "Corsair RM750e power supply unit",
+          "altText": "Corsair RM750e power supply unit",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "psu004",
+        "name": "MSI MAG A650BN",
+        "brand": "MSI",
+        "wattage": 650,
+        "efficiencyRating": "80+ Bronze",
+        "modular": false,
+        "price": null,
+        "image": {
+          "file": "images/powerSupplies/psu004-msi-mag-a650bn.webp",
+          "searchName": "MSI MAG A650BN power supply unit",
+          "altText": "MSI MAG A650BN power supply unit",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "psu005",
+        "name": "Corsair RM850e",
+        "brand": "Corsair",
+        "wattage": 850,
+        "efficiencyRating": "80+ Gold",
+        "modular": true,
+        "price": null,
+        "image": {
+          "file": "images/powerSupplies/psu005-corsair-rm850e.webp",
+          "searchName": "Corsair RM850e power supply unit",
+          "altText": "Corsair RM850e power supply unit",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "psu006",
+        "name": "Corsair RM650e",
+        "brand": "Corsair",
+        "wattage": 650,
+        "efficiencyRating": "80+ Gold",
+        "modular": true,
+        "price": null,
+        "image": {
+          "file": "images/powerSupplies/psu006-corsair-rm650e.webp",
+          "searchName": "Corsair RM650e power supply unit",
+          "altText": "Corsair RM650e power supply unit",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "psu007",
+        "name": "MSI MAG A550BN",
+        "brand": "MSI",
+        "wattage": 550,
+        "efficiencyRating": "80+ Bronze",
+        "modular": false,
+        "price": null,
+        "image": {
+          "file": "images/powerSupplies/psu007-msi-mag-a550bn.webp",
+          "searchName": "MSI MAG A550BN power supply unit",
+          "altText": "MSI MAG A550BN power supply unit",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "psu008",
+        "name": "Cooler Master MWE 450 Bronze V2",
+        "brand": "Cooler Master",
+        "wattage": 450,
+        "efficiencyRating": "80+ Bronze",
+        "modular": false,
+        "price": null,
+        "image": {
+          "file": "images/powerSupplies/psu008-cooler-master-mwe-450-bronze-v2.webp",
+          "searchName": "Cooler Master MWE 450 Bronze V2 power supply unit",
+          "altText": "Cooler Master MWE 450 Bronze V2 power supply unit",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "psu009",
+        "name": "Seasonic Focus GX-750",
+        "brand": "Seasonic",
+        "wattage": 750,
+        "efficiencyRating": "80+ Gold",
+        "modular": true,
+        "price": null,
+        "image": {
+          "file": "images/powerSupplies/psu009-seasonic-focus-gx-750.webp",
+          "searchName": "Seasonic Focus GX-750 power supply unit",
+          "altText": "Seasonic Focus GX-750 power supply unit",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "psu010",
+        "name": "Corsair RM1000e",
+        "brand": "Corsair",
+        "wattage": 1000,
+        "efficiencyRating": "80+ Gold",
+        "modular": true,
+        "price": null,
+        "image": {
+          "file": "images/powerSupplies/psu010-corsair-rm1000e.webp",
+          "searchName": "Corsair RM1000e power supply unit",
+          "altText": "Corsair RM1000e power supply unit",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      }
+    ],
+    "cases": [
+      {
+        "id": "case001",
+        "name": "Corsair 4000D Airflow",
+        "brand": "Corsair",
+        "formFactors": [
+          "ATX",
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLengthMM": 360,
+        "maxCoolerHeightMM": 170,
+        "maxRadiatorMM": 360,
+        "price": null,
+        "image": {
+          "file": "images/cases/case001-corsair-4000d-airflow.webp",
+          "searchName": "Corsair 4000D Airflow PC case",
+          "altText": "Corsair 4000D Airflow PC case",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "case002",
+        "name": "NZXT H5 Flow",
+        "brand": "NZXT",
+        "formFactors": [
+          "ATX",
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLengthMM": 365,
+        "maxCoolerHeightMM": 165,
+        "maxRadiatorMM": 360,
+        "price": null,
+        "image": {
+          "file": "images/cases/case002-nzxt-h5-flow.webp",
+          "searchName": "NZXT H5 Flow PC case",
+          "altText": "NZXT H5 Flow PC case",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "case003",
+        "name": "Cooler Master MasterBox Q300L",
+        "brand": "Cooler Master",
+        "formFactors": [
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLengthMM": 360,
+        "maxCoolerHeightMM": 159,
+        "maxRadiatorMM": 240,
+        "price": null,
+        "image": {
+          "file": "images/cases/case003-cooler-master-masterbox-q300l.webp",
+          "searchName": "Cooler Master MasterBox Q300L PC case",
+          "altText": "Cooler Master MasterBox Q300L PC case",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "case004",
+        "name": "Fractal Design Pop Air",
+        "brand": "Fractal Design",
+        "formFactors": [
+          "ATX",
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLengthMM": 405,
+        "maxCoolerHeightMM": 170,
+        "maxRadiatorMM": 280,
+        "price": null,
+        "image": {
+          "file": "images/cases/case004-fractal-design-pop-air.webp",
+          "searchName": "Fractal Design Pop Air PC case",
+          "altText": "Fractal Design Pop Air PC case",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "case005",
+        "name": "Lian Li Lancool 216",
+        "brand": "Lian Li",
+        "formFactors": [
+          "ATX",
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLengthMM": 392,
+        "maxCoolerHeightMM": 180,
+        "maxRadiatorMM": 360,
+        "price": null,
+        "image": {
+          "file": "images/cases/case005-lian-li-lancool-216.webp",
+          "searchName": "Lian Li Lancool 216 PC case",
+          "altText": "Lian Li Lancool 216 PC case",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "case006",
+        "name": "Fractal Design North",
+        "brand": "Fractal Design",
+        "formFactors": [
+          "ATX",
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLengthMM": 355,
+        "maxCoolerHeightMM": 170,
+        "maxRadiatorMM": 360,
+        "price": null,
+        "image": {
+          "file": "images/cases/case006-fractal-design-north.webp",
+          "searchName": "Fractal Design North PC case",
+          "altText": "Fractal Design North PC case",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      },
+      {
+        "id": "case007",
+        "name": "Cooler Master NR200P",
+        "brand": "Cooler Master",
+        "formFactors": [
+          "Mini-ITX"
+        ],
+        "maxGpuLengthMM": 330,
+        "maxCoolerHeightMM": 155,
+        "maxRadiatorMM": 280,
+        "price": null,
+        "image": {
+          "file": "images/cases/case007-cooler-master-nr200p.webp",
+          "searchName": "Cooler Master NR200P PC case",
+          "altText": "Cooler Master NR200P PC case",
+          "status": "needed"
+        },
+        "currency": "NGN"
+      }
+    ],
+    "cpuCoolers": [
+      {
+        "id": "cool001",
+        "name": "DeepCool AK400",
+        "brand": "DeepCool",
+        "coolerType": "Air",
+        "supportedSockets": [
+          "AM4",
+          "AM5",
+          "LGA1700"
+        ],
+        "heightMM": 155,
+        "tdpCapacityWatts": 220,
+        "price": null,
+        "image": {
+          "file": "images/cpuCoolers/cool001-deepcool-ak400.webp",
+          "searchName": "DeepCool AK400 CPU cooler",
+          "altText": "DeepCool AK400 CPU cooler",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "radiatorSizeMM": null
+      },
+      {
+        "id": "cool002",
+        "name": "Thermalright Peerless Assassin 120 SE",
+        "brand": "Thermalright",
+        "coolerType": "Air",
+        "supportedSockets": [
+          "AM4",
+          "AM5",
+          "LGA1700"
+        ],
+        "heightMM": 155,
+        "price": null,
+        "image": {
+          "file": "images/cpuCoolers/cool002-thermalright-peerless-assassin-120-se.webp",
+          "searchName": "Thermalright Peerless Assassin 120 SE CPU cooler",
+          "altText": "Thermalright Peerless Assassin 120 SE CPU cooler",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "tdpCapacityWatts": null,
+        "radiatorSizeMM": null
+      },
+      {
+        "id": "cool003",
+        "name": "DeepCool LS520",
+        "brand": "DeepCool",
+        "coolerType": "Liquid",
+        "supportedSockets": [
+          "AM4",
+          "AM5",
+          "LGA1700"
+        ],
+        "radiatorSizeMM": 240,
+        "price": null,
+        "image": {
+          "file": "images/cpuCoolers/cool003-deepcool-ls520.webp",
+          "searchName": "DeepCool LS520 CPU cooler",
+          "altText": "DeepCool LS520 CPU cooler",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "tdpCapacityWatts": null,
+        "heightMM": null
+      },
+      {
+        "id": "cool004",
+        "name": "Thermalright Assassin X 120 Refined SE",
+        "brand": "Thermalright",
+        "coolerType": "Air",
+        "supportedSockets": [
+          "AM4",
+          "AM5",
+          "LGA1700"
+        ],
+        "heightMM": 148,
+        "price": null,
+        "image": {
+          "file": "images/cpuCoolers/cool004-thermalright-assassin-x-120-refined-se.webp",
+          "searchName": "Thermalright Assassin X 120 Refined SE CPU cooler",
+          "altText": "Thermalright Assassin X 120 Refined SE CPU cooler",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "tdpCapacityWatts": null,
+        "radiatorSizeMM": null
+      },
+      {
+        "id": "cool005",
+        "name": "Cooler Master Hyper 212 Black",
+        "brand": "Cooler Master",
+        "coolerType": "Air",
+        "supportedSockets": [
+          "AM4",
+          "AM5",
+          "LGA1700"
+        ],
+        "heightMM": 153,
+        "price": null,
+        "image": {
+          "file": "images/cpuCoolers/cool005-cooler-master-hyper-212-black.webp",
+          "searchName": "Cooler Master Hyper 212 Black CPU cooler",
+          "altText": "Cooler Master Hyper 212 Black CPU cooler",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "tdpCapacityWatts": null,
+        "radiatorSizeMM": null
+      },
+      {
+        "id": "cool006",
+        "name": "DeepCool AK620",
+        "brand": "DeepCool",
+        "coolerType": "Air",
+        "supportedSockets": [
+          "AM4",
+          "AM5",
+          "LGA1700"
+        ],
+        "heightMM": 160,
+        "tdpCapacityWatts": 260,
+        "price": null,
+        "image": {
+          "file": "images/cpuCoolers/cool006-deepcool-ak620.webp",
+          "searchName": "DeepCool AK620 CPU cooler",
+          "altText": "DeepCool AK620 CPU cooler",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "radiatorSizeMM": null
+      },
+      {
+        "id": "cool007",
+        "name": "Noctua NH-D15",
+        "brand": "Noctua",
+        "coolerType": "Air",
+        "supportedSockets": [
+          "AM4",
+          "AM5",
+          "LGA1700"
+        ],
+        "heightMM": 165,
+        "price": null,
+        "image": {
+          "file": "images/cpuCoolers/cool007-noctua-nh-d15.webp",
+          "searchName": "Noctua NH-D15 CPU cooler",
+          "altText": "Noctua NH-D15 CPU cooler",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "tdpCapacityWatts": null,
+        "radiatorSizeMM": null
+      },
+      {
+        "id": "cool008",
+        "name": "Arctic Liquid Freezer III 240",
+        "brand": "Arctic",
+        "coolerType": "Liquid",
+        "supportedSockets": [
+          "AM4",
+          "AM5",
+          "LGA1700"
+        ],
+        "radiatorSizeMM": 240,
+        "price": null,
+        "image": {
+          "file": "images/cpuCoolers/cool008-arctic-liquid-freezer-iii-240.webp",
+          "searchName": "Arctic Liquid Freezer III 240 CPU cooler",
+          "altText": "Arctic Liquid Freezer III 240 CPU cooler",
+          "status": "needed"
+        },
+        "currency": "NGN",
+        "tdpCapacityWatts": null,
+        "heightMM": null
+      }
+    ]
+  }
+}

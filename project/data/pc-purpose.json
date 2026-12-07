@@ -1,0 +1,251 @@
+{
+  "purposes": [
+    {
+      "id": "gaming",
+      "name": "Gaming",
+      "description": "Playing modern PC games, competitive games and multiplayer games.",
+      "requirements": {
+        "cpuCores": 6,
+        "ramGB": 16,
+        "gpuRequired": true,
+        "gpuVramGB": 8,
+        "storageGB": 1000,
+        "preferredStorage": "NVMe"
+      },
+      "image": {
+        "file": "images/purposes/gaming.webp",
+        "searchName": "Gaming computer setup",
+        "altText": "Gaming",
+        "status": "needed"
+      }
+    },
+    {
+      "id": "programming",
+      "name": "Programming and Software Development",
+      "description": "Writing code, running development environments, compiling programs and testing applications.",
+      "requirements": {
+        "cpuCores": 6,
+        "ramGB": 16,
+        "gpuRequired": false,
+        "gpuVramGB": 0,
+        "storageGB": 512,
+        "preferredStorage": "NVMe"
+      },
+      "image": {
+        "file": "images/purposes/programming.webp",
+        "searchName": "Programming and Software Development computer setup",
+        "altText": "Programming and Software Development",
+        "status": "needed"
+      }
+    },
+    {
+      "id": "web-development",
+      "name": "Web Development",
+      "description": "Building websites, web applications, APIs and backend systems.",
+      "requirements": {
+        "cpuCores": 4,
+        "ramGB": 16,
+        "gpuRequired": false,
+        "gpuVramGB": 0,
+        "storageGB": 512,
+        "preferredStorage": "NVMe"
+      },
+      "image": {
+        "file": "images/purposes/web-development.webp",
+        "searchName": "Web Development computer setup",
+        "altText": "Web Development",
+        "status": "needed"
+      }
+    },
+    {
+      "id": "video-editing",
+      "name": "Video Editing",
+      "description": "Editing videos, producing content and rendering video projects.",
+      "requirements": {
+        "cpuCores": 8,
+        "ramGB": 32,
+        "gpuRequired": true,
+        "gpuVramGB": 8,
+        "storageGB": 1000,
+        "preferredStorage": "NVMe"
+      },
+      "image": {
+        "file": "images/purposes/video-editing.webp",
+        "searchName": "Video Editing computer setup",
+        "altText": "Video Editing",
+        "status": "needed"
+      }
+    },
+    {
+      "id": "graphic-design",
+      "name": "Graphic Design",
+      "description": "Creating illustrations, graphics, posters and digital artwork.",
+      "requirements": {
+        "cpuCores": 6,
+        "ramGB": 16,
+        "gpuRequired": false,
+        "gpuVramGB": 0,
+        "storageGB": 512,
+        "preferredStorage": "NVMe"
+      },
+      "image": {
+        "file": "images/purposes/graphic-design.webp",
+        "searchName": "Graphic Design computer setup",
+        "altText": "Graphic Design",
+        "status": "needed"
+      }
+    },
+    {
+      "id": "3d-modelling",
+      "name": "3D Modelling and Animation",
+      "description": "Creating 3D objects, animations, visual effects and rendering projects.",
+      "requirements": {
+        "cpuCores": 8,
+        "ramGB": 32,
+        "gpuRequired": true,
+        "gpuVramGB": 12,
+        "storageGB": 1000,
+        "preferredStorage": "NVMe"
+      },
+      "image": {
+        "file": "images/purposes/3d-modelling.webp",
+        "searchName": "3D Modelling and Animation computer setup",
+        "altText": "3D Modelling and Animation",
+        "status": "needed"
+      }
+    },
+    {
+      "id": "machine-learning",
+      "name": "Artificial Intelligence and Machine Learning",
+      "description": "Experimenting with machine learning, AI development and data processing.",
+      "requirements": {
+        "cpuCores": 8,
+        "ramGB": 32,
+        "gpuRequired": true,
+        "gpuVramGB": 12,
+        "storageGB": 1000,
+        "preferredStorage": "NVMe"
+      },
+      "image": {
+        "file": "images/purposes/machine-learning.webp",
+        "searchName": "Artificial Intelligence and Machine Learning computer setup",
+        "altText": "Artificial Intelligence and Machine Learning",
+        "status": "needed"
+      }
+    },
+    {
+      "id": "data-science",
+      "name": "Data Science",
+      "description": "Working with datasets, data analysis, visualization and computational tasks.",
+      "requirements": {
+        "cpuCores": 6,
+        "ramGB": 32,
+        "gpuRequired": false,
+        "gpuVramGB": 0,
+        "storageGB": 1000,
+        "preferredStorage": "NVMe"
+      },
+      "image": {
+        "file": "images/purposes/data-science.webp",
+        "searchName": "Data Science computer setup",
+        "altText": "Data Science",
+        "status": "needed"
+      }
+    },
+    {
+      "id": "office",
+      "name": "Office and Business Work",
+      "description": "Using office applications, spreadsheets, presentations and business software.",
+      "requirements": {
+        "cpuCores": 4,
+        "ramGB": 8,
+        "gpuRequired": false,
+        "gpuVramGB": 0,
+        "storageGB": 256,
+        "preferredStorage": "SSD"
+      },
+      "image": {
+        "file": "images/purposes/office.webp",
+        "searchName": "Office and Business Work computer setup",
+        "altText": "Office and Business Work",
+        "status": "needed"
+      }
+    },
+    {
+      "id": "education",
+      "name": "Education and Learning",
+      "description": "Studying, researching, attending online classes and using educational software.",
+      "requirements": {
+        "cpuCores": 4,
+        "ramGB": 8,
+        "gpuRequired": false,
+        "gpuVramGB": 0,
+        "storageGB": 256,
+        "preferredStorage": "SSD"
+      },
+      "image": {
+        "file": "images/purposes/education.webp",
+        "searchName": "Education and Learning computer setup",
+        "altText": "Education and Learning",
+        "status": "needed"
+      }
+    },
+    {
+      "id": "streaming",
+      "name": "Streaming and Content Creation",
+      "description": "Broadcasting gameplay, recording videos and creating online content.",
+      "requirements": {
+        "cpuCores": 8,
+        "ramGB": 32,
+        "gpuRequired": true,
+        "gpuVramGB": 8,
+        "storageGB": 1000,
+        "preferredStorage": "NVMe"
+      },
+      "image": {
+        "file": "images/purposes/streaming.webp",
+        "searchName": "Streaming and Content Creation computer setup",
+        "altText": "Streaming and Content Creation",
+        "status": "needed"
+      }
+    },
+    {
+      "id": "virtualization",
+      "name": "Virtualization and Virtual Machines",
+      "description": "Running virtual machines, testing operating systems and experimenting with server environments.",
+      "requirements": {
+        "cpuCores": 8,
+        "ramGB": 32,
+        "gpuRequired": false,
+        "gpuVramGB": 0,
+        "storageGB": 1000,
+        "preferredStorage": "NVMe"
+      },
+      "image": {
+        "file": "images/purposes/virtualization.webp",
+        "searchName": "Virtualization and Virtual Machines computer setup",
+        "altText": "Virtualization and Virtual Machines",
+        "status": "needed"
+      }
+    },
+    {
+      "id": "everyday",
+      "name": "Everyday Computing",
+      "description": "Browsing the internet, watching videos, communicating and performing everyday tasks.",
+      "requirements": {
+        "cpuCores": 4,
+        "ramGB": 8,
+        "gpuRequired": false,
+        "gpuVramGB": 0,
+        "storageGB": 256,
+        "preferredStorage": "SSD"
+      },
+      "image": {
+        "file": "images/purposes/everyday.webp",
+        "searchName": "Everyday Computing computer setup",
+        "altText": "Everyday Computing",
+        "status": "needed"
+      }
+    }
+  ]
+}
