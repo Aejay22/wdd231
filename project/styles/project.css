@@ -4,8 +4,9 @@
     margin: 0;
 }
 main{
+    margin: 0 auto;
     background-color: rgb(161, 225, 207);
-    padding: 1rem 0 1rem; 
+    padding: 1rem .5rem 1rem; 
 }
 .logo{
     width: 50px;
@@ -144,8 +145,19 @@ tbody tr:nth-child(even){
     height: 100%;
 }
 .make img{
-    width: 200px;
+    width: 100%;
     height: auto;
+}
+.make button{
+    display: block;
+    margin: 0 auto;
+    padding: 1rem;
+    background-color: rgb(51, 44, 44);
+    color: white;
+}
+.make button:hover{
+    background-color: white;
+    color: rgb(51, 44, 44);
 }
 figcaption{
     height: 100%;
