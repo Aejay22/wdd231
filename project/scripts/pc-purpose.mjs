@@ -18,7 +18,7 @@ export function PopulatePurposePc(data, budgets, components, purposeE) {
 
     let aStart = document.createElement("a");
     aStart.textContent = "Start Your build";
-    aStart.href = "./build/build.html";
+    aStart.href = "./build.html";
 
     let divPurpose = document.createElement("div");
 
@@ -51,7 +51,7 @@ export function PopulatePurposePc(data, budgets, components, purposeE) {
         })
 
         let aCard = document.createElement("a");
-        aCard.href = `./final-pc.html?suggestedId=${build.id}`;
+        aCard.href = `./build.html?suggestedId=${build.id}`;
 
 
         let cardImg = document.createElement("img");

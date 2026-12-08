@@ -3,7 +3,9 @@
     "currency": "NGN",
     "placeholderImage": "images/placeholder.webp",
     "howToAddImages": "1) Copy the searchName of a part. 2) Paste it in Google Images. 3) Save the picture in the folder shown in 'file' using EXACTLY that file name. 4) Change 'status' from 'needed' to 'added'.",
-    "dataNote": "Specs are typical values. Prices are null: fill them in with current Nigerian prices. GPU typicalLengthMM changes by brand model, so check the exact card."
+    "dataNote": "Specs are typical values. Prices are null: fill them in with current Nigerian prices. GPU typicalLengthMM changes by brand model, so check the exact card.",
+    "priceNote": "Prices are illustrative Nigerian Naira estimates for project/demo use, not verified live shop quotes. Replace with current seller prices before purchase.",
+    "priceLastUpdated": "2026-12-07 (illustrative estimates)"
   },
   "components": {
     "cpus": [
@@ -22,7 +24,7 @@
           "DDR4"
         ],
         "includedCooler": true,
-        "price": null,
+        "price": 185000,
         "image": {
           "file": "images/cpus/cpu001-ryzen-5-5600.webp",
           "searchName": "AMD Ryzen 5 5600 processor",
@@ -48,7 +50,7 @@
           "DDR4"
         ],
         "includedCooler": true,
-        "price": null,
+        "price": 210000,
         "image": {
           "file": "images/cpus/cpu002-ryzen-5-5600g.webp",
           "searchName": "AMD Ryzen 5 5600G processor",
@@ -72,7 +74,7 @@
           "DDR4"
         ],
         "includedCooler": false,
-        "price": null,
+        "price": 275000,
         "image": {
           "file": "images/cpus/cpu003-ryzen-7-5700x.webp",
           "searchName": "AMD Ryzen 7 5700X processor",
@@ -98,7 +100,7 @@
           "DDR5"
         ],
         "includedCooler": true,
-        "price": null,
+        "price": 420000,
         "image": {
           "file": "images/cpus/cpu004-ryzen-5-7600.webp",
           "searchName": "AMD Ryzen 5 7600 processor",
@@ -123,7 +125,7 @@
           "DDR5"
         ],
         "includedCooler": true,
-        "price": null,
+        "price": 230000,
         "image": {
           "file": "images/cpus/cpu005-core-i5-12400f.webp",
           "searchName": "Intel Core i5-12400F processor",
@@ -150,7 +152,7 @@
           "DDR5"
         ],
         "includedCooler": true,
-        "price": null,
+        "price": 260000,
         "image": {
           "file": "images/cpus/cpu006-core-i5-12400.webp",
           "searchName": "Intel Core i5-12400 processor",
@@ -174,7 +176,7 @@
           "DDR4"
         ],
         "includedCooler": true,
-        "price": null,
+        "price": 155000,
         "image": {
           "file": "images/cpus/cpu007-ryzen-5-5500.webp",
           "searchName": "AMD Ryzen 5 5500 processor",
@@ -200,7 +202,7 @@
           "DDR4"
         ],
         "includedCooler": true,
-        "price": null,
+        "price": 265000,
         "image": {
           "file": "images/cpus/cpu008-ryzen-7-5700g.webp",
           "searchName": "AMD Ryzen 7 5700G processor",
@@ -224,7 +226,7 @@
           "DDR4"
         ],
         "includedCooler": false,
-        "price": null,
+        "price": 450000,
         "image": {
           "file": "images/cpus/cpu009-ryzen-9-5900x.webp",
           "searchName": "AMD Ryzen 9 5900X processor",
@@ -249,7 +251,7 @@
           "DDR5"
         ],
         "includedCooler": true,
-        "price": null,
+        "price": 330000,
         "image": {
           "file": "images/cpus/cpu010-ryzen-5-7500f.webp",
           "searchName": "AMD Ryzen 5 7500F processor",
@@ -275,7 +277,7 @@
           "DDR5"
         ],
         "includedCooler": true,
-        "price": null,
+        "price": 520000,
         "image": {
           "file": "images/cpus/cpu011-ryzen-7-7700.webp",
           "searchName": "AMD Ryzen 7 7700 processor",
@@ -300,7 +302,7 @@
           "DDR5"
         ],
         "includedCooler": true,
-        "price": null,
+        "price": 165000,
         "image": {
           "file": "images/cpus/cpu012-core-i3-12100f.webp",
           "searchName": "Intel Core i3-12100F processor",
@@ -326,7 +328,7 @@
           "DDR5"
         ],
         "includedCooler": true,
-        "price": null,
+        "price": 370000,
         "image": {
           "file": "images/cpus/cpu013-core-i5-13400f.webp",
           "searchName": "Intel Core i5-13400F processor",
@@ -352,7 +354,7 @@
           "DDR5"
         ],
         "includedCooler": true,
-        "price": null,
+        "price": 460000,
         "image": {
           "file": "images/cpus/cpu014-core-i7-12700f.webp",
           "searchName": "Intel Core i7-12700F processor",
@@ -375,7 +377,7 @@
         "maxMemoryGB": 128,
         "formFactor": "Micro-ATX",
         "m2Slots": 2,
-        "price": null,
+        "price": 190000,
         "image": {
           "file": "images/motherboards/mb001-gigabyte-b550m-ds3h.webp",
           "searchName": "Gigabyte B550M DS3H motherboard",
@@ -397,7 +399,7 @@
         "formFactor": "Micro-ATX",
         "m2Slots": 2,
         "wifi": true,
-        "price": null,
+        "price": 235000,
         "image": {
           "file": "images/motherboards/mb002-msi-b550m-pro-vdh-wifi.webp",
           "searchName": "MSI B550M PRO-VDH WIFI motherboard",
@@ -417,7 +419,7 @@
         "maxMemoryGB": 96,
         "formFactor": "Micro-ATX",
         "m2Slots": 1,
-        "price": null,
+        "price": 185000,
         "image": {
           "file": "images/motherboards/mb003-gigabyte-a620m-s2h.webp",
           "searchName": "Gigabyte A620M S2H motherboard",
@@ -438,7 +440,7 @@
         "maxMemoryGB": 256,
         "formFactor": "Micro-ATX",
         "m2Slots": 2,
-        "price": null,
+        "price": 285000,
         "image": {
           "file": "images/motherboards/mb004-gigabyte-b650m-ds3h.webp",
           "searchName": "Gigabyte B650M DS3H motherboard",
@@ -459,7 +461,7 @@
         "maxMemoryGB": 128,
         "formFactor": "Micro-ATX",
         "m2Slots": 2,
-        "price": null,
+        "price": 210000,
         "image": {
           "file": "images/motherboards/mb005-msi-pro-b760m-p-ddr4.webp",
           "searchName": "MSI PRO B760M-P DDR4 motherboard",
@@ -480,7 +482,7 @@
         "maxMemoryGB": 64,
         "formFactor": "Micro-ATX",
         "m2Slots": 1,
-        "price": null,
+        "price": 145000,
         "image": {
           "file": "images/motherboards/mb006-gigabyte-h610m-h-ddr4.webp",
           "searchName": "Gigabyte H610M H DDR4 motherboard",
@@ -501,7 +503,7 @@
         "maxMemoryGB": 64,
         "formFactor": "Micro-ATX",
         "m2Slots": 1,
-        "price": null,
+        "price": 125000,
         "image": {
           "file": "images/motherboards/mb007-asus-prime-a520m-k.webp",
           "searchName": "ASUS PRIME A520M-K motherboard",
@@ -522,7 +524,7 @@
         "maxMemoryGB": 128,
         "formFactor": "ATX",
         "m2Slots": 2,
-        "price": null,
+        "price": 330000,
         "image": {
           "file": "images/motherboards/mb008-msi-mag-b550-tomahawk.webp",
           "searchName": "MSI MAG B550 TOMAHAWK motherboard",
@@ -543,7 +545,7 @@
         "maxMemoryGB": 192,
         "formFactor": "Micro-ATX",
         "m2Slots": 2,
-        "price": null,
+        "price": 255000,
         "image": {
           "file": "images/motherboards/mb009-msi-pro-b650m-p.webp",
           "searchName": "MSI PRO B650M-P motherboard",
@@ -564,7 +566,7 @@
         "maxMemoryGB": 128,
         "formFactor": "Micro-ATX",
         "m2Slots": 2,
-        "price": null,
+        "price": 245000,
         "image": {
           "file": "images/motherboards/mb010-gigabyte-b760m-ds3h-ddr4.webp",
           "searchName": "Gigabyte B760M DS3H DDR4 motherboard",
@@ -586,7 +588,7 @@
         "formFactor": "ATX",
         "m2Slots": 3,
         "wifi": true,
-        "price": null,
+        "price": 390000,
         "image": {
           "file": "images/motherboards/mb011-msi-mag-b760-tomahawk-wifi-ddr4.webp",
           "searchName": "MSI MAG B760 TOMAHAWK WIFI DDR4 motherboard",
@@ -606,7 +608,7 @@
         "moduleCapacityGB": 8,
         "ramType": "DDR4",
         "speedMHz": 3200,
-        "price": null,
+        "price": 85000,
         "image": {
           "file": "images/rams/ram001-kingston-fury-beast-16gb-ddr4.webp",
           "searchName": "Kingston Fury Beast 16GB DDR4 RAM memory kit",
@@ -624,7 +626,7 @@
         "moduleCapacityGB": 16,
         "ramType": "DDR4",
         "speedMHz": 3200,
-        "price": null,
+        "price": 155000,
         "image": {
           "file": "images/rams/ram002-corsair-vengeance-lpx-32gb-ddr4.webp",
           "searchName": "Corsair Vengeance LPX 32GB DDR4 RAM memory kit",
@@ -642,7 +644,7 @@
         "moduleCapacityGB": 8,
         "ramType": "DDR5",
         "speedMHz": 5200,
-        "price": null,
+        "price": 115000,
         "image": {
           "file": "images/rams/ram003-kingston-fury-beast-16gb-ddr5.webp",
           "searchName": "Kingston Fury Beast 16GB DDR5 RAM memory kit",
@@ -660,7 +662,7 @@
         "moduleCapacityGB": 16,
         "ramType": "DDR5",
         "speedMHz": 5600,
-        "price": null,
+        "price": 210000,
         "image": {
           "file": "images/rams/ram004-corsair-vengeance-32gb-ddr5.webp",
           "searchName": "Corsair Vengeance 32GB DDR5 RAM memory kit",
@@ -678,7 +680,7 @@
         "moduleCapacityGB": 8,
         "ramType": "DDR4",
         "speedMHz": 3200,
-        "price": null,
+        "price": 50000,
         "image": {
           "file": "images/rams/ram005-kingston-fury-beast-8gb-ddr4.webp",
           "searchName": "Kingston Fury Beast 8GB DDR4 RAM memory kit",
@@ -696,7 +698,7 @@
         "moduleCapacityGB": 32,
         "ramType": "DDR4",
         "speedMHz": 3200,
-        "price": null,
+        "price": 285000,
         "image": {
           "file": "images/rams/ram006-corsair-vengeance-lpx-64gb-ddr4.webp",
           "searchName": "Corsair Vengeance LPX 64GB DDR4 RAM memory kit",
@@ -714,7 +716,7 @@
         "moduleCapacityGB": 8,
         "ramType": "DDR5",
         "speedMHz": 6000,
-        "price": null,
+        "price": 135000,
         "image": {
           "file": "images/rams/ram007-corsair-vengeance-16gb-ddr5.webp",
           "searchName": "Corsair Vengeance 16GB DDR5 RAM memory kit",
@@ -732,7 +734,7 @@
         "moduleCapacityGB": 16,
         "ramType": "DDR5",
         "speedMHz": 5600,
-        "price": null,
+        "price": 195000,
         "image": {
           "file": "images/rams/ram008-kingston-fury-beast-32gb-ddr5.webp",
           "searchName": "Kingston Fury Beast 32GB DDR5 RAM memory kit",
@@ -750,7 +752,7 @@
         "moduleCapacityGB": 32,
         "ramType": "DDR5",
         "speedMHz": 5600,
-        "price": null,
+        "price": 390000,
         "image": {
           "file": "images/rams/ram009-corsair-vengeance-64gb-ddr5.webp",
           "searchName": "Corsair Vengeance 64GB DDR5 RAM memory kit",
@@ -769,7 +771,7 @@
         "memoryType": "GDDR6",
         "powerWatts": 132,
         "recommendedPsuWatts": 450,
-        "price": null,
+        "price": 480000,
         "image": {
           "file": "images/gpus/gpu001-radeon-rx-6600.webp",
           "searchName": "AMD Radeon RX 6600 graphics card",
@@ -787,7 +789,7 @@
         "memoryType": "GDDR6",
         "powerWatts": 170,
         "recommendedPsuWatts": 550,
-        "price": null,
+        "price": 650000,
         "image": {
           "file": "images/gpus/gpu002-geforce-rtx-3060.webp",
           "searchName": "NVIDIA GeForce RTX 3060 graphics card",
@@ -805,7 +807,7 @@
         "memoryType": "GDDR6",
         "powerWatts": 115,
         "recommendedPsuWatts": 550,
-        "price": null,
+        "price": 720000,
         "image": {
           "file": "images/gpus/gpu003-geforce-rtx-4060.webp",
           "searchName": "NVIDIA GeForce RTX 4060 graphics card",
@@ -823,7 +825,7 @@
         "memoryType": "GDDR6",
         "powerWatts": 165,
         "recommendedPsuWatts": 550,
-        "price": null,
+        "price": 690000,
         "image": {
           "file": "images/gpus/gpu004-radeon-rx-7600.webp",
           "searchName": "AMD Radeon RX 7600 graphics card",
@@ -841,7 +843,7 @@
         "memoryType": "GDDR6X",
         "powerWatts": 220,
         "recommendedPsuWatts": 650,
-        "price": null,
+        "price": 1450000,
         "image": {
           "file": "images/gpus/gpu005-geforce-rtx-4070-super.webp",
           "searchName": "NVIDIA GeForce RTX 4070 SUPER graphics card",
@@ -859,7 +861,7 @@
         "memoryType": "GDDR6",
         "powerWatts": 225,
         "recommendedPsuWatts": 600,
-        "price": null,
+        "price": 600000,
         "image": {
           "file": "images/gpus/gpu006-arc-a750.webp",
           "searchName": "Intel Arc A750 graphics card",
@@ -877,7 +879,7 @@
         "memoryType": "GDDR6",
         "powerWatts": 180,
         "recommendedPsuWatts": 500,
-        "price": null,
+        "price": 550000,
         "image": {
           "file": "images/gpus/gpu007-radeon-rx-6650-xt.webp",
           "searchName": "AMD Radeon RX 6650 XT graphics card",
@@ -895,7 +897,7 @@
         "memoryType": "GDDR6",
         "powerWatts": 130,
         "recommendedPsuWatts": 550,
-        "price": null,
+        "price": 480000,
         "image": {
           "file": "images/gpus/gpu008-geforce-rtx-3050-8gb.webp",
           "searchName": "NVIDIA GeForce RTX 3050 8GB graphics card",
@@ -913,7 +915,7 @@
         "memoryType": "GDDR6",
         "powerWatts": 160,
         "recommendedPsuWatts": 550,
-        "price": null,
+        "price": 950000,
         "image": {
           "file": "images/gpus/gpu009-geforce-rtx-4060-ti.webp",
           "searchName": "NVIDIA GeForce RTX 4060 Ti graphics card",
@@ -931,7 +933,7 @@
         "memoryType": "GDDR6",
         "powerWatts": 245,
         "recommendedPsuWatts": 700,
-        "price": null,
+        "price": 1050000,
         "image": {
           "file": "images/gpus/gpu010-radeon-rx-7700-xt.webp",
           "searchName": "AMD Radeon RX 7700 XT graphics card",
@@ -949,7 +951,7 @@
         "memoryType": "GDDR6",
         "powerWatts": 263,
         "recommendedPsuWatts": 700,
-        "price": null,
+        "price": 1350000,
         "image": {
           "file": "images/gpus/gpu011-radeon-rx-7800-xt.webp",
           "searchName": "AMD Radeon RX 7800 XT graphics card",
@@ -967,7 +969,7 @@
         "memoryType": "GDDR6X",
         "powerWatts": 200,
         "recommendedPsuWatts": 650,
-        "price": null,
+        "price": 1250000,
         "image": {
           "file": "images/gpus/gpu012-geforce-rtx-4070.webp",
           "searchName": "NVIDIA GeForce RTX 4070 graphics card",
@@ -985,7 +987,7 @@
         "memoryType": "GDDR6X",
         "powerWatts": 285,
         "recommendedPsuWatts": 700,
-        "price": null,
+        "price": 1850000,
         "image": {
           "file": "images/gpus/gpu013-geforce-rtx-4070-ti-super.webp",
           "searchName": "NVIDIA GeForce RTX 4070 Ti SUPER graphics card",
@@ -1003,7 +1005,7 @@
         "memoryType": "GDDR6X",
         "powerWatts": 320,
         "recommendedPsuWatts": 750,
-        "price": null,
+        "price": 2450000,
         "image": {
           "file": "images/gpus/gpu014-geforce-rtx-4080-super.webp",
           "searchName": "NVIDIA GeForce RTX 4080 SUPER graphics card",
@@ -1023,7 +1025,7 @@
         "type": "NVMe",
         "interface": "PCIe 4.0 x4",
         "formFactor": "M.2 2280",
-        "price": null,
+        "price": 65000,
         "image": {
           "file": "images/storage/st001-kingston-nv2-500gb.webp",
           "searchName": "Kingston NV2 500GB NVMe SSD",
@@ -1040,7 +1042,7 @@
         "type": "NVMe",
         "interface": "PCIe 4.0 x4",
         "formFactor": "M.2 2280",
-        "price": null,
+        "price": 145000,
         "image": {
           "file": "images/storage/st002-samsung-990-evo-1tb.webp",
           "searchName": "Samsung 990 EVO 1TB NVMe SSD",
@@ -1057,7 +1059,7 @@
         "type": "SATA SSD",
         "interface": "SATA III",
         "formFactor": "2.5 inch",
-        "price": null,
+        "price": 115000,
         "image": {
           "file": "images/storage/st003-crucial-mx500-1tb.webp",
           "searchName": "Crucial MX500 1TB SATA SSD",
@@ -1074,7 +1076,7 @@
         "type": "HDD",
         "interface": "SATA III",
         "formFactor": "3.5 inch",
-        "price": null,
+        "price": 105000,
         "image": {
           "file": "images/storage/st004-seagate-barracuda-2tb.webp",
           "searchName": "Seagate Barracuda 2TB hard drive",
@@ -1091,7 +1093,7 @@
         "type": "NVMe",
         "interface": "PCIe 4.0 x4",
         "formFactor": "M.2 2280",
-        "price": null,
+        "price": 260000,
         "image": {
           "file": "images/storage/st005-wd-black-sn770-2tb.webp",
           "searchName": "Western Digital WD Black SN770 2TB NVMe SSD",
@@ -1108,7 +1110,7 @@
         "type": "NVMe",
         "interface": "PCIe 4.0 x4",
         "formFactor": "M.2 2280",
-        "price": null,
+        "price": 105000,
         "image": {
           "file": "images/storage/st006-kingston-nv2-1tb.webp",
           "searchName": "Kingston NV2 1TB NVMe SSD",
@@ -1125,7 +1127,7 @@
         "type": "NVMe",
         "interface": "PCIe 4.0 x4",
         "formFactor": "M.2 2280",
-        "price": null,
+        "price": 115000,
         "image": {
           "file": "images/storage/st007-wd-blue-sn580-1tb.webp",
           "searchName": "Western Digital WD Blue SN580 1TB NVMe SSD",
@@ -1142,7 +1144,7 @@
         "type": "NVMe",
         "interface": "PCIe 4.0 x4",
         "formFactor": "M.2 2280",
-        "price": null,
+        "price": 190000,
         "image": {
           "file": "images/storage/st008-crucial-p3-plus-2tb.webp",
           "searchName": "Crucial P3 Plus 2TB NVMe SSD",
@@ -1159,7 +1161,7 @@
         "type": "NVMe",
         "interface": "PCIe 4.0 x4",
         "formFactor": "M.2 2280",
-        "price": null,
+        "price": 290000,
         "image": {
           "file": "images/storage/st009-samsung-990-pro-2tb.webp",
           "searchName": "Samsung 990 PRO 2TB NVMe SSD",
@@ -1176,7 +1178,7 @@
         "type": "SATA SSD",
         "interface": "SATA III",
         "formFactor": "2.5 inch",
-        "price": null,
+        "price": 55000,
         "image": {
           "file": "images/storage/st010-kingston-a400-480gb.webp",
           "searchName": "Kingston A400 480GB SATA SSD",
@@ -1193,7 +1195,7 @@
         "type": "HDD",
         "interface": "SATA III",
         "formFactor": "3.5 inch",
-        "price": null,
+        "price": 185000,
         "image": {
           "file": "images/storage/st011-seagate-barracuda-4tb.webp",
           "searchName": "Seagate Barracuda 4TB hard drive",
@@ -1211,7 +1213,7 @@
         "wattage": 550,
         "efficiencyRating": "80+ Bronze",
         "modular": false,
-        "price": null,
+        "price": 95000,
         "image": {
           "file": "images/powerSupplies/psu001-corsair-cv550.webp",
           "searchName": "Corsair CV550 power supply unit",
@@ -1227,7 +1229,7 @@
         "wattage": 650,
         "efficiencyRating": "80+ Bronze",
         "modular": false,
-        "price": null,
+        "price": 135000,
         "image": {
           "file": "images/powerSupplies/psu002-corsair-cx650.webp",
           "searchName": "Corsair CX650 power supply unit",
@@ -1243,7 +1245,7 @@
         "wattage": 750,
         "efficiencyRating": "80+ Gold",
         "modular": true,
-        "price": null,
+        "price": 235000,
         "image": {
           "file": "images/powerSupplies/psu003-corsair-rm750e.webp",
           "searchName": "Corsair RM750e power supply unit",
@@ -1259,7 +1261,7 @@
         "wattage": 650,
         "efficiencyRating": "80+ Bronze",
         "modular": false,
-        "price": null,
+        "price": 125000,
         "image": {
           "file": "images/powerSupplies/psu004-msi-mag-a650bn.webp",
           "searchName": "MSI MAG A650BN power supply unit",
@@ -1275,7 +1277,7 @@
         "wattage": 850,
         "efficiencyRating": "80+ Gold",
         "modular": true,
-        "price": null,
+        "price": 285000,
         "image": {
           "file": "images/powerSupplies/psu005-corsair-rm850e.webp",
           "searchName": "Corsair RM850e power supply unit",
@@ -1291,7 +1293,7 @@
         "wattage": 650,
         "efficiencyRating": "80+ Gold",
         "modular": true,
-        "price": null,
+        "price": 225000,
         "image": {
           "file": "images/powerSupplies/psu006-corsair-rm650e.webp",
           "searchName": "Corsair RM650e power supply unit",
@@ -1307,7 +1309,7 @@
         "wattage": 550,
         "efficiencyRating": "80+ Bronze",
         "modular": false,
-        "price": null,
+        "price": 105000,
         "image": {
           "file": "images/powerSupplies/psu007-msi-mag-a550bn.webp",
           "searchName": "MSI MAG A550BN power supply unit",
@@ -1323,7 +1325,7 @@
         "wattage": 450,
         "efficiencyRating": "80+ Bronze",
         "modular": false,
-        "price": null,
+        "price": 85000,
         "image": {
           "file": "images/powerSupplies/psu008-cooler-master-mwe-450-bronze-v2.webp",
           "searchName": "Cooler Master MWE 450 Bronze V2 power supply unit",
@@ -1339,7 +1341,7 @@
         "wattage": 750,
         "efficiencyRating": "80+ Gold",
         "modular": true,
-        "price": null,
+        "price": 260000,
         "image": {
           "file": "images/powerSupplies/psu009-seasonic-focus-gx-750.webp",
           "searchName": "Seasonic Focus GX-750 power supply unit",
@@ -1355,7 +1357,7 @@
         "wattage": 1000,
         "efficiencyRating": "80+ Gold",
         "modular": true,
-        "price": null,
+        "price": 340000,
         "image": {
           "file": "images/powerSupplies/psu010-corsair-rm1000e.webp",
           "searchName": "Corsair RM1000e power supply unit",
@@ -1378,7 +1380,7 @@
         "maxGpuLengthMM": 360,
         "maxCoolerHeightMM": 170,
         "maxRadiatorMM": 360,
-        "price": null,
+        "price": 230000,
         "image": {
           "file": "images/cases/case001-corsair-4000d-airflow.webp",
           "searchName": "Corsair 4000D Airflow PC case",
@@ -1399,7 +1401,7 @@
         "maxGpuLengthMM": 365,
         "maxCoolerHeightMM": 165,
         "maxRadiatorMM": 360,
-        "price": null,
+        "price": 260000,
         "image": {
           "file": "images/cases/case002-nzxt-h5-flow.webp",
           "searchName": "NZXT H5 Flow PC case",
@@ -1419,7 +1421,7 @@
         "maxGpuLengthMM": 360,
         "maxCoolerHeightMM": 159,
         "maxRadiatorMM": 240,
-        "price": null,
+        "price": 115000,
         "image": {
           "file": "images/cases/case003-cooler-master-masterbox-q300l.webp",
           "searchName": "Cooler Master MasterBox Q300L PC case",
@@ -1440,7 +1442,7 @@
         "maxGpuLengthMM": 405,
         "maxCoolerHeightMM": 170,
         "maxRadiatorMM": 280,
-        "price": null,
+        "price": 270000,
         "image": {
           "file": "images/cases/case004-fractal-design-pop-air.webp",
           "searchName": "Fractal Design Pop Air PC case",
@@ -1461,7 +1463,7 @@
         "maxGpuLengthMM": 392,
         "maxCoolerHeightMM": 180,
         "maxRadiatorMM": 360,
-        "price": null,
+        "price": 290000,
         "image": {
           "file": "images/cases/case005-lian-li-lancool-216.webp",
           "searchName": "Lian Li Lancool 216 PC case",
@@ -1482,7 +1484,7 @@
         "maxGpuLengthMM": 355,
         "maxCoolerHeightMM": 170,
         "maxRadiatorMM": 360,
-        "price": null,
+        "price": 420000,
         "image": {
           "file": "images/cases/case006-fractal-design-north.webp",
           "searchName": "Fractal Design North PC case",
@@ -1501,7 +1503,7 @@
         "maxGpuLengthMM": 330,
         "maxCoolerHeightMM": 155,
         "maxRadiatorMM": 280,
-        "price": null,
+        "price": 250000,
         "image": {
           "file": "images/cases/case007-cooler-master-nr200p.webp",
           "searchName": "Cooler Master NR200P PC case",
@@ -1524,7 +1526,7 @@
         ],
         "heightMM": 155,
         "tdpCapacityWatts": 220,
-        "price": null,
+        "price": 85000,
         "image": {
           "file": "images/cpuCoolers/cool001-deepcool-ak400.webp",
           "searchName": "DeepCool AK400 CPU cooler",
@@ -1545,7 +1547,7 @@
           "LGA1700"
         ],
         "heightMM": 155,
-        "price": null,
+        "price": 125000,
         "image": {
           "file": "images/cpuCoolers/cool002-thermalright-peerless-assassin-120-se.webp",
           "searchName": "Thermalright Peerless Assassin 120 SE CPU cooler",
@@ -1567,7 +1569,7 @@
           "LGA1700"
         ],
         "radiatorSizeMM": 240,
-        "price": null,
+        "price": 210000,
         "image": {
           "file": "images/cpuCoolers/cool003-deepcool-ls520.webp",
           "searchName": "DeepCool LS520 CPU cooler",
@@ -1589,7 +1591,7 @@
           "LGA1700"
         ],
         "heightMM": 148,
-        "price": null,
+        "price": 55000,
         "image": {
           "file": "images/cpuCoolers/cool004-thermalright-assassin-x-120-refined-se.webp",
           "searchName": "Thermalright Assassin X 120 Refined SE CPU cooler",
@@ -1611,7 +1613,7 @@
           "LGA1700"
         ],
         "heightMM": 153,
-        "price": null,
+        "price": 95000,
         "image": {
           "file": "images/cpuCoolers/cool005-cooler-master-hyper-212-black.webp",
           "searchName": "Cooler Master Hyper 212 Black CPU cooler",
@@ -1634,7 +1636,7 @@
         ],
         "heightMM": 160,
         "tdpCapacityWatts": 260,
-        "price": null,
+        "price": 145000,
         "image": {
           "file": "images/cpuCoolers/cool006-deepcool-ak620.webp",
           "searchName": "DeepCool AK620 CPU cooler",
@@ -1655,7 +1657,7 @@
           "LGA1700"
         ],
         "heightMM": 165,
-        "price": null,
+        "price": 260000,
         "image": {
           "file": "images/cpuCoolers/cool007-noctua-nh-d15.webp",
           "searchName": "Noctua NH-D15 CPU cooler",
@@ -1677,7 +1679,7 @@
           "LGA1700"
         ],
         "radiatorSizeMM": 240,
-        "price": null,
+        "price": 240000,
         "image": {
           "file": "images/cpuCoolers/cool008-arctic-liquid-freezer-iii-240.webp",
           "searchName": "Arctic Liquid Freezer III 240 CPU cooler",

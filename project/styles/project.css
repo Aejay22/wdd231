@@ -159,10 +159,10 @@ tbody tr:nth-child(even){
     background-color: white;
     color: rgb(51, 44, 44);
 }
-figcaption{
+.make figcaption{
     height: 100%;
     padding: 1rem;
 }
-figure{
+.make figure{
     background-color: blanchedalmond;
 }
