@@ -42,7 +42,7 @@
         border-bottom: 3px solid green;
     }
     nav a:hover, .menu.show a[aria-current="page"]:hover{
-    background-color: rgb(178, 91, 91);
+    background-color: rgb(250, 165, 165);
     color: black;
     }
     .atags{
