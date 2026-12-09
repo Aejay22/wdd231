@@ -204,4 +204,78 @@ tbody tr:nth-child(even){
     text-align: center;
     
 }
+.final-article{
+    border: 1px solid black;
+    margin: 1rem;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    background-color: aqua;
+    gap: 1rem;
+}
+.final-figure{
+    border: 1px solid black;
+    padding: .5rem;
+    margin: 0 auto;
+    width: 100%;
+    border-radius: 1rem;
 
+}
+.final-figure img{
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+}
+figure{
+    overflow-wrap: anywhere;
+}
+
+form {
+    margin: 0;
+    grid-column: 1/2;
+    width: 100%;
+    border-right: 2px solid rgba(110, 106, 106, 1);
+    padding-right: .7rem;
+}
+
+input, textarea, form button, select {
+    display: block;
+    margin: .1rem 0 1rem 0;
+    padding: .3rem;
+    border: 1px solid rgba(153, 153, 153, 1);
+    border-radius: 4px;
+    border-left-width: 5px;
+    border-left-color: rgba(85, 85, 85, 1);
+    font-size: 1rem;
+    color: rgba(61, 64, 91, 1);
+    width: 100%;
+}
+
+input:required, select:required {
+    border-left-color: rgba(255, 0, 0, 1);
+}
+
+input:required:valid, select:required:valid {
+    border-left-color: rgba(0, 128, 0, 1);
+}
+
+input[type=submit] {
+    border: none;
+    text-align: center;
+    background-color: rgba(61, 64, 91, 1);
+    color: rgba(255, 255, 255, 1);
+    border-radius: 1rem;
+    padding: .75rem 1.5rem;
+    margin: 2rem 0;
+    font-size: 1.2rem;
+    -webkit-appearance: none;
+    appearance: none;
+}
+
+.thankyou {
+    border: 5px solid rgba(206, 182, 182, 1);
+    padding: 1rem;
+    margin: 1rem auto;
+    background-color: rgba(204, 239, 158, 0.5);
+    max-width: 512px;
+}

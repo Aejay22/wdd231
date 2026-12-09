@@ -36,7 +36,21 @@ export function GetAndPopulateFinal(data){
     }
     let local = JSON.parse(localStorage.getItem("local"));
     if(local){
-            local.forEach(build => {
+            let x1 = document.createElement("h1");
+            
+                    
+            x1.textContent = "Your Builds Are As Follows"
+            document.querySelector("main").appendChild(x1)
+            local.forEach((build, index) => {
+                let article = document.createElement("article");
+                article.classList.add("final-article")
+
+                
+
+                let H2 = document.createElement("h2");
+                H2.textContent = `Build ${index+1}`
+
+                article.appendChild(H2);
                 Object.entries(build).forEach(([key, value])=>{
                     console.log(key);
                     console.log(value);
@@ -54,12 +68,12 @@ export function GetAndPopulateFinal(data){
                         figure.appendChild(image);
                         let figcaption = document.createElement("figcaption");
                         Object.entries(component).forEach(([cKey, cValue])=>{
-                            if(cKey === "image"){
+                            if(cKey === "image" || cKey === "id"){
                                 return;
                             }else{
                                 if(Array.isArray(cValue)){
                                     let ul = document.createElement("ul");
-                                    ul.textContent = cKey
+                                    ul.textContent = cKey.toUpperCase()
                                     cValue.forEach(value=>{
                                         let li = document.createElement("li");
                                         li.textContent = value;
@@ -68,16 +82,19 @@ export function GetAndPopulateFinal(data){
                                     figcaption.appendChild(ul);
                                 }else{
                                     let p = document.createElement("p");
-                                    p.textContent = `${cKey} : ${cValue}`
+                                    p.textContent = `${cKey.toUpperCase()} : ${cValue}`
                                     figcaption.appendChild(p);
+                                    
                                 }
                             }
                                 
                 
                         })
                         figure.appendChild(figcaption);
-                        document.querySelector("main").appendChild(figure);
+                        figure.classList.add("final-figure");
+                        article.appendChild(figure);
                     }
+                    document.querySelector("main").appendChild(article)
                     
                 })
             
