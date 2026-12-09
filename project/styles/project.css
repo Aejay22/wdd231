@@ -13,7 +13,7 @@ body {
 }
 main{
     margin: 0 auto;
-    background-color: rgb(161, 225, 207);
+    background-color: rgb(196, 234, 223);
     padding: 1rem .5rem 1rem; 
 }
 .logo{
@@ -273,7 +273,6 @@ input[type=submit] {
     padding: .75rem 1.5rem;
     margin: 2rem 0;
     font-size: 1.2rem;
-    -webkit-appearance: none;
     appearance: none;
 }
 
