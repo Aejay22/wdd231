@@ -45,4 +45,11 @@
     background-color: rgb(178, 91, 91);
     color: black;
     }
+    .atags{
+        flex-direction: column;
+    }
+    .atags a{
+        margin: .5rem;
+        text-align: center;
+    }
 }
