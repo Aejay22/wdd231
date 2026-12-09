@@ -3,6 +3,12 @@
     padding: 0;
     margin: 0;
 }
+
+body {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  
+}
 main{
     margin: 0 auto;
     background-color: rgb(161, 225, 207);
@@ -143,6 +149,8 @@ tbody tr:nth-child(even){
 }
 .make figure{
     height: 100%;
+    background-color: blanchedalmond;
+
 }
 .make img{
     width: 100%;
@@ -163,9 +171,7 @@ tbody tr:nth-child(even){
     height: 100%;
     padding: 1rem;
 }
-.make figure{
-    background-color: blanchedalmond;
-}
+
 .product{
     width: 40px;
 }
