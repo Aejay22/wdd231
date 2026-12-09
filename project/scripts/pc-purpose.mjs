@@ -127,7 +127,10 @@ export function PopulatePurposePc(data, budgets, components, purposeE) {
                     divStorage.appendChild(pStuff);
                     divStorage.appendChild(ulStuff);
 
-                    olStuff.appendChild(divStorage);
+                    let liStorage = document.createElement("li");
+                    liStorage.appendChild(divStorage);
+
+                    olStuff.appendChild(liStorage);
                 }
             
             }
