@@ -32,7 +32,7 @@ nav{
 }
 nav a{
     text-decoration: none;
-    color: royalblue;
+    color: rgb(21, 26, 43);
     padding: .5rem;
 }
 a[aria-current="page"]{
@@ -54,7 +54,7 @@ a[aria-current="page"]{
     align-items: center;
 }
 .name{
-    color: rgb(76, 37, 133);
+    color: rgb(91, 89, 94);
     font-size: 2rem;
 }
 .anchors{
@@ -66,10 +66,10 @@ a[aria-current="page"]{
     height: 100%;
     align-self: center;
     text-align: center;
-    background-color: rgb(33, 125, 74);
+    background-color: rgb(38, 222, 121);
     text-decoration: none;
     padding: 1rem;
-    color: antiquewhite;
+    color: rgb(7, 2, 16);
 }
 .anchors img{
     width: 50px;
