@@ -306,3 +306,15 @@ input[type="radio"] {
   margin: 0 10px 0 0;
   cursor: pointer;
 }
+.video{
+    text-align: center;
+    margin: 1rem;
+    background-color: rgb(72, 20, 20);
+    color: white;
+    width: fit-content;
+}
+.video a{
+    padding: 4rem;
+    color: white;
+    text-decoration: none;
+}

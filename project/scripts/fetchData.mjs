@@ -5,7 +5,7 @@ export async function GetComponentCategory(url, getHardwareString, url2 = "", ur
         const data = await Promise.all(
             urls.map(async (currentUrl, index) => {
                 if (!currentUrl) {
-                    return index === 3 ? "" : null;
+                    return  "";
                 }
 
                 const response = await fetch(currentUrl);
