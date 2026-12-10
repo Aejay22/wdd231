@@ -5,24 +5,22 @@
 }
 
 body {
-  font-family: "Roboto", sans-serif;
-  font-optical-sizing: auto;
-  background-color: white;
-
-  
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    background-color: rgba(255, 255, 255, 1);
 }
 main{
     margin: 0 auto;
-    background-color: rgb(196, 234, 223);
+    background-color: rgba(196, 234, 223, 1);
     padding: 1rem .5rem 1rem; 
 }
 .logo{
     width: 50px;
-    height: auto;
+    height: 50px;
 }
 header, footer{
     text-align: center;
-    background-color: rgb(245, 215, 23);
+    background-color: rgba(245, 215, 23, 1);
     padding: .5rem;
 }
 nav{
@@ -32,13 +30,13 @@ nav{
 }
 nav a{
     text-decoration: none;
-    color: rgb(21, 26, 43);
+    color: rgba(21, 26, 43, 1);
     padding: .5rem;
 }
 a[aria-current="page"]{
-    color: black;
-    background-color: rgb(237, 237, 84);
-    border-bottom: 3px solid green;
+    color: rgba(0, 0, 0, 1);
+    background-color: rgba(237, 237, 84, 1);
+    border-bottom: 3px solid rgba(0, 128, 0, 1);
 }
 .menu{
     flex: 1 1 auto;
@@ -54,7 +52,7 @@ a[aria-current="page"]{
     align-items: center;
 }
 .name{
-    color: rgb(91, 89, 94);
+    color: rgba(91, 89, 94, 1);
     font-size: 2rem;
 }
 .anchors{
@@ -66,10 +64,10 @@ a[aria-current="page"]{
     height: 100%;
     align-self: center;
     text-align: center;
-    background-color: rgb(38, 222, 121);
+    background-color: rgba(38, 222, 121, 1);
     text-decoration: none;
     padding: 1rem;
-    color: rgb(7, 2, 16);
+    color: rgba(7, 2, 16, 1);
 }
 .anchors img{
     width: 50px;
@@ -85,7 +83,7 @@ a[aria-current="page"]{
     position: absolute;
     top: 30%;
     left: 10%;
-    color: rgb(2, 46, 19);
+    color: rgba(2, 46, 19, 1);
     z-index: 10;
     filter: brightness(100);
 }
@@ -103,8 +101,8 @@ ul, ol{
     margin-left: 2rem;
 }
 nav a:hover, nav a[aria-current="page"]:hover{
-    background-color: rgb(178, 91, 91);
-    color: black;
+    background-color: rgba(178, 91, 91, 1);
+    color: rgba(0, 0, 0, 1);
 }
 table{
     width: 100%;
@@ -113,22 +111,22 @@ table{
 th, td{
     padding: .5rem;
     text-align: left;
-    border: 1px solid #b7b3b3;
+    border: 1px solid rgba(183, 179, 179, 1);
 }
 thead{
-    background-color: royalblue;
-    color: white;
+    background-color: rgba(65, 105, 225, 1);
+    color: rgba(255, 255, 255, 1);
 }
 tbody tr:nth-child(odd){
-    background-color: #f2f2f2;
+    background-color: rgba(242, 242, 242, 1);
 }
 tbody tr:nth-child(even){
-    background-color: rgb(206, 195, 221);
+    background-color: rgba(206, 195, 221, 1);
 }
 #computer-tips{
-    border: 1px solid black;
+    border: 1px solid rgba(0, 0, 0, 1);
     margin-top: 1rem;
-    background-color: #b7b3b3;
+    background-color: rgba(183, 179, 179, 1);
 }
 #computer-tips table{
     width: 99%;
@@ -140,31 +138,31 @@ tbody tr:nth-child(even){
     overflow-x: auto;
     scroll-behavior: smooth;
     gap: 20px;
-    background-color: rgb(161, 217, 168);
+    background-color: rgba(161, 217, 168, 1);
 }
 .make article{
-    border: 1px solid black;
+    border: 1px solid rgba(0, 0, 0, 1);
     flex: 0 0 250px;
 }
 .make figure{
     height: 100%;
-    background-color: blanchedalmond;
-
+    background-color: rgba(255, 235, 205, 1);
 }
 .make img{
     width: 100%;
     height: auto;
+    display: block;
 }
 .make button{
     display: block;
     margin: 0 auto;
     padding: 1rem;
-    background-color: rgb(51, 44, 44);
-    color: white;
+    background-color: rgba(51, 44, 44, 1);
+    color: rgba(255, 255, 255, 1);
 }
 .make button:hover{
-    background-color: white;
-    color: rgb(51, 44, 44);
+    background-color: rgba(255, 255, 255, 1);
+    color: rgba(51, 44, 44, 1);
 }
 .make figcaption{
     height: 100%;
@@ -177,59 +175,56 @@ tbody tr:nth-child(even){
 .label{
     display: flex;
     flex-direction: row;
-    border: 1px solid black;
+    border: 1px solid rgba(0, 0, 0, 1);
 }
 .atags{
     display: flex;
     flex-direction: row;
     justify-content: space-around;
-    border: 1px solid pink;
+    border: 1px solid rgba(255, 192, 203, 1);
     padding: 1rem;
     margin: 0 1rem 0;
-    background-color: yellow;
+    background-color: rgba(255, 255, 0, 1);
 }
 .atags a, .build-button{
     text-decoration: none;
-    color: rgb(15, 15, 17);
-    background-color: rgb(197, 177, 150);
+    color: rgba(15, 15, 17, 1);
+    background-color: rgba(197, 177, 150, 1);
     padding: .75rem;
     border-radius: .5rem;
 }
 .atags a:hover, .build-button:hover{
-    color: white;
-    background-color: black;
+    color: rgba(255, 255, 255, 1);
+    background-color: rgba(0, 0, 0, 1);
 }
 .build-button{
     padding-left: 2rem;
     padding-right: 2rem; 
-    
 }
 .build-div{
     margin-top: 1rem;
     text-align: center;
-    
 }
 .final-article{
-    border: 1px solid black;
+    border: 1px solid rgba(0, 0, 0, 1);
     margin: 1rem;
     padding: 1rem;
     display: flex;
     flex-direction: column;
-    background-color: aqua;
+    background-color: rgba(0, 255, 255, 1);
     gap: 1rem;
 }
 .final-figure{
-    border: 1px solid black;
+    border: 1px solid rgba(0, 0, 0, 1);
     padding: .5rem;
     margin: 0 auto;
     width: 100%;
     border-radius: 1rem;
-
 }
 .final-figure img{
     width: 100%;
-    margin: 0 auto;
-    text-align: center;
+    height: auto;
+    display: block;
 }
 figure{
     overflow-wrap: anywhere;
@@ -282,4 +277,26 @@ input[type=submit] {
     margin: 1rem auto;
     background-color: rgba(204, 239, 158, 0.5);
     max-width: 512px;
+}
+
+.recommendation{
+    display: block;
+    margin: .5rem;
+    padding: .5rem;
+    border: 1px solid rgba(0, 0, 0, 1);
+}
+
+.recommendation:hover{
+    background-color: rgba(197, 240, 240, 1);
+    color: rgba(0, 0, 0, 1);
+}
+
+dialog{
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+dialog::backdrop{
+    background-color: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(4px);
 }

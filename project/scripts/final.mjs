@@ -94,7 +94,7 @@ export function GetAndPopulateFinal(data){
                         figure.classList.add("final-figure");
                         article.appendChild(figure);
                     }
-                    document.querySelector("main").appendChild(article)
+                    document.querySelector("main").appendChild(article);
                     
                 })
             

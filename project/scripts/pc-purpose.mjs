@@ -1,9 +1,5 @@
 
 export function PopulatePurposePc(data, budgets, components, purposeE) {
-    console.log(data);
-    console.log(budgets);
-    console.log(components);
-    console.log(purposeE);
 
     let section = document.createElement("section");
 
@@ -57,6 +53,9 @@ export function PopulatePurposePc(data, budgets, components, purposeE) {
         let cardImg = document.createElement("img");
         cardImg.src = build.image.file;
         cardImg.alt = build.image.altText;
+        cardImg.width = 373;
+        cardImg.height = 373;
+        cardImg.loading = "lazy";
 
         let cardH3 = document.createElement("h3");
         cardH3.textContent = build.name;
@@ -177,10 +176,12 @@ export function PopulatePurposePc(data, budgets, components, purposeE) {
 
         let seeMore = document.createElement("button");
         seeMore.textContent = "See More";
+        seeMore.type = "button";
 
         let red = document.createElement("a");
         red.textContent = "View Recommendation";
         red.href = "#";
+        red.classList.add("recommendation");
         red.addEventListener("click", (event)=>{
             event.preventDefault();
 
@@ -197,6 +198,15 @@ export function PopulatePurposePc(data, budgets, components, purposeE) {
         let purposeImg = document.createElement("img");
         purposeImg.src = purpose.image.file;
         purposeImg.alt = purpose.image.altText;
+        purposeImg.width = 200;
+        purposeImg.height = 150;
+        if (purpose.image.file.endsWith("gaming.webp")) {
+            purposeImg.loading = "eager";
+            purposeImg.fetchPriority = "high";
+        } else {
+            purposeImg.loading = "lazy";
+        }
+        
 
         let purposeDescription = document.createElement("p");
         purposeDescription.textContent = purpose.description;
@@ -265,23 +275,32 @@ export function PopulatePurposePc(data, budgets, components, purposeE) {
 
         table.appendChild(thead);
         table.appendChild(tbody);
-        table.hidden = true;
 
-        figCaption.appendChild(table);
-        seeMore.addEventListener("click", () =>{
-            if(table.hidden){
-                table.hidden = false;
-                seeMore.textContent = "See Less"
-            }else{
-                table.hidden = true;
-                seeMore.textContent = "See More";
-            }
+        let dialog = document.createElement("dialog");
+        let closeDialog = document.createElement("button");
+        closeDialog.textContent = "Close";
+        closeDialog.type = "button";
+        closeDialog.addEventListener("click", ()=>{
+            dialog.close();
+        })
+        dialog.appendChild(table);
+        dialog.appendChild(closeDialog);
 
+        seeMore.addEventListener("click", ()=>{
+            dialog.showModal();
         });
+        dialog.addEventListener("click", (event)=>{
+            if(event.target === dialog){
+                dialog.close();
+            }
+        })
+
+
         
         fig.appendChild(figCaption);
 
         PurposeEArticle.appendChild(fig);
+        PurposeEArticle.appendChild(dialog);
     
         gatherArticle.appendChild(PurposeEArticle);
 
