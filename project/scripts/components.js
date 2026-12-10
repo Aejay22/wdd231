@@ -6,9 +6,9 @@ import { GetPeoplewareString } from "./peopleware.mjs";
 
 
 
-const hardwareUrl = "https://aejay22.github.io/wdd231/project/data/hardware-component.json";
-const softwareUrl = "https://aejay22.github.io/wdd231/project/data/software-component.json";
-const peoplewareUrl = "https://aejay22.github.io/wdd231/project/data/peopleware-component.json"
+const hardwareUrl = "./data/hardware-component.json";
+const softwareUrl = "./data/software-component.json";
+const peoplewareUrl = "./data/peopleware-component.json"
 
 async function LoadFunction(){
     await GetComponentCategory(hardwareUrl, GetHardwareString);

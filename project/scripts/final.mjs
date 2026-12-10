@@ -1,4 +1,5 @@
 export function GetAndPopulateFinal(data){
+    let x = 0; 
     console.log(data);
     const params = new URLSearchParams(window.location.search);
 
@@ -64,6 +65,14 @@ export function GetAndPopulateFinal(data){
                         let image = document.createElement("img");
                         image.src = component.image.file;
                         image.alt = component.image.altText;
+                        image.width = 200;
+                        image.height = 200;
+                        
+                        if(x < 0){
+                            x++
+                        }else{
+                            image.loading = "lazy"
+                        }
 
                         figure.appendChild(image);
                         let figcaption = document.createElement("figcaption");
@@ -72,8 +81,10 @@ export function GetAndPopulateFinal(data){
                                 return;
                             }else{
                                 if(Array.isArray(cValue)){
-                                    let ul = document.createElement("ul");
-                                    ul.textContent = cKey.toUpperCase()
+                                    let ul = document.createElement("ol");
+                                    let h3 = document.createElement("strong");
+                                    h3.textContent = cKey.toUpperCase();
+                                    figcaption.appendChild(h3);
                                     cValue.forEach(value=>{
                                         let li = document.createElement("li");
                                         li.textContent = value;
@@ -82,7 +93,7 @@ export function GetAndPopulateFinal(data){
                                     figcaption.appendChild(ul);
                                 }else{
                                     let p = document.createElement("p");
-                                    p.textContent = `${cKey.toUpperCase()} : ${cValue}`
+                                    p.innerHTML = `${cKey.toUpperCase()} : <strong>${cValue}</strong>`
                                     figcaption.appendChild(p);
                                     
                                 }
@@ -94,10 +105,10 @@ export function GetAndPopulateFinal(data){
                         figure.classList.add("final-figure");
                         article.appendChild(figure);
                     }
-                    document.querySelector("main").appendChild(article);
                     
                 })
-            
+                document.querySelector("main").appendChild(article);
+
 
             });
     }else{

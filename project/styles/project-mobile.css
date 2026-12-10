@@ -1,54 +1,56 @@
-@media (max-width: 640px){
-    nav{
+
+@media (max-width: 640px) {
+    nav {
         position: relative;
         display: block;
     }
-    .index{
+    .index {
         width: fit-content;
     }
-    .menu{
+    .menu {
         display: none;
     }
-    .hamburger-menu{
+    .hamburger-menu {
         position: absolute;
-        top: 0px;
+        top: 0;
         right: 2%;
     }
-    .hamburger-menu::before{
+    .hamburger-menu::before {
         content: "☰";
     }
-    .hamburger-menu.show::before{
+    .hamburger-menu.show::before {
         content: "✕";
     }
-    .menu.show{
-        background-color: rgb(59, 41, 6);
+    .menu.show {
+        background-color: rgba(59, 41, 6, 1);
         display: block;
     }
-    .menu.show a{
-        border: 1px black solid;
-        color: white;
+    .menu.show a {
+        border: 1px solid rgba(0, 0, 0, 1);
+        color: rgba(255, 255, 255, 1);
         display: block;
-    } 
-    .anchors{
+    }
+    .anchors {
         grid-template-columns: 1fr;
     }
-    .hero h1{
-        position:static;
-        border: 1px solid rgb(87, 85, 85);
+    .hero h1 {
+        position: static;
+        border: 1px solid rgba(87, 85, 85, 1);
     }
-    .menu.show a[aria-current="page"]{
-        color: black;
-        background-color: rgb(237, 237, 84);
-        border-bottom: 3px solid green;
+    .menu.show a[aria-current="page"] {
+        color: rgba(0, 0, 0, 1);
+        background-color: rgba(237, 237, 84, 1);
+        border-bottom: 3px solid rgba(0, 128, 0, 1);
     }
-    nav a:hover, .menu.show a[aria-current="page"]:hover{
-    background-color: rgb(250, 165, 165);
-    color: black;
+    nav a:hover,
+    .menu.show a[aria-current="page"]:hover {
+        background-color: rgba(250, 165, 165, 1);
+        color: rgba(0, 0, 0, 1);
     }
-    .atags{
+    .atags {
         flex-direction: column;
     }
-    .atags a{
+    .atags a {
         margin: .5rem;
         text-align: center;
     }

@@ -162,7 +162,8 @@ export function PopulateBuild(data, purposeData){
     buildButton.addEventListener("click", (event)=>{
         if (_cpu === ""|| _motherboard === "" || _ram === "" ||_storage === "" || _psu === "" ){
             event.preventDefault();
-            alert("Please select all reuqired parts")
+            buildButton.href = "build.html#general";
+            alert("Please select all required parts")
         }
         else{
             buildButton.href = `./final.html?cpu=${_cpu}&board=${_motherboard}&ram=${_ram}&gpu=${_gpu}&storage=${_storage}&psu=${_psu}&case=${_case}&cooler=${_cooler}`;
@@ -180,7 +181,8 @@ export function PopulateBuild(data, purposeData){
     createComponentSection("Case", "Computer Case", setCase, data.components.cases, suggestedBuild?.parts.case),
     createComponentSection("CPU Cooler", "Cooler", setCooler, data.components.coolers, suggestedBuild?.parts.cooler),
 
-    )
+    );
+    generalDiv.id = "general";
     
     main.append(generalDiv, buildButtonDiv);
 
